@@ -1,0 +1,7 @@
+node_modules/
+tiles/
+.render/
+tm/maps/
+tm/*.html
+tm/_*.png
+__pycache__/

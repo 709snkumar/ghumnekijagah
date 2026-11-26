@@ -1,0 +1,2935 @@
+[
+ {
+  "id": "rome",
+  "kind": "city",
+  "flag": "🇮🇹",
+  "title": [
+   "Rome In",
+   "4 Days"
+  ],
+  "ribbon": "Tourist Map · Top Attractions",
+  "hero": "photos/eu-rome-colosseum.jpg",
+  "stops": [
+   {
+    "name": "Colosseum",
+    "geo": "Colosseum, Rome",
+    "day": 1,
+    "photo": "photos/eu-rome-colosseum.jpg"
+   },
+   {
+    "name": "Roman Forum",
+    "geo": "Roman Forum, Rome",
+    "day": 1,
+    "photo": "photos/eu-roman-forum.jpg"
+   },
+   {
+    "name": "St. Peter's Basilica",
+    "geo": "St. Peter's Basilica, Vatican",
+    "day": 2,
+    "photo": "photos/eu-vatican-st-peter.jpg"
+   },
+   {
+    "name": "Vatican Museums",
+    "geo": "Vatican Museums",
+    "day": 2,
+    "side": "t",
+    "photo": null
+   },
+   {
+    "name": "Castel Sant'Angelo",
+    "geo": "Castel Sant'Angelo, Rome",
+    "day": 2,
+    "photo": "photos/eu-castel-sant-angelo.jpg"
+   },
+   {
+    "name": "Pantheon",
+    "geo": "Pantheon, Rome",
+    "day": 3,
+    "photo": "photos/eu-pantheon-rome.jpg"
+   },
+   {
+    "name": "Piazza Navona",
+    "geo": "Piazza Navona, Rome",
+    "day": 3,
+    "photo": "photos/eu-navona-square.jpg"
+   },
+   {
+    "name": "Trevi Fountain",
+    "geo": "Trevi Fountain, Rome",
+    "day": 3,
+    "photo": "photos/eu-trevi-fountain.jpg"
+   },
+   {
+    "name": "Spanish Steps",
+    "geo": "Spanish Steps, Rome",
+    "day": 3,
+    "photo": "photos/eu-spanish-steps.jpg"
+   },
+   {
+    "name": "Borghese Gallery",
+    "geo": "Galleria Borghese, Rome",
+    "day": 4,
+    "side": "l",
+    "photo": null
+   },
+   {
+    "name": "Trastevere",
+    "geo": "Piazza di Santa Maria in Trastevere, Rome",
+    "day": 4,
+    "photo": "photos/eu-trastevere.jpg"
+   }
+  ],
+  "days": [
+   {
+    "t": "Ancient Rome",
+    "s": "Colosseum · Roman Forum · Palatine Hill"
+   },
+   {
+    "t": "Vatican City",
+    "s": "St. Peter's · Vatican Museums & Sistine Chapel · Castel Sant'Angelo"
+   },
+   {
+    "t": "Piazzas & Fountains",
+    "s": "Pantheon · Piazza Navona · Trevi Fountain · Spanish Steps"
+   },
+   {
+    "t": "Gardens & Trastevere",
+    "s": "Borghese Gallery · Pincio Terrace sunset · Trastevere dinner"
+   }
+  ],
+  "tips": [
+   "<b>Book ahead:</b> Colosseum, Vatican Museums & the Borghese Gallery (reservation required)",
+   "<b>Vatican Museums</b> close on Sundays, except the last Sunday of the month",
+   "<b>Refill for free</b> at Rome's \"nasoni\" drinking fountains",
+   "<b>Best time:</b> April–June & September–October"
+  ],
+  "caption": "Rome in 4 days 🇮🇹 Tourist map of the top attractions\n\nDay 1 – Ancient Rome: Colosseum, Roman Forum, Palatine Hill\nDay 2 – Vatican City: St. Peter's Basilica, Vatican Museums & Sistine Chapel, Castel Sant'Angelo\nDay 3 – Piazzas & Fountains: Pantheon, Piazza Navona, Trevi Fountain, Spanish Steps\nDay 4 – Gardens & Trastevere: Borghese Gallery, sunset at the Pincio Terrace, dinner in Trastevere\n\nDid you know? The Pantheon's dome, nearly 1,900 years old, is still the largest unreinforced concrete dome in the world. Vatican City, home to St. Peter's, is the smallest country in the world.\n\nTip: Almost everything on Days 1, 3 and 4 is walkable. Book the Colosseum, Vatican Museums and Borghese Gallery online in advance.\n\nSave this map for your Rome trip 🍝",
+  "tags": "#Rome #Roma #Italy #ItalyTravel #RomeItinerary",
+  "theme": "classic",
+  "tags_all": "#Rome #Roma #Italy #ItalyTravel #RomeItinerary #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "region": "Europe"
+ },
+ {
+  "id": "barcelona",
+  "kind": "city",
+  "flag": "🇪🇸",
+  "title": [
+   "Barcelona In",
+   "5 Days"
+  ],
+  "ribbon": "Tourist Map · Bucket List",
+  "hero": "photos/eu-sagrada-familia.jpg",
+  "tsize": 88,
+  "inset": {
+   "box": [
+    20,
+    470,
+    230,
+    760
+   ],
+   "name": "Montserrat",
+   "sub": "Day 5 · 1 h by train",
+   "photo": "photos/eu-montserrat-monastery.jpg"
+  },
+  "stops": [
+   {
+    "name": "Sagrada Família",
+    "geo": "Sagrada Família, Barcelona",
+    "day": 1,
+    "photo": "photos/eu-sagrada-familia.jpg"
+   },
+   {
+    "name": "Casa Batlló",
+    "geo": "Casa Batlló, Barcelona",
+    "day": 1,
+    "photo": "photos/eu-casa-batllo.jpg"
+   },
+   {
+    "name": "Casa Milà",
+    "geo": "Casa Milà, Barcelona",
+    "day": 1,
+    "side": "l",
+    "photo": null
+   },
+   {
+    "name": "Park Güell",
+    "geo": "Park Güell, Barcelona",
+    "day": 2,
+    "photo": "photos/eu-park-guell.jpg"
+   },
+   {
+    "name": "Bunkers del Carmel",
+    "geo": "Bunkers del Carmel, Barcelona",
+    "day": 2,
+    "side": "r",
+    "photo": null
+   },
+   {
+    "name": "Gothic Quarter",
+    "geo": "Barcelona Cathedral",
+    "day": 3,
+    "photo": "photos/eu-gothic-quarter.jpg"
+   },
+   {
+    "name": "La Rambla & Boqueria",
+    "geo": "La Boqueria, Barcelona",
+    "day": 3,
+    "photo": "photos/eu-las-ramblas.jpg"
+   },
+   {
+    "name": "Picasso Museum",
+    "geo": "Museu Picasso, Barcelona",
+    "day": 3,
+    "side": "r",
+    "photo": null
+   },
+   {
+    "name": "Barceloneta Beach",
+    "geo": "Platja de la Barceloneta, Barcelona",
+    "day": 3,
+    "side": "b",
+    "photo": null
+   },
+   {
+    "name": "Magic Fountain",
+    "geo": "Font Màgica de Montjuïc, Barcelona",
+    "day": 4,
+    "side": "l",
+    "photo": null
+   },
+   {
+    "name": "Montjuïc Castle",
+    "geo": "Castell de Montjuïc, Barcelona",
+    "day": 4,
+    "side": "b",
+    "photo": null
+   },
+   {
+    "name": "Camp Nou",
+    "geo": "Camp Nou, Barcelona",
+    "day": 4,
+    "side": "t",
+    "photo": null
+   }
+  ],
+  "days": [
+   {
+    "t": "Gaudí's Barcelona",
+    "s": "Sagrada Família · Casa Batlló · Casa Milà"
+   },
+   {
+    "t": "Park & Panoramic Views",
+    "s": "Park Güell · Bunkers del Carmel sunset"
+   },
+   {
+    "t": "Old Town & Beach",
+    "s": "Gothic Quarter · La Rambla · Picasso Museum · Barceloneta"
+   },
+   {
+    "t": "Montjuïc & Football",
+    "s": "Montjuïc Castle · Magic Fountain · Camp Nou"
+   },
+   {
+    "t": "Day Trip: Montserrat",
+    "s": "Mountain monastery · rack railway or cable car"
+   }
+  ],
+  "tips": [
+   "<b>Timed tickets:</b> Sagrada Família & Park Güell's monumental zone",
+   "<b>Watch your bag</b> on La Rambla and the metro",
+   "<b>Magic Fountain:</b> check the show schedule before you go",
+   "<b>Montserrat:</b> R5 train from Plaça d'Espanya"
+  ],
+  "caption": "Barcelona in 5 days 🇪🇸 Tourist map & bucket list\n\nDay 1 – Gaudí's Barcelona: Sagrada Família, Casa Batlló, Casa Milà (La Pedrera)\nDay 2 – Park & Panoramic Views: Park Güell, sunset at the Bunkers del Carmel\nDay 3 – Old Town & Beach: Gothic Quarter, La Rambla & La Boqueria, Picasso Museum, Barceloneta\nDay 4 – Montjuïc & Football: Montjuïc Castle, Magic Fountain, Camp Nou\nDay 5 – Day trip to Montserrat: the mountain monastery, by rack railway or cable car\n\nDid you know? Construction of the Sagrada Família began in 1882, and the basilica is still being built. Seven works by Gaudí in and around Barcelona are UNESCO World Heritage Sites.\n\nTip: Book Sagrada Família and Park Güell tickets online for a timed entry. Trains to Montserrat leave from Plaça d'Espanya.\n\nSave this map for your Barcelona trip 🥘",
+  "tags": "#Barcelona #Spain #Gaudi #SagradaFamilia #VisitBarcelona",
+  "theme": "sunset",
+  "tags_all": "#Barcelona #Spain #Gaudi #SagradaFamilia #VisitBarcelona #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "region": "Europe"
+ },
+ {
+  "id": "paris",
+  "kind": "city",
+  "flag": "🇫🇷",
+  "title": [
+   "Paris In",
+   "5 Days"
+  ],
+  "ribbon": "Tourist Map · Top Attractions",
+  "hero": "photos/eu-eiffel-tower.jpg",
+  "inset": {
+   "box": [
+    20,
+    470,
+    230,
+    720
+   ],
+   "name": "Versailles",
+   "sub": "Day 5 · 40 min by RER C",
+   "photo": "photos/eu-versailles-palace.jpg"
+  },
+  "stops": [
+   {
+    "name": "Eiffel Tower",
+    "geo": "Eiffel Tower, Paris",
+    "day": 1,
+    "photo": "photos/eu-eiffel-tower.jpg"
+   },
+   {
+    "name": "Trocadéro",
+    "geo": "Trocadéro, Paris",
+    "day": 1,
+    "side": "t",
+    "photo": null
+   },
+   {
+    "name": "Arc de Triomphe",
+    "geo": "Arc de Triomphe, Paris",
+    "day": 1,
+    "photo": "photos/eu-arc-de-triomphe.jpg"
+   },
+   {
+    "name": "The Louvre",
+    "geo": "Louvre Museum, Paris",
+    "day": 2,
+    "photo": "photos/eu-louvre-museum.jpg"
+   },
+   {
+    "name": "Tuileries",
+    "geo": "Jardin des Tuileries, Paris",
+    "day": 2,
+    "side": "b",
+    "photo": null
+   },
+   {
+    "name": "Musée d'Orsay",
+    "geo": "Musée d'Orsay, Paris",
+    "day": 2,
+    "photo": "photos/eu-orsay-museum.jpg"
+   },
+   {
+    "name": "Notre-Dame",
+    "geo": "Notre-Dame de Paris",
+    "day": 3,
+    "photo": "photos/eu-notre-dame-paris.jpg"
+   },
+   {
+    "name": "Sainte-Chapelle",
+    "geo": "Sainte-Chapelle, Paris",
+    "day": 3,
+    "photo": "photos/eu-sainte-chapelle.jpg"
+   },
+   {
+    "name": "Luxembourg Gardens",
+    "geo": "Jardin du Luxembourg, Paris",
+    "day": 3,
+    "photo": "photos/eu-luxembourg-garden.jpg"
+   },
+   {
+    "name": "Sacré-Cœur",
+    "geo": "Sacré-Cœur, Paris",
+    "day": 4,
+    "photo": "photos/eu-sacre-coeur.jpg"
+   },
+   {
+    "name": "Moulin Rouge",
+    "geo": "Moulin Rouge, Paris",
+    "day": 4,
+    "side": "l",
+    "photo": null
+   },
+   {
+    "name": "Opéra Garnier",
+    "geo": "Palais Garnier, Paris",
+    "day": 4,
+    "photo": "photos/eu-opera-garnier.jpg"
+   }
+  ],
+  "days": [
+   {
+    "t": "Iconic Paris",
+    "s": "Eiffel Tower · Trocadéro · Arc de Triomphe · Champs-Élysées"
+   },
+   {
+    "t": "Art Day",
+    "s": "The Louvre · Tuileries Garden · Musée d'Orsay"
+   },
+   {
+    "t": "Islands & Left Bank",
+    "s": "Notre-Dame · Sainte-Chapelle · Luxembourg Gardens"
+   },
+   {
+    "t": "Montmartre & Opéra",
+    "s": "Sacré-Cœur · Moulin Rouge · Opéra Garnier"
+   },
+   {
+    "t": "Day Trip: Versailles",
+    "s": "Palace · Hall of Mirrors · Gardens"
+   }
+  ],
+  "tips": [
+   "<b>Closed days:</b> Louvre on Tuesdays · Orsay & Versailles on Mondays",
+   "<b>Book online:</b> Eiffel Tower summit & Louvre timed entry",
+   "<b>Free view:</b> the steps of Sacré-Cœur",
+   "<b>Versailles:</b> RER C to Versailles Château Rive Gauche"
+  ],
+  "caption": "Paris in 5 days 🇫🇷 Tourist map of the top attractions\n\nDay 1 – Iconic Paris: Eiffel Tower, Trocadéro, Arc de Triomphe, Champs-Élysées\nDay 2 – Art Day: The Louvre, Tuileries Garden, Musée d'Orsay\nDay 3 – Islands & Left Bank: Notre-Dame, Sainte-Chapelle, Luxembourg Gardens\nDay 4 – Montmartre & Opéra: Sacré-Cœur, Moulin Rouge, Opéra Garnier\nDay 5 – Day trip to Versailles: the palace, Hall of Mirrors and gardens\n\nDid you know? The Eiffel Tower was built for the 1889 World's Fair, and Notre-Dame reopened in December 2024 after the 2019 fire. The Louvre is the most visited museum in the world.\n\nTip: Plan around closing days. The Louvre closes on Tuesdays, while the Musée d'Orsay and Versailles close on Mondays.\n\nSave this map for your Paris trip 🥐",
+  "tags": "#Paris #France #ParisTravel #EiffelTower #ParisItinerary",
+  "theme": "royal",
+  "tags_all": "#Paris #France #ParisTravel #EiffelTower #ParisItinerary #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "region": "Europe"
+ },
+ {
+  "id": "newyork",
+  "kind": "city",
+  "flag": "🇺🇸",
+  "title": [
+   "New York In",
+   "4 Days"
+  ],
+  "ribbon": "Tourist Map · Top Attractions",
+  "hero": "photos/us-021.jpg",
+  "tsize": 88,
+  "stops": [
+   {
+    "name": "Times Square",
+    "geo": "Times Square, Manhattan",
+    "day": 1,
+    "photo": "photos/us-169.jpg"
+   },
+   {
+    "name": "Top of the Rock",
+    "geo": "Rockefeller Center, Manhattan",
+    "day": 1,
+    "side": "r",
+    "photo": null
+   },
+   {
+    "name": "Grand Central",
+    "geo": "Grand Central Terminal",
+    "day": 1,
+    "side": "r",
+    "photo": null
+   },
+   {
+    "name": "Empire State Building",
+    "geo": "Empire State Building",
+    "day": 1,
+    "photo": "photos/us-046.jpg"
+   },
+   {
+    "name": "Statue of Liberty",
+    "geo": "Statue of Liberty, New York",
+    "day": 2,
+    "photo": "photos/us-192.jpg"
+   },
+   {
+    "name": "One World Trade Center",
+    "geo": "One World Trade Center",
+    "day": 2,
+    "photo": "photos/us-115.jpg"
+   },
+   {
+    "name": "Brooklyn Bridge",
+    "geo": "Brooklyn Bridge",
+    "day": 2,
+    "photo": "photos/us-221.jpg"
+   },
+   {
+    "name": "Central Park",
+    "geo": "Bethesda Terrace, Central Park",
+    "day": 3,
+    "photo": "photos/us-central-park.jpg"
+   },
+   {
+    "name": "The Met",
+    "geo": "Metropolitan Museum of Art, Manhattan",
+    "day": 3,
+    "side": "r",
+    "photo": null
+   },
+   {
+    "name": "The High Line",
+    "geo": "High Line, Manhattan",
+    "day": 4,
+    "side": "l",
+    "photo": null
+   },
+   {
+    "name": "Flatiron Building",
+    "geo": "Flatiron Building",
+    "day": 4,
+    "photo": "photos/us-160.jpg"
+   },
+   {
+    "name": "Washington Square",
+    "geo": "Washington Square Arch",
+    "day": 4,
+    "photo": "photos/us-016.jpg"
+   }
+  ],
+  "days": [
+   {
+    "t": "Midtown Icons",
+    "s": "Times Square · Top of the Rock · Grand Central · Empire State"
+   },
+   {
+    "t": "Liberty & Downtown",
+    "s": "Statue of Liberty · 9/11 Memorial · One WTC · Brooklyn Bridge"
+   },
+   {
+    "t": "Central Park & The Met",
+    "s": "Bethesda Terrace · Bow Bridge · Metropolitan Museum"
+   },
+   {
+    "t": "West Side & Village",
+    "s": "The High Line · Flatiron Building · Washington Square"
+   }
+  ],
+  "tips": [
+   "<b>Statue of Liberty:</b> official ferries leave from Battery Park",
+   "<b>Subway:</b> tap your card or phone with OMNY",
+   "<b>Brooklyn Bridge:</b> walk toward Manhattan for the skyline",
+   "<b>Best time:</b> spring and fall"
+  ],
+  "caption": "New York in 4 days 🇺🇸🗽 Tourist map of the top attractions\n\nDay 1 – Midtown Icons: Times Square, Top of the Rock, Grand Central Terminal, Empire State Building\nDay 2 – Liberty & Downtown: Statue of Liberty, 9/11 Memorial, One World Trade Center, Brooklyn Bridge\nDay 3 – Central Park & The Met: Bethesda Terrace, Bow Bridge, the Metropolitan Museum of Art\nDay 4 – West Side & Village: The High Line, Flatiron Building, Washington Square Park\n\nDid you know? One World Trade Center is 1,776 feet tall, a nod to the year of American independence. Central Park covers 843 acres, bigger than the country of Monaco.\n\nTip: Book Statue of Liberty tickets through the official ferry operator from Battery Park, especially if you want pedestal or crown access.\n\nSave this map for your NYC trip 🍎",
+  "tags": "#NewYork #NYC #NewYorkCity #USATravel #NYCItinerary",
+  "theme": "ocean",
+  "tags_all": "#NewYork #NYC #NewYorkCity #USATravel #NYCItinerary #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "region": "USA"
+ },
+ {
+  "id": "italy",
+  "kind": "country",
+  "zoom": 6.35,
+  "center": [
+   42.75,
+   11.9
+  ],
+  "flag": "🇮🇹",
+  "highlight": [
+   "Italy"
+  ],
+  "attr": "Map: Esri, Natural Earth",
+  "title": [
+   "Italy In",
+   "14 Days"
+  ],
+  "ribbon": "Tourist Map · Ultimate Route",
+  "hero": "photos/eu-positano.jpg",
+  "mapbox": [
+   24,
+   262,
+   1032,
+   1064
+  ],
+  "sticker": [
+   126,
+   88
+  ],
+  "route": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "itinhead": "14-Day Itinerary",
+  "cardbox": [
+   36,
+   868,
+   420,
+   440
+  ],
+  "tipbox": [
+   700,
+   1112,
+   344,
+   206
+  ],
+  "reserved": [
+   [
+    0,
+    596,
+    446,
+    1064
+   ],
+   [
+    664,
+    840,
+    1032,
+    1064
+   ]
+  ],
+  "stops": [
+   {
+    "name": "Milan",
+    "geo": "Milan, Italy",
+    "day": 1,
+    "daytxt": "Day 1",
+    "photo": "photos/eu-milan-duomo.jpg"
+   },
+   {
+    "name": "Lake Como",
+    "geo": "Bellagio, Como",
+    "day": 2,
+    "daytxt": "Day 2",
+    "photo": "photos/eu-lake-como.jpg"
+   },
+   {
+    "name": "Verona",
+    "geo": "Verona, Italy",
+    "day": 3,
+    "daytxt": "Day 3",
+    "photo": "photos/eu-verona-arena.jpg"
+   },
+   {
+    "name": "Venice",
+    "geo": "Venice, Italy",
+    "day": 4,
+    "daytxt": "Day 4–5",
+    "photo": "photos/eu-venice.jpg"
+   },
+   {
+    "name": "Florence",
+    "geo": "Florence, Italy",
+    "day": 6,
+    "daytxt": "Day 6–7",
+    "photo": "photos/eu-florence-duomo.jpg"
+   },
+   {
+    "name": "Pisa",
+    "geo": "Pisa, Italy",
+    "day": 8,
+    "daytxt": "Day 8",
+    "photo": "photos/eu-leaning-tower-pisa.jpg"
+   },
+   {
+    "name": "Cinque Terre",
+    "geo": "Vernazza, Italy",
+    "day": 8,
+    "daytxt": "Day 8",
+    "photo": "photos/eu-cinque-terre.jpg"
+   },
+   {
+    "name": "Siena",
+    "geo": "Siena, Italy",
+    "day": 9,
+    "daytxt": "Day 9",
+    "photo": "photos/eu-siena-cathedral.jpg"
+   },
+   {
+    "name": "Rome",
+    "geo": "Rome, Italy",
+    "day": 10,
+    "daytxt": "Day 10–12",
+    "photo": "photos/eu-rome-colosseum.jpg"
+   },
+   {
+    "name": "Pompeii",
+    "geo": "Pompeii archaeological park",
+    "day": 13,
+    "daytxt": "Day 13",
+    "photo": "photos/eu-pompei-ruins.jpg"
+   },
+   {
+    "name": "Amalfi Coast",
+    "geo": "Positano, Italy",
+    "day": 14,
+    "daytxt": "Day 14",
+    "photo": "photos/eu-positano.jpg"
+   }
+  ],
+  "days": [
+   {
+    "lab": "Day 1",
+    "c": 1,
+    "t": "Milan · Duomo & Galleria"
+   },
+   {
+    "lab": "Day 2",
+    "c": 2,
+    "t": "Lake Como · Bellagio & Varenna"
+   },
+   {
+    "lab": "Day 3",
+    "c": 3,
+    "t": "Verona · Arena & Juliet's House"
+   },
+   {
+    "lab": "Day 4–5",
+    "c": 4,
+    "t": "Venice · Grand Canal & Burano"
+   },
+   {
+    "lab": "Day 6–7",
+    "c": 6,
+    "t": "Florence · Duomo & Uffizi"
+   },
+   {
+    "lab": "Day 8",
+    "c": 8,
+    "t": "Pisa & Cinque Terre"
+   },
+   {
+    "lab": "Day 9",
+    "c": 9,
+    "t": "Siena & Val d'Orcia"
+   },
+   {
+    "lab": "Day 10–12",
+    "c": 10,
+    "t": "Rome · Colosseum & Vatican"
+   },
+   {
+    "lab": "Day 13",
+    "c": 13,
+    "t": "Pompeii · Ancient Roman city"
+   },
+   {
+    "lab": "Day 14",
+    "c": 14,
+    "t": "Amalfi Coast · Positano"
+   }
+  ],
+  "tips": [
+   "<b>Trains:</b> high-speed lines link Milan, Florence, Rome & Naples",
+   "<b>Venice:</b> day-trippers pay an access fee on peak days",
+   "<b>Book early:</b> Last Supper, Uffizi & Vatican Museums"
+  ],
+  "caption": "Italy in 14 days 🇮🇹 The ultimate route, north to south\n\nDay 1 – Milan: Duomo & Galleria Vittorio Emanuele II\nDay 2 – Lake Como: Bellagio & Varenna\nDay 3 – Verona: Roman Arena & Juliet's House\nDay 4–5 – Venice: Grand Canal, St. Mark's Square, Burano\nDay 6–7 – Florence: the Duomo, Uffizi Gallery, Ponte Vecchio\nDay 8 – Pisa & Cinque Terre\nDay 9 – Siena & Val d'Orcia\nDay 10–12 – Rome: Colosseum, Vatican City, Trevi Fountain\nDay 13 – Pompeii\nDay 14 – Amalfi Coast: Positano\n\nDid you know? Italy has more UNESCO World Heritage Sites than almost any other country, and many stops on this route are among them, including Venice, Florence, Rome and Pompeii.\n\nTip: High-speed trains make this route easy. Milan to Florence is about 2 hours, and Florence to Rome about 1.5 hours.\n\nSave this route for your Italy trip 🍕",
+  "tags": "#Italy #ItalyTravel #Venice #Florence #AmalfiCoast",
+  "theme": "forest",
+  "tags_all": "#Italy #ItalyTravel #Venice #Florence #AmalfiCoast #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "region": "Europe"
+ },
+ {
+  "theme": "classic",
+  "flag": "🇺🇸",
+  "title": [
+   "Washington DC In",
+   "4 Days"
+  ],
+  "tsize": 80,
+  "ribbon": "Tourist Map · Monuments & Museums",
+  "hero": "photos/wp-united-states-capitol.jpg",
+  "days": [
+   {
+    "t": "National Mall West",
+    "s": "Lincoln Memorial · WWII Memorial · Washington Monument · White House"
+   },
+   {
+    "t": "Capitol Hill",
+    "s": "U.S. Capitol · Library of Congress · Supreme Court"
+   },
+   {
+    "t": "Smithsonian Day",
+    "s": "Air and Space Museum · Natural History Museum · National Gallery"
+   },
+   {
+    "t": "Tidal Basin & Georgetown",
+    "s": "Jefferson Memorial · Tidal Basin · Georgetown waterfront"
+   }
+  ],
+  "tips": [
+   "<b>Free entry:</b> most Smithsonian museums & the National Gallery of Art",
+   "<b>U.S. Capitol tours</b> are free; book in advance",
+   "<b>Washington Monument:</b> reserve timed tickets",
+   "<b>Cherry blossoms:</b> usually late March to early April"
+  ],
+  "caption": "Washington DC in 4 days 🇺🇸 Tourist map of monuments & museums\n\nDay 1 – National Mall West: Lincoln Memorial, WWII Memorial, Washington Monument, the White House\nDay 2 – Capitol Hill: U.S. Capitol, Library of Congress, Supreme Court\nDay 3 – Smithsonian Day: National Air and Space Museum, Natural History Museum, National Gallery of Art\nDay 4 – Tidal Basin & Georgetown: Jefferson Memorial, the Tidal Basin, Georgetown waterfront\n\nDid you know? Most Smithsonian museums are free to enter. When the Washington Monument was finished in 1884, it was the tallest structure in the world, until the Eiffel Tower overtook it in 1889.\n\nTip: The Lincoln Memorial is open 24 hours and is beautiful lit up at night.\n\nSave this map for your DC trip 🏛️",
+  "tags": "#WashingtonDC #DC #NationalMall #USATravel #Smithsonian",
+  "id": "washingtondc",
+  "kind": "city",
+  "stops": [
+   {
+    "name": "Lincoln Memorial",
+    "day": 1,
+    "geo": "Lincoln Memorial, Washington DC",
+    "photo": "photos/wp-lincoln-memorial.jpg"
+   },
+   {
+    "name": "Washington Monument",
+    "day": 1,
+    "geo": "Washington Monument, Washington DC",
+    "photo": "photos/wp-washington-monument.jpg"
+   },
+   {
+    "name": "White House",
+    "day": 1,
+    "geo": "White House, Washington DC",
+    "photo": "photos/wp-white-house.jpg"
+   },
+   {
+    "name": "WWII Memorial",
+    "day": 1,
+    "geo": "National World War II Memorial, Washington DC",
+    "photo": null
+   },
+   {
+    "name": "U.S. Capitol",
+    "day": 2,
+    "geo": "United States Capitol, Washington DC",
+    "photo": "photos/wp-united-states-capitol.jpg"
+   },
+   {
+    "name": "Library of Congress",
+    "day": 2,
+    "geo": "Thomas Jefferson Building, Washington DC",
+    "photo": null
+   },
+   {
+    "name": "Supreme Court",
+    "day": 2,
+    "geo": "Supreme Court of the United States, Washington DC",
+    "photo": null
+   },
+   {
+    "name": "Air and Space Museum",
+    "day": 3,
+    "geo": "National Air and Space Museum, Washington DC",
+    "photo": "photos/wp-national-air-and-space-museum.jpg"
+   },
+   {
+    "name": "Natural History Museum",
+    "day": 3,
+    "geo": "National Museum of Natural History, Washington DC",
+    "photo": "photos/wp-national-museum-of-natural-history.jpg"
+   },
+   {
+    "name": "Jefferson Memorial",
+    "day": 4,
+    "geo": "Jefferson Memorial, Washington DC",
+    "photo": "photos/wp-jefferson-memorial.jpg"
+   },
+   {
+    "name": "Georgetown",
+    "day": 4,
+    "geo": "Georgetown Waterfront Park, Washington DC",
+    "photo": null
+   }
+  ],
+  "tags_all": "#WashingtonDC #DC #NationalMall #USATravel #Smithsonian #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "region": "USA"
+ },
+ {
+  "theme": "sunset",
+  "flag": "🇺🇸",
+  "title": [
+   "San Francisco In",
+   "4 Days"
+  ],
+  "tsize": 76,
+  "ribbon": "Tourist Map · Top Attractions",
+  "hero": "photos/wp-golden-gate-bridge.jpg",
+  "inset_sub": "Day 4 · about 45 min drive",
+  "days": [
+   {
+    "t": "Golden Gate & Presidio",
+    "s": "Golden Gate Bridge · Palace of Fine Arts · Crissy Field"
+   },
+   {
+    "t": "Alcatraz & North Beach",
+    "s": "Alcatraz · Fisherman's Wharf · Lombard Street · Coit Tower"
+   },
+   {
+    "t": "Neighborhoods & Parks",
+    "s": "Chinatown · Painted Ladies · Golden Gate Park · Twin Peaks"
+   },
+   {
+    "t": "Day Trip: Muir Woods",
+    "s": "Giant redwoods · Sausalito"
+   }
+  ],
+  "tips": [
+   "<b>Alcatraz:</b> book weeks ahead; ferries leave from Pier 33",
+   "<b>Muir Woods:</b> parking or shuttle reservation required",
+   "<b>Bring layers:</b> summer fog is real",
+   "<b>Cable cars:</b> board at Powell & Market"
+  ],
+  "caption": "San Francisco in 4 days 🇺🇸🌉 Tourist map of the top attractions\n\nDay 1 – Golden Gate & Presidio: Golden Gate Bridge, Palace of Fine Arts, Crissy Field\nDay 2 – Alcatraz & North Beach: Alcatraz Island, Fisherman's Wharf, Lombard Street, Coit Tower\nDay 3 – Neighborhoods & Parks: Chinatown, the Painted Ladies, Golden Gate Park, Twin Peaks\nDay 4 – Day trip: Muir Woods redwoods & Sausalito\n\nDid you know? The Golden Gate Bridge opened in 1937, and its famous colour is called \"International Orange\". Lombard Street's steep block packs in eight hairpin turns.\n\nTip: Alcatraz tours often sell out, so book as early as you can.\n\nSave this map for your California trip 🧡",
+  "tags": "#SanFrancisco #GoldenGateBridge #California #USATravel #Alcatraz",
+  "id": "sanfrancisco",
+  "kind": "city",
+  "stops": [
+   {
+    "name": "Golden Gate Bridge",
+    "day": 1,
+    "geo": "Golden Gate Bridge Welcome Center, San Francisco",
+    "photo": "photos/wp-golden-gate-bridge.jpg"
+   },
+   {
+    "name": "Palace of Fine Arts",
+    "day": 1,
+    "geo": "Palace of Fine Arts, San Francisco",
+    "photo": "photos/wp-palace-of-fine-arts.jpg"
+   },
+   {
+    "name": "Alcatraz Island",
+    "day": 2,
+    "geo": "Alcatraz Island, San Francisco",
+    "photo": "photos/wp-alcatraz-island.jpg"
+   },
+   {
+    "name": "Fisherman's Wharf",
+    "day": 2,
+    "geo": "Pier 39, San Francisco",
+    "photo": null
+   },
+   {
+    "name": "Lombard Street",
+    "day": 2,
+    "geo": "Lombard Street, San Francisco 94133",
+    "photo": "photos/wp-lombard-street-san-francisco.jpg"
+   },
+   {
+    "name": "Coit Tower",
+    "day": 2,
+    "geo": "Coit Tower, San Francisco",
+    "photo": "photos/wp-coit-tower.jpg"
+   },
+   {
+    "name": "Chinatown",
+    "day": 3,
+    "geo": "Dragon Gate, Chinatown, San Francisco",
+    "photo": "photos/wp-chinatown-san-francisco.jpg"
+   },
+   {
+    "name": "Painted Ladies",
+    "day": 3,
+    "geo": "Alamo Square, San Francisco",
+    "photo": "photos/wp-painted-ladies.jpg"
+   },
+   {
+    "name": "Golden Gate Park",
+    "day": 3,
+    "geo": "de Young Museum, San Francisco",
+    "photo": "photos/wp-golden-gate-park.jpg"
+   },
+   {
+    "name": "Twin Peaks",
+    "day": 3,
+    "geo": "Twin Peaks, San Francisco",
+    "photo": null
+   }
+  ],
+  "tags_all": "#SanFrancisco #GoldenGateBridge #California #USATravel #Alcatraz #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "region": "USA"
+ },
+ {
+  "theme": "ocean",
+  "flag": "🇺🇸",
+  "title": [
+   "Chicago In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Top Attractions",
+  "hero": "photos/wp-cloud-gate.jpg",
+  "days": [
+   {
+    "t": "Loop & Millennium Park",
+    "s": "Cloud Gate · Art Institute · Willis Tower Skydeck"
+   },
+   {
+    "t": "River & Lakefront",
+    "s": "Riverwalk · architecture boat tour · Magnificent Mile · Navy Pier"
+   },
+   {
+    "t": "Museums & North Side",
+    "s": "Buckingham Fountain · Field Museum · Lincoln Park Zoo · Wrigley Field"
+   }
+  ],
+  "tips": [
+   "<b>Must do:</b> an architecture boat tour on the Chicago River",
+   "<b>Lincoln Park Zoo</b> is free to visit",
+   "<b>Getting around:</b> tap to pay on the CTA \"L\" trains",
+   "<b>Best time:</b> May to October"
+  ],
+  "caption": "Chicago in 3 days 🇺🇸 Tourist map of the top attractions\n\nDay 1 – Loop & Millennium Park: Cloud Gate (\"The Bean\"), Art Institute of Chicago, Willis Tower Skydeck\nDay 2 – River & Lakefront: Chicago Riverwalk, architecture boat tour, Magnificent Mile, Navy Pier\nDay 3 – Museums & North Side: Buckingham Fountain, Field Museum, Lincoln Park Zoo, Wrigley Field\n\nDid you know? Cloud Gate is made of 168 stainless-steel plates welded together. The Field Museum is home to SUE, one of the most complete T. rex skeletons ever found, and Wrigley Field has hosted the Cubs since 1916.\n\nTip: Lincoln Park Zoo is one of the few free zoos in the U.S.\n\nSave this map for your Chicago trip 🍕",
+  "tags": "#Chicago #ChicagoTravel #TheBean #USATravel #WindyCity",
+  "id": "chicago",
+  "kind": "city",
+  "stops": [
+   {
+    "name": "Cloud Gate",
+    "day": 1,
+    "geo": "Cloud Gate, Chicago",
+    "photo": "photos/wp-cloud-gate.jpg"
+   },
+   {
+    "name": "Art Institute",
+    "day": 1,
+    "geo": "Art Institute of Chicago",
+    "photo": null
+   },
+   {
+    "name": "Willis Tower",
+    "day": 1,
+    "geo": "Willis Tower, Chicago",
+    "photo": "photos/wp-willis-tower.jpg"
+   },
+   {
+    "name": "Chicago Riverwalk",
+    "day": 2,
+    "geo": "Chicago Riverwalk",
+    "photo": null
+   },
+   {
+    "name": "Magnificent Mile",
+    "day": 2,
+    "geo": "Chicago Water Tower",
+    "photo": null
+   },
+   {
+    "name": "Navy Pier",
+    "day": 2,
+    "geo": "Navy Pier, Chicago",
+    "photo": null
+   },
+   {
+    "name": "Buckingham Fountain",
+    "day": 3,
+    "geo": "Buckingham Fountain, Chicago",
+    "photo": "photos/wp-buckingham-fountain.jpg"
+   },
+   {
+    "name": "Field Museum",
+    "day": 3,
+    "geo": "Field Museum, Chicago",
+    "photo": null
+   }
+  ],
+  "tags_all": "#Chicago #ChicagoTravel #TheBean #USATravel #WindyCity #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "region": "USA"
+ },
+ {
+  "theme": "royal",
+  "flag": "🇺🇸",
+  "title": [
+   "Boston In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Freedom Trail & More",
+  "hero": "photos/wp-massachusetts-state-house.jpg",
+  "days": [
+   {
+    "t": "The Freedom Trail",
+    "s": "Boston Common · State House · Faneuil Hall · Old North Church · USS Constitution"
+   },
+   {
+    "t": "Back Bay & Fenway",
+    "s": "Public Garden · Trinity Church · Copley Square · Fenway Park"
+   },
+   {
+    "t": "Cambridge & Seaport",
+    "s": "Harvard Yard · MIT · Seaport waterfront"
+   }
+  ],
+  "tips": [
+   "<b>Freedom Trail:</b> follow the red line through 16 historic sites",
+   "<b>Swan Boats</b> run in the Public Garden in spring & summer",
+   "<b>Fenway Park</b> offers ballpark tours",
+   "<b>Peak foliage:</b> usually mid to late October"
+  ],
+  "caption": "Boston in 3 days 🇺🇸 Tourist map: the Freedom Trail & more\n\nDay 1 – The Freedom Trail: Boston Common, Massachusetts State House, Faneuil Hall, Old North Church, USS Constitution\nDay 2 – Back Bay & Fenway: Public Garden, Trinity Church, Copley Square, Fenway Park\nDay 3 – Cambridge & Seaport: Harvard Yard, MIT, the Seaport waterfront\n\nDid you know? Boston Common, set aside in 1634, is the oldest public park in the U.S. Fenway Park opened in 1912 and is the oldest ballpark in Major League Baseball. USS Constitution is the oldest commissioned warship still afloat in the world.\n\nTip: The 2.5-mile Freedom Trail is marked by a red line on the pavement, so you can follow it without a map.\n\nSave this map for your Boston trip 🦞",
+  "tags": "#Boston #FreedomTrail #Massachusetts #USATravel #NewEngland",
+  "id": "boston",
+  "kind": "city",
+  "stops": [
+   {
+    "name": "Boston Common",
+    "day": 1,
+    "geo": "Boston Common",
+    "photo": null
+   },
+   {
+    "name": "State House",
+    "day": 1,
+    "geo": "Massachusetts State House",
+    "photo": "photos/wp-massachusetts-state-house.jpg"
+   },
+   {
+    "name": "Faneuil Hall",
+    "day": 1,
+    "geo": "Faneuil Hall, Boston",
+    "photo": "photos/wp-faneuil-hall.jpg"
+   },
+   {
+    "name": "Old North Church",
+    "day": 1,
+    "geo": "Old North Church, Boston",
+    "photo": "photos/wp-old-north-church.jpg"
+   },
+   {
+    "name": "USS Constitution",
+    "day": 1,
+    "geo": "USS Constitution, Charlestown",
+    "photo": null
+   },
+   {
+    "name": "Public Garden",
+    "day": 2,
+    "geo": "Boston Public Garden",
+    "photo": null
+   },
+   {
+    "name": "Trinity Church",
+    "day": 2,
+    "geo": "Trinity Church, Copley Square, Boston",
+    "photo": "photos/wp-trinity-church-boston.jpg"
+   },
+   {
+    "name": "Fenway Park",
+    "day": 2,
+    "geo": "Fenway Park, Boston",
+    "photo": "photos/wp-fenway-park.jpg"
+   },
+   {
+    "name": "Harvard Yard",
+    "day": 3,
+    "geo": "Harvard Yard, Cambridge",
+    "photo": null
+   },
+   {
+    "name": "MIT",
+    "day": 3,
+    "geo": "Massachusetts Institute of Technology, Cambridge",
+    "photo": null
+   },
+   {
+    "name": "Seaport",
+    "day": 3,
+    "geo": "Seaport Boulevard, Boston",
+    "photo": null
+   }
+  ],
+  "tags_all": "#Boston #FreedomTrail #Massachusetts #USATravel #NewEngland #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "region": "USA"
+ },
+ {
+  "theme": "sunset",
+  "flag": "🌺",
+  "title": [
+   "Oahu In",
+   "4 Days"
+  ],
+  "ribbon": "Hawaii Island Map · Top Spots",
+  "hero": "photos/wp-waikiki.jpg",
+  "days": [
+   {
+    "t": "Waikiki & Diamond Head",
+    "s": "Sunrise hike · Waikiki Beach · surf lesson"
+   },
+   {
+    "t": "Honolulu History",
+    "s": "Pearl Harbor · ʻIolani Palace · Chinatown"
+   },
+   {
+    "t": "East Side Beaches",
+    "s": "Hanauma Bay snorkeling · Lanikai Beach"
+   },
+   {
+    "t": "North Shore",
+    "s": "Kualoa Ranch · Haleʻiwa town · Waimea Bay"
+   }
+  ],
+  "tips": [
+   "<b>Reserve ahead:</b> Diamond Head & Hanauma Bay entry",
+   "<b>USS Arizona Memorial:</b> reserve tickets online",
+   "<b>North Shore waves</b> are huge in winter, calmer in summer",
+   "<b>Reef-safe sunscreen</b> only"
+  ],
+  "caption": "Oahu in 4 days 🌺 Hawaii island map\n\nDay 1 – Waikiki & Diamond Head: sunrise hike, Waikiki Beach, a surf lesson\nDay 2 – Honolulu History: Pearl Harbor, ʻIolani Palace, Chinatown\nDay 3 – East Side Beaches: snorkeling at Hanauma Bay, Lanikai Beach\nDay 4 – North Shore: Kualoa Ranch, Haleʻiwa town, Waimea Bay\n\nDid you know? ʻIolani Palace was the home of Hawaii's last monarchs, and it's the only official royal residence in the United States. Kualoa Ranch's valleys have appeared in films like Jurassic Park.\n\nTip: Out-of-state visitors need reservations for both Diamond Head and Hanauma Bay, so book before your trip.\n\nSave this map for your Hawaii trip 🏝️",
+  "tags": "#Oahu #Hawaii #Honolulu #Waikiki #NorthShore",
+  "id": "oahu",
+  "kind": "city",
+  "stops": [
+   {
+    "name": "Waikiki Beach",
+    "day": 1,
+    "geo": "Waikiki Beach, Honolulu",
+    "photo": "photos/wp-waikiki.jpg"
+   },
+   {
+    "name": "Diamond Head",
+    "day": 1,
+    "geo": "Diamond Head State Monument",
+    "photo": "photos/wp-diamond-head-hawaii.jpg"
+   },
+   {
+    "name": "Pearl Harbor",
+    "day": 2,
+    "geo": "Pearl Harbor National Memorial",
+    "photo": "photos/wp-pearl-harbor-national-memorial.jpg"
+   },
+   {
+    "name": "ʻIolani Palace",
+    "day": 2,
+    "geo": "Iolani Palace, Honolulu",
+    "photo": "photos/wp-iolani-palace.jpg"
+   },
+   {
+    "name": "Hanauma Bay",
+    "day": 3,
+    "geo": "Hanauma Bay",
+    "photo": "photos/wp-hanauma-bay.jpg"
+   },
+   {
+    "name": "Lanikai Beach",
+    "day": 3,
+    "geo": "Lanikai Beach",
+    "photo": null
+   },
+   {
+    "name": "Kualoa Ranch",
+    "day": 4,
+    "geo": "Kualoa Ranch",
+    "photo": null
+   },
+   {
+    "name": "Waimea Bay",
+    "day": 4,
+    "geo": "Waimea Bay Beach Park",
+    "photo": "photos/wp-waimea-bay-hawaii.jpg"
+   },
+   {
+    "name": "Haleʻiwa",
+    "day": 4,
+    "geo": "Haleiwa, Hawaii",
+    "photo": null
+   }
+  ],
+  "tags_all": "#Oahu #Hawaii #Honolulu #Waikiki #NorthShore #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "region": "USA"
+ },
+ {
+  "theme": "forest",
+  "kind": "country",
+  "highlight": [
+   "state:California"
+  ],
+  "flag": "🇺🇸",
+  "title": [
+   "California In",
+   "10 Days"
+  ],
+  "tsize": 80,
+  "ribbon": "Road Trip Map · Coast & Parks",
+  "hero": "photos/wp-bixby-creek-bridge.jpg",
+  "attr": "Map: Esri, Natural Earth",
+  "ndays": 10,
+  "days": [
+   {
+    "lab": "Day 1–2",
+    "c": 1,
+    "t": "San Francisco · Golden Gate"
+   },
+   {
+    "lab": "Day 3–4",
+    "c": 3,
+    "t": "Yosemite Valley"
+   },
+   {
+    "lab": "Day 5",
+    "c": 5,
+    "t": "Monterey & Carmel"
+   },
+   {
+    "lab": "Day 6",
+    "c": 6,
+    "t": "Big Sur · Bixby Bridge"
+   },
+   {
+    "lab": "Day 7",
+    "c": 7,
+    "t": "Santa Barbara"
+   },
+   {
+    "lab": "Day 8–9",
+    "c": 8,
+    "t": "Los Angeles"
+   },
+   {
+    "lab": "Day 10",
+    "c": 10,
+    "t": "San Diego"
+   }
+  ],
+  "tips": [
+   "<b>Big Sur:</b> check Highway 1 conditions before you go",
+   "<b>Yosemite:</b> check if peak-season reservations apply",
+   "<b>Parks pass:</b> America the Beautiful covers national parks",
+   "<b>Drive south</b> for ocean-side views"
+  ],
+  "caption": "California in 10 days 🇺🇸🚗 Coast & parks road trip\n\nDay 1–2 – San Francisco: Golden Gate Bridge, Alcatraz\nDay 3–4 – Yosemite Valley: El Capitan, Half Dome views, waterfalls\nDay 5 – Monterey & Carmel: Monterey Bay Aquarium, 17-Mile Drive\nDay 6 – Big Sur: Bixby Creek Bridge, McWay Falls\nDay 7 – Santa Barbara: the Old Mission, State Street, beaches\nDay 8–9 – Los Angeles: Hollywood, Griffith Observatory, Santa Monica\nDay 10 – San Diego: Balboa Park, La Jolla Cove\n\nDid you know? Bixby Creek Bridge was finished in 1932 and is one of the most photographed bridges in California. El Capitan rises about 3,000 feet from the floor of Yosemite Valley.\n\nTip: Landslides sometimes close parts of Highway 1 through Big Sur, so check Caltrans road conditions before you set off.\n\nSave this route for your California road trip 🌊",
+  "tags": "#California #RoadTrip #BigSur #Yosemite #USATravel",
+  "id": "california",
+  "stops": [
+   {
+    "name": "San Francisco",
+    "day": 1,
+    "geo": "San Francisco, California",
+    "photo": "photos/wp-golden-gate-bridge.jpg",
+    "daytxt": "Day 1–2"
+   },
+   {
+    "name": "Yosemite",
+    "day": 3,
+    "geo": "Yosemite Valley",
+    "photo": "photos/wp-yosemite-valley.jpg",
+    "daytxt": "Day 3–4"
+   },
+   {
+    "name": "Monterey",
+    "day": 5,
+    "geo": "Monterey, California",
+    "photo": "photos/wp-monterey-bay-aquarium.jpg",
+    "daytxt": "Day 5"
+   },
+   {
+    "name": "Big Sur",
+    "day": 6,
+    "geo": "Bixby Creek Bridge",
+    "photo": "photos/wp-bixby-creek-bridge.jpg",
+    "daytxt": "Day 6"
+   },
+   {
+    "name": "Santa Barbara",
+    "day": 7,
+    "geo": "Santa Barbara, California",
+    "photo": "photos/wp-mission-santa-barbara.jpg",
+    "daytxt": "Day 7"
+   },
+   {
+    "name": "Los Angeles",
+    "day": 8,
+    "geo": "Los Angeles, California",
+    "photo": "photos/wp-hollywood-sign.jpg",
+    "daytxt": "Day 8–9"
+   },
+   {
+    "name": "San Diego",
+    "day": 10,
+    "geo": "San Diego, California",
+    "photo": null,
+    "daytxt": "Day 10"
+   }
+  ],
+  "route": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "tags_all": "#California #RoadTrip #BigSur #Yosemite #USATravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "region": "USA"
+ },
+ {
+  "theme": "classic",
+  "flag": "🇬🇧",
+  "title": [
+   "London In",
+   "4 Days"
+  ],
+  "ribbon": "Tourist Map · Top Attractions",
+  "hero": "photos/wp-tower-bridge.jpg",
+  "days": [
+   {
+    "t": "Royal Westminster",
+    "s": "Big Ben · Westminster Abbey · London Eye · Buckingham Palace"
+   },
+   {
+    "t": "Tower & The City",
+    "s": "Tower of London · Tower Bridge · St Paul's · Borough Market"
+   },
+   {
+    "t": "Museums & West End",
+    "s": "British Museum · Covent Garden · Trafalgar Square · a West End show"
+   },
+   {
+    "t": "Kensington & Notting Hill",
+    "s": "Natural History Museum · Hyde Park · Portobello Road"
+   }
+  ],
+  "tips": [
+   "<b>Free museums:</b> British Museum, Natural History Museum & more",
+   "<b>Tube & buses:</b> tap contactless; daily fares are capped",
+   "<b>Changing of the Guard:</b> check the schedule on the day",
+   "<b>Tower of London:</b> see the Crown Jewels early"
+  ],
+  "caption": "London in 4 days 🇬🇧 Tourist map of the top attractions\n\nDay 1 – Royal Westminster: Big Ben, Westminster Abbey, London Eye, Buckingham Palace\nDay 2 – Tower & The City: Tower of London, Tower Bridge, St Paul's Cathedral, Borough Market\nDay 3 – Museums & West End: British Museum, Covent Garden, Trafalgar Square, a West End show\nDay 4 – Kensington & Notting Hill: Natural History Museum, Hyde Park, Portobello Road\n\nDid you know? \"Big Ben\" is actually the name of the great bell; the tower is the Elizabeth Tower. Tower Bridge opened in 1894, and the Crown Jewels are kept at the Tower of London.\n\nTip: The British Museum and the Natural History Museum are free to enter.\n\nSave this map for your London trip ☕",
+  "tags": "#London #LondonTravel #UK #VisitLondon #LondonItinerary",
+  "id": "london",
+  "kind": "city",
+  "stops": [
+   {
+    "name": "Big Ben",
+    "day": 1,
+    "geo": "Elizabeth Tower, London",
+    "photo": "photos/wp-big-ben.jpg"
+   },
+   {
+    "name": "Westminster Abbey",
+    "day": 1,
+    "geo": "Westminster Abbey",
+    "photo": "photos/wp-westminster-abbey.jpg"
+   },
+   {
+    "name": "London Eye",
+    "day": 1,
+    "geo": "London Eye",
+    "photo": "photos/wp-london-eye.jpg"
+   },
+   {
+    "name": "Buckingham Palace",
+    "day": 1,
+    "geo": "Buckingham Palace",
+    "photo": "photos/wp-buckingham-palace.jpg"
+   },
+   {
+    "name": "Tower of London",
+    "day": 2,
+    "geo": "Tower of London",
+    "photo": null
+   },
+   {
+    "name": "Tower Bridge",
+    "day": 2,
+    "geo": "Tower Bridge, London",
+    "photo": "photos/wp-tower-bridge.jpg"
+   },
+   {
+    "name": "St Paul's Cathedral",
+    "day": 2,
+    "geo": "St Paul's Cathedral, London",
+    "photo": "photos/wp-st-paul-s-cathedral.jpg"
+   },
+   {
+    "name": "British Museum",
+    "day": 3,
+    "geo": "British Museum",
+    "photo": "photos/wp-british-museum.jpg"
+   },
+   {
+    "name": "Covent Garden",
+    "day": 3,
+    "geo": "Covent Garden Market, London",
+    "photo": null
+   },
+   {
+    "name": "Trafalgar Square",
+    "day": 3,
+    "geo": "Trafalgar Square, London",
+    "photo": null
+   },
+   {
+    "name": "Natural History Museum",
+    "day": 4,
+    "geo": "Natural History Museum, London",
+    "photo": null
+   },
+   {
+    "name": "Notting Hill",
+    "day": 4,
+    "geo": "Portobello Road, London",
+    "photo": null
+   }
+  ],
+  "tags_all": "#London #LondonTravel #UK #VisitLondon #LondonItinerary #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "region": "UK"
+ },
+ {
+  "theme": "royal",
+  "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+  "title": [
+   "Edinburgh In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Castles & Views",
+  "hero": "photos/wp-edinburgh-castle.jpg",
+  "days": [
+   {
+    "t": "Old Town",
+    "s": "Edinburgh Castle · Royal Mile · St Giles' · Victoria Street"
+   },
+   {
+    "t": "Holyrood & the Hills",
+    "s": "Holyrood Palace · Arthur's Seat · Calton Hill sunset"
+   },
+   {
+    "t": "New Town & Leith",
+    "s": "Scott Monument · Dean Village · Royal Yacht Britannia"
+   }
+  ],
+  "tips": [
+   "<b>Edinburgh Castle:</b> book timed tickets online",
+   "<b>Arthur's Seat:</b> allow 1–2 hours for the climb",
+   "<b>August festivals:</b> book rooms early",
+   "<b>Wear good shoes</b> for hills & cobbles"
+  ],
+  "caption": "Edinburgh in 3 days 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Tourist map of castles & views\n\nDay 1 – Old Town: Edinburgh Castle, Royal Mile, St Giles' Cathedral, Victoria Street\nDay 2 – Holyrood & the Hills: Palace of Holyroodhouse, Arthur's Seat, sunset on Calton Hill\nDay 3 – New Town & Leith: Scott Monument, Dean Village, Royal Yacht Britannia\n\nDid you know? Edinburgh Castle sits on Castle Rock, the plug of an extinct volcano. The Old and New Towns are a UNESCO World Heritage Site, and the Scott Monument is one of the largest monuments to a writer anywhere in the world.\n\nTip: In August the city hosts the Fringe and other festivals, so book accommodation well ahead.\n\nSave this map for your Scotland trip 🏰",
+  "tags": "#Edinburgh #Scotland #VisitScotland #UKTravel #EdinburghCastle",
+  "id": "edinburgh",
+  "kind": "city",
+  "stops": [
+   {
+    "name": "Edinburgh Castle",
+    "day": 1,
+    "geo": "Edinburgh Castle",
+    "photo": "photos/wp-edinburgh-castle.jpg"
+   },
+   {
+    "name": "St Giles' Cathedral",
+    "day": 1,
+    "geo": "St Giles' Cathedral, Edinburgh",
+    "photo": "photos/wp-st-giles-cathedral.jpg"
+   },
+   {
+    "name": "Victoria Street",
+    "day": 1,
+    "geo": "Victoria Street, Edinburgh",
+    "photo": null
+   },
+   {
+    "name": "National Museum",
+    "day": 1,
+    "geo": "National Museum of Scotland",
+    "photo": null
+   },
+   {
+    "name": "Holyrood Palace",
+    "day": 2,
+    "geo": "Palace of Holyroodhouse",
+    "photo": "photos/wp-holyrood-palace.jpg"
+   },
+   {
+    "name": "Arthur's Seat",
+    "day": 2,
+    "geo": "Arthur's Seat, Edinburgh",
+    "photo": "photos/wp-arthur-s-seat.jpg"
+   },
+   {
+    "name": "Calton Hill",
+    "day": 2,
+    "geo": "Calton Hill, Edinburgh",
+    "photo": "photos/wp-calton-hill.jpg"
+   },
+   {
+    "name": "Scott Monument",
+    "day": 3,
+    "geo": "Scott Monument, Edinburgh",
+    "photo": "photos/wp-scott-monument.jpg"
+   },
+   {
+    "name": "Dean Village",
+    "day": 3,
+    "geo": "Dean Village, Edinburgh",
+    "photo": "photos/wp-dean-village.jpg"
+   },
+   {
+    "name": "Royal Yacht Britannia",
+    "day": 3,
+    "geo": "Royal Yacht Britannia, Leith",
+    "photo": "photos/wp-hmy-britannia.jpg"
+   }
+  ],
+  "tags_all": "#Edinburgh #Scotland #VisitScotland #UKTravel #EdinburghCastle #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "region": "UK"
+ },
+ {
+  "theme": "forest",
+  "kind": "country",
+  "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+  "title": [
+   "Scotland In",
+   "7 Days"
+  ],
+  "ribbon": "Road Trip Map · Highlands & Skye",
+  "hero": "photos/wp-eilean-donan.jpg",
+  "attr": "Map: Esri, Natural Earth",
+  "ndays": 7,
+  "days": [
+   {
+    "lab": "Day 1",
+    "c": 1,
+    "t": "Edinburgh · Castle & Royal Mile"
+   },
+   {
+    "lab": "Day 2",
+    "c": 2,
+    "t": "Stirling Castle"
+   },
+   {
+    "lab": "Day 3",
+    "c": 3,
+    "t": "Glencoe · Highland valleys"
+   },
+   {
+    "lab": "Day 4",
+    "c": 4,
+    "t": "Glenfinnan Viaduct"
+   },
+   {
+    "lab": "Day 5",
+    "c": 5,
+    "t": "Isle of Skye · Old Man of Storr"
+   },
+   {
+    "lab": "Day 6",
+    "c": 6,
+    "t": "Eilean Donan & Loch Ness"
+   },
+   {
+    "lab": "Day 7",
+    "c": 7,
+    "t": "Inverness"
+   }
+  ],
+  "tips": [
+   "<b>Single-track roads:</b> use passing places, allow extra time",
+   "<b>Jacobite steam train</b> runs in the warmer months",
+   "<b>Summer midges:</b> pack insect repellent",
+   "<b>Skye:</b> book accommodation early"
+  ],
+  "caption": "Scotland in 7 days 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Highlands & Skye road trip\n\nDay 1 – Edinburgh: Edinburgh Castle, Royal Mile\nDay 2 – Stirling Castle\nDay 3 – Glencoe: dramatic Highland valleys\nDay 4 – Glenfinnan Viaduct\nDay 5 – Isle of Skye: Old Man of Storr, Quiraing, Portree\nDay 6 – Eilean Donan Castle & Loch Ness\nDay 7 – Inverness\n\nDid you know? The Glenfinnan Viaduct carried the Hogwarts Express in the Harry Potter films, and the Jacobite steam train still crosses it. Loch Ness holds more fresh water than all the lakes in England and Wales combined.\n\nTip: Many Highland roads are single-track, so pull into passing places to let others by.\n\nSave this route for your Scotland road trip 🏞️",
+  "tags": "#Scotland #ScottishHighlands #IsleOfSkye #RoadTrip #VisitScotland",
+  "id": "scotland",
+  "stops": [
+   {
+    "name": "Edinburgh",
+    "day": 1,
+    "geo": "Edinburgh",
+    "photo": "photos/wp-edinburgh-castle.jpg",
+    "daytxt": "Day 1"
+   },
+   {
+    "name": "Stirling Castle",
+    "day": 2,
+    "geo": "Stirling Castle",
+    "photo": "photos/wp-stirling-castle.jpg",
+    "daytxt": "Day 2"
+   },
+   {
+    "name": "Glencoe",
+    "day": 3,
+    "geo": "Glencoe, Highland",
+    "photo": null,
+    "daytxt": "Day 3"
+   },
+   {
+    "name": "Glenfinnan Viaduct",
+    "day": 4,
+    "geo": "Glenfinnan Viaduct",
+    "photo": "photos/wp-glenfinnan-viaduct.jpg",
+    "daytxt": "Day 4"
+   },
+   {
+    "name": "Isle of Skye",
+    "day": 5,
+    "geo": "Old Man of Storr",
+    "photo": "photos/wp-old-man-of-storr.jpg",
+    "daytxt": "Day 5"
+   },
+   {
+    "name": "Eilean Donan",
+    "day": 6,
+    "geo": "Eilean Donan Castle",
+    "photo": "photos/wp-eilean-donan.jpg",
+    "daytxt": "Day 6"
+   },
+   {
+    "name": "Loch Ness",
+    "day": 6,
+    "geo": "Urquhart Castle",
+    "photo": "photos/wp-urquhart-castle.jpg",
+    "daytxt": "Day 6"
+   },
+   {
+    "name": "Inverness",
+    "day": 7,
+    "geo": "Inverness",
+    "photo": null,
+    "daytxt": "Day 7"
+   }
+  ],
+  "route": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "tags_all": "#Scotland #ScottishHighlands #IsleOfSkye #RoadTrip #VisitScotland #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "region": "UK"
+ },
+ {
+  "theme": "sunset",
+  "kind": "country",
+  "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+  "title": [
+   "England In",
+   "10 Days"
+  ],
+  "tsize": 86,
+  "ribbon": "Road Trip Map · Castles & Villages",
+  "hero": "photos/wp-bibury.jpg",
+  "attr": "Map: Esri, Natural Earth",
+  "ndays": 10,
+  "days": [
+   {
+    "lab": "Day 1–2",
+    "c": 1,
+    "t": "London"
+   },
+   {
+    "lab": "Day 3",
+    "c": 3,
+    "t": "Windsor Castle"
+   },
+   {
+    "lab": "Day 4",
+    "c": 4,
+    "t": "Stonehenge & Bath"
+   },
+   {
+    "lab": "Day 5",
+    "c": 5,
+    "t": "The Cotswolds"
+   },
+   {
+    "lab": "Day 6",
+    "c": 6,
+    "t": "Oxford"
+   },
+   {
+    "lab": "Day 7",
+    "c": 7,
+    "t": "Stratford-upon-Avon"
+   },
+   {
+    "lab": "Day 8–9",
+    "c": 8,
+    "t": "York"
+   },
+   {
+    "lab": "Day 10",
+    "c": 10,
+    "t": "Lake District"
+   }
+  ],
+  "tips": [
+   "<b>Car or train:</b> a car is easiest for the Cotswolds & Lakes",
+   "<b>Stonehenge:</b> book timed tickets",
+   "<b>Windsor Castle</b> can close for royal events, so check first",
+   "<b>York:</b> walk the city walls for free"
+  ],
+  "caption": "England in 10 days 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Castles, cities & villages\n\nDay 1–2 – London\nDay 3 – Windsor Castle\nDay 4 – Stonehenge & Bath\nDay 5 – The Cotswolds\nDay 6 – Oxford\nDay 7 – Stratford-upon-Avon\nDay 8–9 – York\nDay 10 – The Lake District\n\nDid you know? Windsor Castle is the oldest and largest occupied castle in the world. The first stage of Stonehenge was built about 5,000 years ago, and William Shakespeare was born in Stratford-upon-Avon in 1564.\n\nTip: Trains work well between the cities, but a car makes the Cotswolds and the Lake District much easier.\n\nSave this route for your England trip 🫖",
+  "tags": "#England #UKTravel #Cotswolds #LakeDistrict #RoadTrip",
+  "id": "england",
+  "stops": [
+   {
+    "name": "London",
+    "day": 1,
+    "geo": "London",
+    "photo": "photos/wp-palace-of-westminster.jpg",
+    "daytxt": "Day 1–2"
+   },
+   {
+    "name": "Windsor Castle",
+    "day": 3,
+    "geo": "Windsor Castle",
+    "photo": "photos/wp-windsor-castle.jpg",
+    "daytxt": "Day 3"
+   },
+   {
+    "name": "Stonehenge",
+    "day": 4,
+    "geo": "Stonehenge",
+    "photo": "photos/wp-stonehenge.jpg",
+    "daytxt": "Day 4"
+   },
+   {
+    "name": "Bath",
+    "day": 4,
+    "geo": "Bath, Somerset",
+    "photo": "photos/wp-roman-baths-bath.jpg",
+    "daytxt": "Day 4"
+   },
+   {
+    "name": "Cotswolds",
+    "day": 5,
+    "geo": "Bibury",
+    "photo": "photos/wp-bibury.jpg",
+    "daytxt": "Day 5"
+   },
+   {
+    "name": "Oxford",
+    "day": 6,
+    "geo": "Oxford",
+    "photo": "photos/wp-radcliffe-camera.jpg",
+    "daytxt": "Day 6"
+   },
+   {
+    "name": "Stratford-upon-Avon",
+    "day": 7,
+    "geo": "Stratford-upon-Avon",
+    "photo": null,
+    "daytxt": "Day 7"
+   },
+   {
+    "name": "York",
+    "day": 8,
+    "geo": "York",
+    "photo": "photos/wp-york-minster.jpg",
+    "daytxt": "Day 8–9"
+   },
+   {
+    "name": "Lake District",
+    "day": 10,
+    "geo": "Bowness-on-Windermere",
+    "photo": "photos/wp-windermere.jpg",
+    "daytxt": "Day 10"
+   }
+  ],
+  "route": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "tags_all": "#England #UKTravel #Cotswolds #LakeDistrict #RoadTrip #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "region": "UK"
+ },
+ {
+  "theme": "ocean",
+  "flag": "🇳🇱",
+  "title": [
+   "Amsterdam In",
+   "4 Days"
+  ],
+  "tsize": 86,
+  "ribbon": "Tourist Map · Canals & Museums",
+  "hero": "photos/wp-rijksmuseum.jpg",
+  "inset_sub": "Day 4 · about 20 min by train",
+  "days": [
+   {
+    "t": "Museum Quarter",
+    "s": "Rijksmuseum · Van Gogh Museum · Vondelpark"
+   },
+   {
+    "t": "Canals & History",
+    "s": "Anne Frank House · Royal Palace · canal cruise · Jordaan"
+   },
+   {
+    "t": "Noord & East",
+    "s": "A'DAM Lookout · NEMO Science Museum · Albert Cuyp Market"
+   },
+   {
+    "t": "Day Trip: Zaanse Schans",
+    "s": "Historic windmills & wooden houses"
+   }
+  ],
+  "tips": [
+   "<b>Anne Frank House:</b> tickets sold online only",
+   "<b>Watch the bike lanes:</b> bikes have right of way",
+   "<b>Free ferries</b> cross the IJ to Amsterdam Noord",
+   "<b>Tulip season:</b> mid-April is usually best"
+  ],
+  "caption": "Amsterdam in 4 days 🇳🇱 Tourist map of canals & museums\n\nDay 1 – Museum Quarter: Rijksmuseum, Van Gogh Museum, Vondelpark\nDay 2 – Canals & History: Anne Frank House, Royal Palace, canal cruise, Jordaan\nDay 3 – Noord & East: A'DAM Lookout, NEMO Science Museum, Albert Cuyp Market\nDay 4 – Day trip: the windmills of Zaanse Schans\n\nDid you know? Amsterdam's 17th-century canal ring is a UNESCO World Heritage Site, and Rembrandt's \"The Night Watch\" hangs in the Rijksmuseum.\n\nTip: Free ferries behind Centraal Station take you across the IJ to the A'DAM Lookout in a few minutes.\n\nSave this map for your Amsterdam trip 🌷",
+  "tags": "#Amsterdam #Netherlands #Holland #VisitAmsterdam #Canals",
+  "id": "amsterdam",
+  "kind": "city",
+  "stops": [
+   {
+    "name": "Rijksmuseum",
+    "day": 1,
+    "geo": "Rijksmuseum, Amsterdam",
+    "photo": "photos/wp-rijksmuseum.jpg"
+   },
+   {
+    "name": "Van Gogh Museum",
+    "day": 1,
+    "geo": "Van Gogh Museum, Amsterdam",
+    "photo": null
+   },
+   {
+    "name": "Vondelpark",
+    "day": 1,
+    "geo": "Vondelpark, Amsterdam",
+    "photo": null
+   },
+   {
+    "name": "Anne Frank House",
+    "day": 2,
+    "geo": "Anne Frank House, Amsterdam",
+    "photo": null
+   },
+   {
+    "name": "Royal Palace",
+    "day": 2,
+    "geo": "Royal Palace of Amsterdam",
+    "photo": "photos/wp-royal-palace-of-amsterdam.jpg"
+   },
+   {
+    "name": "Canal Ring",
+    "day": 2,
+    "geo": "Herengracht 476, Amsterdam",
+    "photo": null
+   },
+   {
+    "name": "Jordaan",
+    "day": 2,
+    "geo": "Noordermarkt, Amsterdam",
+    "photo": null
+   },
+   {
+    "name": "A'DAM Lookout",
+    "day": 3,
+    "geo": "A'DAM Toren, Amsterdam",
+    "photo": null
+   },
+   {
+    "name": "NEMO Science Museum",
+    "day": 3,
+    "geo": "NEMO Science Museum, Amsterdam",
+    "photo": "photos/wp-nemo-museum.jpg"
+   },
+   {
+    "name": "Albert Cuyp Market",
+    "day": 3,
+    "geo": "Albert Cuypmarkt, Amsterdam",
+    "photo": null
+   }
+  ],
+  "inset": {
+   "box": [
+    20,
+    470,
+    230,
+    720
+   ],
+   "name": "Zaanse Schans",
+   "sub": "Day 4 · about 20 min by train",
+   "photo": "photos/wp-zaanse-schans.jpg"
+  },
+  "tags_all": "#Amsterdam #Netherlands #Holland #VisitAmsterdam #Canals #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "region": "Europe"
+ },
+ {
+  "theme": "royal",
+  "flag": "🇨🇿",
+  "title": [
+   "Prague In",
+   "4 Days"
+  ],
+  "ribbon": "Tourist Map · Old Town & Castle",
+  "hero": "photos/wp-charles-bridge.jpg",
+  "inset_sub": "Day 4 · about 3 h by bus",
+  "days": [
+   {
+    "t": "Old Town & New Town",
+    "s": "Old Town Square · Astronomical Clock · Wenceslas Square"
+   },
+   {
+    "t": "Castle District",
+    "s": "Charles Bridge · Prague Castle · St. Vitus · Lennon Wall"
+   },
+   {
+    "t": "Views & Vyšehrad",
+    "s": "Petřín Tower · Dancing House · Vyšehrad"
+   },
+   {
+    "t": "Day Trip: Český Krumlov",
+    "s": "Fairy-tale castle town on the Vltava"
+   }
+  ],
+  "tips": [
+   "<b>Charles Bridge</b> is almost empty at sunrise",
+   "<b>Astronomical Clock</b> puts on a show every hour",
+   "<b>Currency:</b> Czech koruna (CZK)",
+   "<b>Getting around:</b> trams + walking"
+  ],
+  "caption": "Prague in 4 days 🇨🇿 Tourist map of the Old Town & Castle\n\nDay 1 – Old Town & New Town: Old Town Square, Astronomical Clock, Wenceslas Square\nDay 2 – Castle District: Charles Bridge, Prague Castle, St. Vitus Cathedral, Lennon Wall\nDay 3 – Views & Vyšehrad: Petřín Lookout Tower, Dancing House, Vyšehrad fortress\nDay 4 – Day trip: Český Krumlov\n\nDid you know? Prague's Astronomical Clock dates from 1410 and is the oldest one still working. Prague Castle is one of the largest ancient castle complexes in the world.\n\nTip: Cross Charles Bridge at sunrise to have it almost to yourself.\n\nSave this map for your Prague trip 🍺",
+  "tags": "#Prague #CzechRepublic #Praha #EuropeTravel #CeskyKrumlov",
+  "id": "prague",
+  "kind": "city",
+  "stops": [
+   {
+    "name": "Old Town Square",
+    "day": 1,
+    "geo": "Old Town Square, Prague",
+    "photo": "photos/wp-old-town-square.jpg"
+   },
+   {
+    "name": "Astronomical Clock",
+    "day": 1,
+    "geo": "Prague astronomical clock",
+    "photo": "photos/wp-prague-astronomical-clock.jpg"
+   },
+   {
+    "name": "Wenceslas Square",
+    "day": 1,
+    "geo": "Wenceslas Square, Prague",
+    "photo": null
+   },
+   {
+    "name": "Charles Bridge",
+    "day": 2,
+    "geo": "Charles Bridge, Prague",
+    "photo": "photos/wp-charles-bridge.jpg"
+   },
+   {
+    "name": "Prague Castle",
+    "day": 2,
+    "geo": "Prague Castle",
+    "photo": "photos/wp-prague-castle.jpg"
+   },
+   {
+    "name": "St. Vitus Cathedral",
+    "day": 2,
+    "geo": "St. Vitus Cathedral, Prague",
+    "photo": "photos/wp-st-vitus-cathedral.jpg"
+   },
+   {
+    "name": "Lennon Wall",
+    "day": 2,
+    "geo": "Lennon Wall, Prague",
+    "photo": null
+   },
+   {
+    "name": "Petřín Tower",
+    "day": 3,
+    "geo": "Petřín Lookout Tower",
+    "photo": "photos/wp-pet-n-lookout-tower.jpg"
+   },
+   {
+    "name": "Dancing House",
+    "day": 3,
+    "geo": "Dancing House, Prague",
+    "photo": "photos/wp-dancing-house.jpg"
+   },
+   {
+    "name": "Vyšehrad",
+    "day": 3,
+    "geo": "Vyšehrad, Prague",
+    "photo": "photos/wp-vy-ehrad.jpg"
+   }
+  ],
+  "inset": {
+   "box": [
+    20,
+    470,
+    230,
+    720
+   ],
+   "name": "Český Krumlov",
+   "sub": "Day 4 · about 3 h by bus",
+   "photo": "photos/wp-esk-krumlov.jpg"
+  },
+  "tags_all": "#Prague #CzechRepublic #Praha #EuropeTravel #CeskyKrumlov #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "region": "Europe"
+ },
+ {
+  "theme": "classic",
+  "flag": "🇦🇹",
+  "title": [
+   "Vienna In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Palaces & Coffee Houses",
+  "hero": "photos/wp-sch-nbrunn-palace.jpg",
+  "days": [
+   {
+    "t": "Imperial Vienna",
+    "s": "St. Stephen's Cathedral · Hofburg · State Opera"
+   },
+   {
+    "t": "Art & Markets",
+    "s": "Kunsthistorisches Museum · Naschmarkt · Karlskirche · Belvedere"
+   },
+   {
+    "t": "Palaces & Prater",
+    "s": "Schönbrunn Palace · Hundertwasserhaus · Giant Ferris Wheel"
+   }
+  ],
+  "tips": [
+   "<b>Belvedere:</b> home of Klimt's \"The Kiss\"",
+   "<b>Schönbrunn:</b> book a timed palace tour",
+   "<b>Coffee house culture:</b> try a Melange & Sachertorte",
+   "<b>Transport:</b> 24/48/72-hour passes"
+  ],
+  "caption": "Vienna in 3 days 🇦🇹 Tourist map of palaces & coffee houses\n\nDay 1 – Imperial Vienna: St. Stephen's Cathedral, Hofburg, Vienna State Opera\nDay 2 – Art & Markets: Kunsthistorisches Museum, Naschmarkt, Karlskirche, Belvedere\nDay 3 – Palaces & Prater: Schönbrunn Palace, Hundertwasserhaus, the Giant Ferris Wheel\n\nDid you know? Schönbrunn was the Habsburgs' summer residence and is a UNESCO World Heritage Site. The Wiener Riesenrad, the Prater's Giant Ferris Wheel, has been turning since 1897.\n\nTip: Viennese coffee-house culture is officially recognised as intangible cultural heritage, so take your time over a Melange.\n\nSave this map for your Vienna trip ☕",
+  "tags": "#Vienna #Wien #Austria #VisitVienna #EuropeTravel",
+  "id": "vienna",
+  "kind": "city",
+  "stops": [
+   {
+    "name": "St. Stephen's Cathedral",
+    "day": 1,
+    "geo": "Stephansdom, Wien",
+    "photo": "photos/wp-st-stephen-s-cathedral-vienna.jpg"
+   },
+   {
+    "name": "Hofburg",
+    "day": 1,
+    "geo": "Hofburg, Wien",
+    "photo": "photos/wp-hofburg.jpg"
+   },
+   {
+    "name": "State Opera",
+    "day": 1,
+    "geo": "Wiener Staatsoper",
+    "photo": null
+   },
+   {
+    "name": "Kunsthistorisches Museum",
+    "day": 2,
+    "geo": "Kunsthistorisches Museum, Wien",
+    "photo": null
+   },
+   {
+    "name": "Naschmarkt",
+    "day": 2,
+    "geo": "Naschmarkt, Wien",
+    "photo": null
+   },
+   {
+    "name": "Karlskirche",
+    "day": 2,
+    "geo": "Karlskirche, Wien",
+    "photo": "photos/wp-karlskirche.jpg"
+   },
+   {
+    "name": "Belvedere",
+    "day": 2,
+    "geo": "Oberes Belvedere, Wien",
+    "photo": "photos/wp-belvedere-vienna.jpg"
+   },
+   {
+    "name": "Schönbrunn Palace",
+    "day": 3,
+    "geo": "Schloss Schönbrunn, Wien",
+    "photo": "photos/wp-sch-nbrunn-palace.jpg"
+   },
+   {
+    "name": "Hundertwasserhaus",
+    "day": 3,
+    "geo": "Hundertwasserhaus, Wien",
+    "photo": "photos/wp-hundertwasserhaus.jpg"
+   },
+   {
+    "name": "Prater Ferris Wheel",
+    "day": 3,
+    "geo": "Wiener Riesenrad",
+    "photo": "photos/wp-wiener-riesenrad.jpg"
+   }
+  ],
+  "tags_all": "#Vienna #Wien #Austria #VisitVienna #EuropeTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "region": "Europe"
+ },
+ {
+  "theme": "sunset",
+  "flag": "🇵🇹",
+  "title": [
+   "Lisbon In",
+   "4 Days"
+  ],
+  "ribbon": "Tourist Map · Viewpoints & Trams",
+  "hero": "photos/wp-bel-m-tower.jpg",
+  "inset_sub": "Day 4 · about 40 min by train",
+  "days": [
+   {
+    "t": "Belém",
+    "s": "Belém Tower · Jerónimos Monastery · pastéis de Belém · LX Factory"
+   },
+   {
+    "t": "Baixa & Bairro Alto",
+    "s": "Praça do Comércio · Santa Justa Lift · Bairro Alto sunset"
+   },
+   {
+    "t": "Alfama",
+    "s": "São Jorge Castle · Miradouro de Santa Luzia · Tram 28 · fado night"
+   },
+   {
+    "t": "Day Trip: Sintra",
+    "s": "Pena Palace · Quinta da Regaleira"
+   }
+  ],
+  "tips": [
+   "<b>Hills everywhere:</b> wear comfortable shoes",
+   "<b>Tram 28</b> gets packed, so ride early",
+   "<b>Sintra:</b> trains leave from Rossio station",
+   "<b>Transit:</b> Viva Viagem card or contactless"
+  ],
+  "caption": "Lisbon in 4 days 🇵🇹 Tourist map of viewpoints & trams\n\nDay 1 – Belém: Belém Tower, Jerónimos Monastery, pastéis de Belém, LX Factory\nDay 2 – Baixa & Bairro Alto: Praça do Comércio, Santa Justa Lift, sunset in Bairro Alto\nDay 3 – Alfama: São Jorge Castle, Miradouro de Santa Luzia, Tram 28, a fado night\nDay 4 – Day trip to Sintra: Pena Palace, Quinta da Regaleira\n\nDid you know? Belém Tower and Jerónimos Monastery are UNESCO World Heritage Sites, and so is the cultural landscape of Sintra. Pastéis de Belém has been baking its custard tarts since 1837.\n\nTip: Trains to Sintra leave from Rossio station and take about 40 minutes.\n\nSave this map for your Portugal trip 🌊",
+  "tags": "#Lisbon #Portugal #Lisboa #Sintra #VisitPortugal",
+  "id": "lisbon",
+  "kind": "city",
+  "stops": [
+   {
+    "name": "Belém Tower",
+    "day": 1,
+    "geo": "Torre de Belém, Lisboa",
+    "photo": "photos/wp-bel-m-tower.jpg"
+   },
+   {
+    "name": "Jerónimos Monastery",
+    "day": 1,
+    "geo": "Mosteiro dos Jerónimos, Lisboa",
+    "photo": "photos/wp-jer-nimos-monastery.jpg"
+   },
+   {
+    "name": "LX Factory",
+    "day": 1,
+    "geo": "LX Factory, Lisboa",
+    "photo": null
+   },
+   {
+    "name": "Praça do Comércio",
+    "day": 2,
+    "geo": "Praça do Comércio, Lisboa",
+    "photo": null
+   },
+   {
+    "name": "Santa Justa Lift",
+    "day": 2,
+    "geo": "Elevador de Santa Justa, Lisboa",
+    "photo": null
+   },
+   {
+    "name": "Bairro Alto",
+    "day": 2,
+    "geo": "Miradouro de São Pedro de Alcântara, Lisboa",
+    "photo": null
+   },
+   {
+    "name": "São Jorge Castle",
+    "day": 3,
+    "geo": "Castelo de São Jorge, Lisboa",
+    "photo": "photos/wp-s-o-jorge-castle.jpg"
+   },
+   {
+    "name": "Alfama",
+    "day": 3,
+    "geo": "Miradouro de Santa Luzia, Lisboa",
+    "photo": null
+   },
+   {
+    "name": "Tram 28",
+    "day": 3,
+    "geo": "Largo da Graça, Lisboa",
+    "photo": null
+   }
+  ],
+  "inset": {
+   "box": [
+    20,
+    470,
+    230,
+    720
+   ],
+   "name": "Sintra",
+   "sub": "Day 4 · about 40 min by train",
+   "photo": "photos/wp-pena-palace.jpg"
+  },
+  "tags_all": "#Lisbon #Portugal #Lisboa #Sintra #VisitPortugal #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "region": "Europe"
+ },
+ {
+  "theme": "ocean",
+  "kind": "country",
+  "highlight": [
+   "Greece"
+  ],
+  "flag": "🇬🇷",
+  "title": [
+   "Greece In",
+   "10 Days"
+  ],
+  "tsize": 86,
+  "ribbon": "Travel Map · Mainland & Islands",
+  "hero": "photos/wp-oia-greece.jpg",
+  "attr": "Map: Esri, Natural Earth",
+  "ndays": 10,
+  "days": [
+   {
+    "lab": "Day 1–2",
+    "c": 1,
+    "t": "Athens · Acropolis & Plaka"
+   },
+   {
+    "lab": "Day 3",
+    "c": 3,
+    "t": "Delphi"
+   },
+   {
+    "lab": "Day 4",
+    "c": 4,
+    "t": "Meteora monasteries"
+   },
+   {
+    "lab": "Day 5–6",
+    "c": 6,
+    "t": "Mykonos"
+   },
+   {
+    "lab": "Day 7–8",
+    "c": 8,
+    "t": "Santorini"
+   },
+   {
+    "lab": "Day 9–10",
+    "c": 10,
+    "t": "Crete · Chania"
+   }
+  ],
+  "tips": [
+   "<b>Ferries:</b> book summer crossings early",
+   "<b>Acropolis:</b> go at opening time to beat the heat",
+   "<b>Meteora:</b> modest dress; each monastery has closing days",
+   "<b>Oia sunset</b> gets crowded, so arrive early"
+  ],
+  "caption": "Greece in 10 days 🇬🇷 Mainland & islands\n\nDay 1–2 – Athens: the Acropolis, Acropolis Museum, Plaka\nDay 3 – Delphi\nDay 4 – Meteora monasteries\nDay 5–6 – Mykonos\nDay 7–8 – Santorini\nDay 9–10 – Crete: Chania old harbour, Balos & Elafonisi beaches\n\nDid you know? The Parthenon was completed in 438 BC. At Meteora, monasteries sit on top of giant rock pillars, and six of them are still active today. The ancient Greeks considered Delphi the centre of the world.\n\nTip: Ferry timetables change with the seasons, so book popular summer crossings early.\n\nSave this route for your Greece trip 🌊",
+  "tags": "#Greece #Santorini #Mykonos #Athens #GreekIslands",
+  "id": "greece",
+  "stops": [
+   {
+    "name": "Athens",
+    "day": 1,
+    "geo": "Acropolis of Athens",
+    "photo": "photos/wp-parthenon.jpg",
+    "daytxt": "Day 1–2"
+   },
+   {
+    "name": "Delphi",
+    "day": 3,
+    "geo": "Delphi archaeological site",
+    "photo": null,
+    "daytxt": "Day 3"
+   },
+   {
+    "name": "Meteora",
+    "day": 4,
+    "geo": "Meteora, Kalabaka",
+    "photo": "photos/wp-meteora.jpg",
+    "daytxt": "Day 4"
+   },
+   {
+    "name": "Mykonos",
+    "day": 6,
+    "geo": "Mykonos town",
+    "photo": null,
+    "daytxt": "Day 5–6"
+   },
+   {
+    "name": "Santorini",
+    "day": 8,
+    "geo": "Oia, Santorini",
+    "photo": "photos/wp-oia-greece.jpg",
+    "daytxt": "Day 7–8"
+   },
+   {
+    "name": "Crete",
+    "day": 10,
+    "geo": "Chania, Crete",
+    "photo": "photos/wp-chania.jpg",
+    "daytxt": "Day 9–10"
+   }
+  ],
+  "route": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "tags_all": "#Greece #Santorini #Mykonos #Athens #GreekIslands #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "region": "Europe"
+ },
+ {
+  "theme": "forest",
+  "kind": "country",
+  "highlight": [
+   "Switzerland"
+  ],
+  "flag": "🇨🇭",
+  "title": [
+   "Switzerland In",
+   "8 Days"
+  ],
+  "tsize": 80,
+  "ribbon": "Travel Map · Lakes & Alps",
+  "hero": "photos/wp-matterhorn.jpg",
+  "attr": "Map: Esri, Natural Earth",
+  "ndays": 8,
+  "days": [
+   {
+    "lab": "Day 1",
+    "c": 1,
+    "t": "Zurich"
+   },
+   {
+    "lab": "Day 2",
+    "c": 2,
+    "t": "Lucerne · Chapel Bridge"
+   },
+   {
+    "lab": "Day 3",
+    "c": 3,
+    "t": "Bern & Interlaken"
+   },
+   {
+    "lab": "Day 4",
+    "c": 4,
+    "t": "Lauterbrunnen & Jungfrau"
+   },
+   {
+    "lab": "Day 5–6",
+    "c": 5,
+    "t": "Zermatt · Matterhorn"
+   },
+   {
+    "lab": "Day 7",
+    "c": 7,
+    "t": "Montreux · Chillon Castle"
+   },
+   {
+    "lab": "Day 8",
+    "c": 8,
+    "t": "Geneva · Jet d'Eau"
+   }
+  ],
+  "tips": [
+   "<b>Swiss Travel Pass</b> covers most trains, buses & lake boats",
+   "<b>Zermatt</b> is car-free: park in Täsch",
+   "<b>Mountain weather</b> changes fast, so check webcams",
+   "<b>Jungfraujoch:</b> 3,454 m, so dress warm"
+  ],
+  "caption": "Switzerland in 8 days 🇨🇭 Lakes & Alps\n\nDay 1 – Zurich\nDay 2 – Lucerne: Chapel Bridge, Mount Pilatus\nDay 3 – Bern & Interlaken\nDay 4 – Lauterbrunnen & the Jungfrau region\nDay 5–6 – Zermatt & the Matterhorn\nDay 7 – Montreux: Château de Chillon\nDay 8 – Geneva: Jet d'Eau, Old Town\n\nDid you know? Lucerne's Chapel Bridge is one of the oldest covered wooden bridges in Europe. Jungfraujoch, at 3,454 metres, has the highest railway station in Europe, and Zermatt is completely car-free.\n\nTip: Check the mountain webcams before buying summit tickets. On cloudy days you won't see a thing.\n\nSave this route for your Swiss trip 🏔️",
+  "tags": "#Switzerland #SwissAlps #Zermatt #Interlaken #Lucerne",
+  "id": "switzerland",
+  "stops": [
+   {
+    "name": "Zurich",
+    "day": 1,
+    "geo": "Zürich",
+    "photo": "photos/wp-z-rich.jpg",
+    "daytxt": "Day 1"
+   },
+   {
+    "name": "Lucerne",
+    "day": 2,
+    "geo": "Kapellbrücke, Luzern",
+    "photo": "photos/wp-chapel-bridge.jpg",
+    "daytxt": "Day 2"
+   },
+   {
+    "name": "Bern",
+    "day": 3,
+    "geo": "Bern",
+    "photo": "photos/wp-zytglogge.jpg",
+    "daytxt": "Day 3"
+   },
+   {
+    "name": "Interlaken",
+    "day": 3,
+    "geo": "Interlaken",
+    "photo": "photos/wp-interlaken.jpg",
+    "daytxt": "Day 3"
+   },
+   {
+    "name": "Lauterbrunnen",
+    "day": 4,
+    "geo": "Lauterbrunnen",
+    "photo": "photos/wp-lauterbrunnen.jpg",
+    "daytxt": "Day 4"
+   },
+   {
+    "name": "Zermatt",
+    "day": 5,
+    "geo": "Zermatt",
+    "photo": "photos/wp-matterhorn.jpg",
+    "daytxt": "Day 5–6"
+   },
+   {
+    "name": "Montreux",
+    "day": 7,
+    "geo": "Château de Chillon",
+    "photo": "photos/wp-chillon-castle.jpg",
+    "daytxt": "Day 7"
+   },
+   {
+    "name": "Geneva",
+    "day": 8,
+    "geo": "Genève",
+    "photo": "photos/wp-jet-d-eau.jpg",
+    "daytxt": "Day 8"
+   }
+  ],
+  "route": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "tags_all": "#Switzerland #SwissAlps #Zermatt #Interlaken #Lucerne #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "region": "Europe"
+ },
+ {
+  "theme": "sakura",
+  "flag": "🇯🇵",
+  "title": [
+   "Tokyo In",
+   "4 Days"
+  ],
+  "ribbon": "Tourist Map · Top Attractions",
+  "hero": "photos/wp-sens-ji.jpg",
+  "days": [
+   {
+    "t": "Asakusa & Akihabara",
+    "s": "Senso-ji · Nakamise Street · Tokyo Skytree · Akihabara"
+   },
+   {
+    "t": "Palace & Ginza",
+    "s": "Imperial Palace East Gardens · Ginza · Tokyo Tower"
+   },
+   {
+    "t": "Harajuku & Shibuya",
+    "s": "Meiji Shrine · Takeshita Street · Shibuya Crossing"
+   },
+   {
+    "t": "Shinjuku",
+    "s": "Shinjuku Gyoen · Metropolitan Gov. Building · Omoide Yokocho"
+   }
+  ],
+  "tips": [
+   "<b>Get a Suica or PASMO</b> card for trains & shops",
+   "<b>Free city views</b> from the Metropolitan Gov. Building",
+   "<b>East Gardens</b> close on Mondays & Fridays",
+   "<b>Carry some cash:</b> small shops may not take cards"
+  ],
+  "caption": "Tokyo in 4 days 🇯🇵 Tourist map of the top attractions\n\nDay 1 – Asakusa & Akihabara: Senso-ji, Nakamise Street, Tokyo Skytree, Akihabara\nDay 2 – Palace & Ginza: Imperial Palace East Gardens, Ginza, Tokyo Tower\nDay 3 – Harajuku & Shibuya: Meiji Shrine, Takeshita Street, Shibuya Crossing\nDay 4 – Shinjuku: Shinjuku Gyoen, Tokyo Metropolitan Government Building, Omoide Yokocho\n\nDid you know? Senso-ji, dating back to the 7th century, is Tokyo's oldest temple. At 634 metres, Tokyo Skytree is the tallest tower in the world.\n\nTip: The observation decks at the Tokyo Metropolitan Government Building in Shinjuku are free.\n\nSave this map for your Japan trip 🍜",
+  "tags": "#Tokyo #Japan #JapanTravel #VisitJapan #TokyoItinerary",
+  "id": "tokyo",
+  "kind": "city",
+  "stops": [
+   {
+    "name": "Senso-ji",
+    "day": 1,
+    "geo": "Sensō-ji, Taito, Tokyo",
+    "photo": "photos/wp-sens-ji.jpg"
+   },
+   {
+    "name": "Tokyo Skytree",
+    "day": 1,
+    "geo": "Tokyo Skytree",
+    "photo": "photos/wp-tokyo-skytree.jpg"
+   },
+   {
+    "name": "Akihabara",
+    "day": 1,
+    "geo": "Akihabara Station",
+    "photo": null
+   },
+   {
+    "name": "Imperial Palace",
+    "day": 2,
+    "geo": "Tokyo Imperial Palace",
+    "photo": "photos/wp-tokyo-imperial-palace.jpg"
+   },
+   {
+    "name": "Ginza",
+    "day": 2,
+    "geo": "Ginza 4-chome, Tokyo",
+    "photo": null
+   },
+   {
+    "name": "Tokyo Tower",
+    "day": 2,
+    "geo": "Tokyo Tower",
+    "photo": null
+   },
+   {
+    "name": "Meiji Shrine",
+    "day": 3,
+    "geo": "Meiji Jingu, Shibuya",
+    "photo": null
+   },
+   {
+    "name": "Shibuya Crossing",
+    "day": 3,
+    "geo": "Shibuya Scramble Crossing",
+    "photo": null
+   },
+   {
+    "name": "Shinjuku Gyoen",
+    "day": 4,
+    "geo": "Shinjuku Gyoen",
+    "photo": null
+   },
+   {
+    "name": "Metropolitan Gov. Building",
+    "day": 4,
+    "geo": "Tokyo Metropolitan Government Building",
+    "photo": null
+   }
+  ],
+  "tags_all": "#Tokyo #Japan #JapanTravel #VisitJapan #TokyoItinerary #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "region": "Japan"
+ },
+ {
+  "theme": "sunset",
+  "flag": "🇯🇵",
+  "title": [
+   "Kyoto In",
+   "4 Days"
+  ],
+  "ribbon": "Tourist Map · Temples & Shrines",
+  "hero": "photos/wp-kiyomizu-dera.jpg",
+  "days": [
+   {
+    "t": "Southern Higashiyama",
+    "s": "Fushimi Inari · Kiyomizu-dera · Yasaka Pagoda · Gion"
+   },
+   {
+    "t": "Castle & Gold",
+    "s": "Nijō Castle · Nishiki Market · Kinkaku-ji"
+   },
+   {
+    "t": "Arashiyama",
+    "s": "Bamboo Grove · Tenryū-ji · Togetsukyō Bridge"
+   },
+   {
+    "t": "Northern Higashiyama",
+    "s": "Heian Shrine · Philosopher's Path · Ginkaku-ji"
+   }
+  ],
+  "tips": [
+   "<b>Go early:</b> Fushimi Inari & the Bamboo Grove before 8am",
+   "<b>Buses get packed:</b> mix trains, subway & walking",
+   "<b>In Gion:</b> respect locals and don't chase geiko for photos",
+   "<b>Temples</b> usually close around 5pm"
+  ],
+  "caption": "Kyoto in 4 days 🇯🇵 Tourist map of temples & shrines\n\nDay 1 – Southern Higashiyama: Fushimi Inari, Kiyomizu-dera, Yasaka Pagoda, Gion\nDay 2 – Castle & Gold: Nijō Castle, Nishiki Market, Kinkaku-ji\nDay 3 – Arashiyama: Bamboo Grove, Tenryū-ji, Togetsukyō Bridge\nDay 4 – Northern Higashiyama: Heian Shrine, Philosopher's Path, Ginkaku-ji\n\nDid you know? Fushimi Inari has thousands of vermilion torii gates winding up Mount Inari. The top two floors of Kinkaku-ji are covered in gold leaf, and 17 sites in and around Kyoto are UNESCO World Heritage Sites.\n\nTip: Visit Fushimi Inari and the Bamboo Grove early in the morning, before the crowds.\n\nSave this map for your Japan trip ⛩️",
+  "tags": "#Kyoto #Japan #JapanTravel #FushimiInari #VisitJapan",
+  "id": "kyoto",
+  "kind": "city",
+  "stops": [
+   {
+    "name": "Fushimi Inari",
+    "day": 1,
+    "geo": "Fushimi Inari Taisha",
+    "photo": "photos/wp-fushimi-inari-taisha.jpg"
+   },
+   {
+    "name": "Kiyomizu-dera",
+    "day": 1,
+    "geo": "Kiyomizu-dera",
+    "photo": "photos/wp-kiyomizu-dera.jpg"
+   },
+   {
+    "name": "Yasaka Pagoda",
+    "day": 1,
+    "geo": "Hokan-ji, Kyoto",
+    "photo": null
+   },
+   {
+    "name": "Gion",
+    "day": 1,
+    "geo": "Hanamikoji, Kyoto",
+    "photo": "photos/wp-gion.jpg"
+   },
+   {
+    "name": "Kinkaku-ji",
+    "day": 2,
+    "geo": "Kinkaku-ji",
+    "photo": "photos/wp-kinkaku-ji.jpg"
+   },
+   {
+    "name": "Nijō Castle",
+    "day": 2,
+    "geo": "Nijo Castle, Kyoto",
+    "photo": "photos/wp-nij-castle.jpg"
+   },
+   {
+    "name": "Nishiki Market",
+    "day": 2,
+    "geo": "Nishiki Market, Kyoto",
+    "photo": null
+   },
+   {
+    "name": "Bamboo Grove",
+    "day": 3,
+    "geo": "Arashiyama Bamboo Grove",
+    "photo": null
+   },
+   {
+    "name": "Tenryū-ji",
+    "day": 3,
+    "geo": "Tenryu-ji, Kyoto",
+    "photo": null
+   },
+   {
+    "name": "Ginkaku-ji",
+    "day": 4,
+    "geo": "Ginkaku-ji",
+    "photo": "photos/wp-ginkaku-ji.jpg"
+   },
+   {
+    "name": "Heian Shrine",
+    "day": 4,
+    "geo": "Heian Shrine, Kyoto",
+    "photo": null
+   }
+  ],
+  "tags_all": "#Kyoto #Japan #JapanTravel #FushimiInari #VisitJapan #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "region": "Japan"
+ },
+ {
+  "theme": "royal",
+  "flag": "🇯🇵",
+  "title": [
+   "Osaka In",
+   "4 Days"
+  ],
+  "ribbon": "Tourist Map · Food & Fun",
+  "hero": "photos/wp-d-tonbori.jpg",
+  "inset_sub": "Day 4 · about 45 min by train",
+  "days": [
+   {
+    "t": "Castle & Umeda",
+    "s": "Osaka Castle · Umeda Sky Building Floating Garden"
+   },
+   {
+    "t": "Food & Retro Osaka",
+    "s": "Dotonbori · Kuromon Market · Shinsekai & Tsutenkaku · Shitennō-ji"
+   },
+   {
+    "t": "Bay Area",
+    "s": "Universal Studios Japan · Kaiyukan Aquarium"
+   },
+   {
+    "t": "Day Trip: Nara",
+    "s": "Nara Park deer · Tōdai-ji · Kasuga Taisha"
+   }
+  ],
+  "tips": [
+   "<b>Must eat:</b> takoyaki & okonomiyaki in Dotonbori",
+   "<b>USJ:</b> buy tickets online; weekends are busiest",
+   "<b>IC card:</b> ICOCA works on trains & buses",
+   "<b>Nara deer</b> bow for deer crackers"
+  ],
+  "caption": "Osaka in 4 days 🇯🇵 Tourist map of food & fun\n\nDay 1 – Castle & Umeda: Osaka Castle, Umeda Sky Building's Floating Garden\nDay 2 – Food & Retro Osaka: Dotonbori, Kuromon Market, Shinsekai & Tsutenkaku, Shitennō-ji\nDay 3 – Bay Area: Universal Studios Japan, Kaiyukan Aquarium\nDay 4 – Day trip to Nara: Nara Park, Tōdai-ji, Kasuga Taisha\n\nDid you know? Osaka's food motto is \"kuidaore\", meaning to eat until you drop. Shitennō-ji, founded in 593, is one of the oldest temples in Japan, and Kaiyukan's giant tank is home to a whale shark.\n\nTip: Nara is under an hour from Osaka by train, which makes it an easy day trip.\n\nSave this map for your Japan trip 🐙",
+  "tags": "#Osaka #Japan #JapanTravel #Dotonbori #VisitJapan",
+  "id": "osaka",
+  "kind": "city",
+  "stops": [
+   {
+    "name": "Osaka Castle",
+    "day": 1,
+    "geo": "Osaka Castle",
+    "photo": "photos/wp-osaka-castle.jpg"
+   },
+   {
+    "name": "Umeda Sky Building",
+    "day": 1,
+    "geo": "Umeda Sky Building",
+    "photo": "photos/wp-umeda-sky-building.jpg"
+   },
+   {
+    "name": "Dotonbori",
+    "day": 2,
+    "geo": "Dotonbori, Osaka",
+    "photo": "photos/wp-d-tonbori.jpg"
+   },
+   {
+    "name": "Kuromon Market",
+    "day": 2,
+    "geo": "Kuromon Market, Osaka",
+    "photo": null
+   },
+   {
+    "name": "Tsutenkaku",
+    "day": 2,
+    "geo": "Tsutenkaku, Osaka",
+    "photo": "photos/wp-ts-tenkaku.jpg"
+   },
+   {
+    "name": "Shitennō-ji",
+    "day": 2,
+    "geo": "Shitennoji, Osaka",
+    "photo": null
+   },
+   {
+    "name": "Universal Studios Japan",
+    "day": 3,
+    "geo": "Universal Studios Japan",
+    "photo": null
+   },
+   {
+    "name": "Kaiyukan Aquarium",
+    "day": 3,
+    "geo": "Osaka Aquarium Kaiyukan",
+    "photo": "photos/wp-osaka-aquarium-kaiyukan.jpg"
+   }
+  ],
+  "inset": {
+   "box": [
+    20,
+    470,
+    230,
+    720
+   ],
+   "name": "Nara",
+   "sub": "Day 4 · about 45 min by train",
+   "photo": "photos/wp-nara-park.jpg"
+  },
+  "tags_all": "#Osaka #Japan #JapanTravel #Dotonbori #VisitJapan #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "region": "Japan"
+ },
+ {
+  "theme": "classic",
+  "kind": "country",
+  "highlight": [
+   "Japan"
+  ],
+  "flag": "🇯🇵",
+  "title": [
+   "Japan In",
+   "12 Days"
+  ],
+  "ribbon": "Travel Map · Golden Route",
+  "hero": "photos/wp-tokyo-skytree.jpg",
+  "attr": "Map: Esri, Natural Earth",
+  "ndays": 12,
+  "days": [
+   {
+    "lab": "Day 1–3",
+    "c": 1,
+    "t": "Tokyo"
+   },
+   {
+    "lab": "Day 4",
+    "c": 4,
+    "t": "Hakone & Mt. Fuji"
+   },
+   {
+    "lab": "Day 5–7",
+    "c": 5,
+    "t": "Kyoto"
+   },
+   {
+    "lab": "Day 8",
+    "c": 8,
+    "t": "Nara"
+   },
+   {
+    "lab": "Day 9–10",
+    "c": 9,
+    "t": "Osaka"
+   },
+   {
+    "lab": "Day 11",
+    "c": 11,
+    "t": "Hiroshima"
+   },
+   {
+    "lab": "Day 12",
+    "c": 12,
+    "t": "Miyajima"
+   }
+  ],
+  "tips": [
+   "<b>Shinkansen:</b> Tokyo to Kyoto takes about 2 h 15 min",
+   "<b>JR Pass:</b> compare its price with single tickets",
+   "<b>Luggage forwarding</b> (takkyubin) makes train days easy",
+   "<b>Mt. Fuji views</b> are clearest on winter mornings"
+  ],
+  "caption": "Japan in 12 days 🇯🇵 The golden route\n\nDay 1–3 – Tokyo\nDay 4 – Hakone & Mt. Fuji views\nDay 5–7 – Kyoto\nDay 8 – Nara\nDay 9–10 – Osaka\nDay 11 – Hiroshima\nDay 12 – Miyajima\n\nDid you know? Mount Fuji, at 3,776 metres, is Japan's highest mountain and a UNESCO World Heritage Site. Itsukushima Shrine's torii gate on Miyajima seems to float at high tide.\n\nTip: Send big suitcases ahead with luggage forwarding (takkyubin) and travel light on the Shinkansen.\n\nSave this route for your Japan trip 🗾",
+  "tags": "#Japan #JapanTravel #Tokyo #Kyoto #Osaka",
+  "id": "japan",
+  "stops": [
+   {
+    "name": "Tokyo",
+    "day": 1,
+    "geo": "Tokyo Station",
+    "photo": "photos/wp-tokyo-skytree.jpg",
+    "daytxt": "Day 1–3"
+   },
+   {
+    "name": "Hakone & Mt. Fuji",
+    "day": 4,
+    "geo": "Hakone, Kanagawa",
+    "photo": null,
+    "daytxt": "Day 4"
+   },
+   {
+    "name": "Kyoto",
+    "day": 5,
+    "geo": "Kyoto Station",
+    "photo": "photos/wp-fushimi-inari-taisha.jpg",
+    "daytxt": "Day 5–7"
+   },
+   {
+    "name": "Nara",
+    "day": 8,
+    "geo": "Nara Park",
+    "photo": "photos/wp-t-dai-ji.jpg",
+    "daytxt": "Day 8"
+   },
+   {
+    "name": "Osaka",
+    "day": 9,
+    "geo": "Osaka Station",
+    "photo": "photos/wp-osaka-castle.jpg",
+    "daytxt": "Day 9–10"
+   },
+   {
+    "name": "Hiroshima",
+    "day": 11,
+    "geo": "Hiroshima Peace Memorial",
+    "photo": null,
+    "daytxt": "Day 11"
+   },
+   {
+    "name": "Miyajima",
+    "day": 12,
+    "geo": "Itsukushima Shrine",
+    "photo": "photos/wp-itsukushima-shrine.jpg",
+    "daytxt": "Day 12"
+   }
+  ],
+  "route": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "tags_all": "#Japan #JapanTravel #Tokyo #Kyoto #Osaka #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "region": "Japan"
+ }
+]

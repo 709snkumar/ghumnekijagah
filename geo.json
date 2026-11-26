@@ -1,0 +1,1212 @@
+{
+"Colosseum, Rome": [
+41.8909421,
+12.491903,
+"Colosseo, Celio, Municipio Roma I, Roma, Roma Capitale, Lazio, 00184, "
+],
+"Roman Forum, Rome": [
+41.8916414,
+12.4867296,
+"Forum Romanum, Clivus Victoriae, Campitelli, Municipio Roma I, Roma, R"
+],
+"St. Peter's Basilica, Vatican": [
+41.9021569,
+12.4537105,
+"Basilica di San Pietro, Piazza San Pietro, Civitas Vaticana - Città de"
+],
+"Vatican Museums": [
+41.904961,
+12.4546617,
+"Musei Vaticani, Viale Leone Tredicesimo, Civitas Vaticana - Città del "
+],
+"Castel Sant'Angelo, Rome": [
+41.9031178,
+12.4663427,
+"Castel Sant’Angelo, Ponte Sant'Angelo, Borgo, Municipio Roma I, Roma, "
+],
+"Pantheon, Rome": [
+41.898616,
+12.4768334,
+"Pantheon, Piazza della Rotonda, Colonna, Municipio Roma I, Roma, Roma "
+],
+"Piazza Navona, Rome": [
+41.8989282,
+12.4731178,
+"Piazza Navona, Parione, Municipio Roma I, Roma, Roma Capitale, Lazio, "
+],
+"Trevi Fountain, Rome": [
+41.9009778,
+12.4832848,
+"Fontana di Trevi, Piazza di Trevi, Trevi, Municipio Roma I, Roma, Roma"
+],
+"Spanish Steps, Rome": [
+41.9060734,
+12.4829773,
+"Spanish Steps, Campo Marzio, Municipio Roma I, Roma, Roma Capitale, La"
+],
+"Galleria Borghese, Rome": [
+41.9141133,
+12.4921053,
+"Galleria Borghese, 5, Piazzale Scipione Borghese, Pinciano, Municipio "
+],
+"Piazza di Santa Maria in Trastevere, Rome": [
+41.8895638,
+12.470508,
+"Piazza di Santa Maria in Trastevere, Trastevere, Municipio Roma I, Rom"
+],
+"Sagrada Família, Barcelona": [
+41.4035046,
+2.1744283,
+"Basílica de la Sagrada Família, Carrer de Sardenya, la Sagrada Família"
+],
+"Casa Batlló, Barcelona": [
+41.3915446,
+2.1646961,
+"Casa Batlló, 43, Passeig de Gràcia (lateral Llobregat), la Dreta de l'"
+],
+"Casa Milà, Barcelona": [
+41.3953996,
+2.1617621,
+"Casa Milà, 261-265, Carrer de Provença, la Dreta de l'Eixample, l'Eixa"
+],
+"Park Güell, Barcelona": [
+41.4142348,
+2.1524576,
+"Parc Güell, Passatge de Turull, Vallcarca i els Penitents, Gràcia, Bar"
+],
+"Bunkers del Carmel, Barcelona": [
+41.4193923,
+2.1616974,
+"Bateries antiaèries i barraques del Carmel, Carrer de Marià Labèrnia, "
+],
+"Barcelona Cathedral": [
+41.3839296,
+2.1765539,
+"Catedral de la Santa Creu i Santa Eulàlia, Carrer del Bisbe, el Call, "
+],
+"La Boqueria, Barcelona": [
+41.381736,
+2.1715515,
+"Mercat de Sant Josep - La Boqueria, 91, La Rambla, el Raval, Ciutat Ve"
+],
+"Museu Picasso, Barcelona": [
+41.3851039,
+2.1812015,
+"Museu Picasso, Carrer Cremat Gran i Xic, la Ribera, Sant Pere, Santa C"
+],
+"Platja de la Barceloneta, Barcelona": [
+41.3793285,
+2.192971,
+"Platja de la Barceloneta, la Barceloneta, Ciutat Vella, Barcelona, Bar"
+],
+"Font Màgica de Montjuïc, Barcelona": [
+41.3711565,
+2.1517393,
+"Font Màgica de Montjuïc, Avinguda de la Reina Maria Cristina, Fira de "
+],
+"Castell de Montjuïc, Barcelona": [
+41.3633756,
+2.1661443,
+"Castell de Montjuïc, Ronda Litoral, Montjuïc, el Poble-sec, Sants-Mont"
+],
+"Camp Nou, Barcelona": [
+41.3807783,
+2.1156486,
+"Camp Nou, Avinguda del Doctor Marañón, Sant Ramon, la Maternitat i San"
+],
+"Eiffel Tower, Paris": [
+48.8582599,
+2.2945006,
+"Tour Eiffel, 5, Avenue Anatole France, Quartier du Gros-Caillou, Paris"
+],
+"Trocadéro, Paris": [
+48.863045,
+2.2871938,
+"Trocadéro, Place du Trocadéro et du 11 Novembre 1918, Chaillot, Paris "
+],
+"Arc de Triomphe, Paris": [
+48.8737791,
+2.2950372,
+"Arc de Triomphe, Place Charles de Gaulle, Quartier du Faubourg-du-Roul"
+],
+"Louvre Museum, Paris": [
+48.8611473,
+2.3380277,
+"Musée du Louvre, Place du Carrousel, Saint-Germain-l'Auxerrois, Paris "
+],
+"Jardin des Tuileries, Paris": [
+48.8635662,
+2.3269552,
+"Jardin des Tuileries, 113, Paris, Île-de-France, France métropolitaine"
+],
+"Musée d'Orsay, Paris": [
+48.8599179,
+2.3265849,
+"Musée d'Orsay, 1, Rue de la Légion d'Honneur, Quartier Saint-Thomas-d'"
+],
+"Notre-Dame de Paris": [
+48.8529371,
+2.3500501,
+"Cathédrale Notre-Dame de Paris, 6, Parvis Notre-Dame - Place Jean-Paul"
+],
+"Sainte-Chapelle, Paris": [
+48.8553933,
+2.3449941,
+"Sainte-Chapelle, 8, Boulevard du Palais, Saint-Germain-l'Auxerrois, Pa"
+],
+"Jardin du Luxembourg, Paris": [
+48.8467228,
+2.3364148,
+"Jardin du Luxembourg, Rue Auguste Comte, Quartier de l'Odéon, Paris 6e"
+],
+"Sacré-Cœur, Paris": [
+48.8868058,
+2.3430153,
+"Basilique du Sacré-Cœur, Rue du Chevalier de la Barre, Quartier de Cli"
+],
+"Moulin Rouge, Paris": [
+48.8841094,
+2.3323564,
+"Moulin Rouge, 82, Boulevard de Clichy, Quartier des Grandes-Carrières,"
+],
+"Palais Garnier, Paris": [
+48.8720949,
+2.3323339,
+"L'Opéra Restaurant, Place Jacques Rouché, Quartier de la Chaussée-d'An"
+],
+"Times Square, Manhattan": [
+40.7570095,
+-73.9859724,
+"Times Square, Manhattan Community Board 5, Manhattan, New York County,"
+],
+"Rockefeller Center, Manhattan": [
+40.7592576,
+-73.9799569,
+"Rockefeller Center, 45, Manhattan Community Board 5, Manhattan, New Yo"
+],
+"Grand Central Terminal": [
+40.7527,
+-73.9772,
+"manual"
+],
+"Empire State Building": [
+40.7484421,
+-73.9856589,
+"Empire State Building, 350, 5th Avenue, Koreatown, Manhattan Community"
+],
+"Statue of Liberty, New York": [
+40.6892532,
+-74.0445482,
+"Statue of Liberty, Flagpole Plaza, Manhattan Community Board 1, Manhat"
+],
+"One World Trade Center": [
+40.7129992,
+-74.0131894,
+"One World Trade Center, 285, Fulton Street, Battery Park City, Manhatt"
+],
+"Brooklyn Bridge": [
+40.7061,
+-73.9969,
+"manual midspan"
+],
+"Bethesda Terrace, Central Park": [
+40.774,
+-73.9708,
+"manual"
+],
+"Metropolitan Museum of Art, Manhattan": [
+40.7794396,
+-73.9633825,
+"Metropolitan Museum of Art, 1000, 5th Avenue, Upper East Side, Manhatt"
+],
+"High Line, Manhattan": [
+40.748,
+-74.0048,
+"manual mid"
+],
+"Flatiron Building": [
+40.7411,
+-73.9897,
+"manual"
+],
+"Washington Square Arch": [
+40.7312348,
+-73.9971025,
+"Washington Square Arch, Washington Square North, Greenwich Village, Ma"
+],
+"Milan, Italy": [
+45.4641943,
+9.1896346,
+"Milano, Rodano, Milano, Lombardia, Italia"
+],
+"Bellagio, Como": [
+45.9872549,
+9.2613001,
+"Bellagio, Como, Lombardia, 22021, Italia"
+],
+"Verona, Italy": [
+45.4424977,
+10.9857377,
+"Verona, Veneto, Italia"
+],
+"Venice, Italy": [
+45.4371908,
+12.3345898,
+"Venezia, Veneto, 30121-30176, Italia"
+],
+"Florence, Italy": [
+43.7697955,
+11.2556404,
+"Firenze, Toscana, Italia"
+],
+"Pisa, Italy": [
+43.723,
+10.3966,
+"Leaning Tower of Pisa (manual)"
+],
+"Vernazza, Italy": [
+44.1349412,
+9.6827757,
+"Vernazza, La Spezia, Liguria, Italia"
+],
+"Siena, Italy": [
+43.3186,
+11.3316,
+"Piazza del Campo, Siena (manual)"
+],
+"Rome, Italy": [
+41.8933203,
+12.4829321,
+"Roma, Roma Capitale, Lazio, Italia"
+],
+"Pompeii archaeological park": [
+40.7474268,
+14.4852293,
+"Scavi Archeologici di Pompei - Biglietteria Piazza Esedra, Viale delle"
+],
+"Positano, Italy": [
+40.6286581,
+14.4854955,
+"Positano, Salerno, Campania, 84017, Italia"
+],
+"Lincoln Memorial, Washington DC": [
+38.8892648,
+-77.0502109,
+"Lincoln Memorial, Ward 2, Washington, District of Columbia, "
+],
+"Washington Monument, Washington DC": [
+38.8894754,
+-77.0352426,
+"Washington Monument, 2, 15th Street Northwest, Ward 2, Washi"
+],
+"White House, Washington DC": [
+38.8976387,
+-77.0365525,
+"White House, 1600, Pennsylvania Avenue Northwest, Ward 2, Wa"
+],
+"National World War II Memorial, Washington DC": [
+38.8894,
+-77.0405,
+"manual"
+],
+"United States Capitol, Washington DC": [
+38.889813,
+-77.0090208,
+"United States Capitol, First Street Southeast, Navy Yard, Wa"
+],
+"Thomas Jefferson Building, Washington DC": [
+38.8886737,
+-77.004636,
+"Library of Congress, Thomas Jefferson Building, 10, 1st Stre"
+],
+"Supreme Court of the United States, Washington DC": [
+38.8905926,
+-77.004439,
+"Supreme Court of the United States, 1, 1st Street Northeast,"
+],
+"National Air and Space Museum, Washington DC": [
+38.8881349,
+-77.0198154,
+"National Air and Space Museum, 655, Jefferson Drive Southwes"
+],
+"National Museum of Natural History, Washington DC": [
+38.891245,
+-77.0259701,
+"National Museum of Natural History, 1000, Madison Drive Nort"
+],
+"Jefferson Memorial, Washington DC": [
+38.8814182,
+-77.0365506,
+"Jefferson Memorial, 16, West Basin Drive Southwest, Ward 2, "
+],
+"Georgetown Waterfront Park, Washington DC": [
+38.9027347,
+-77.0649322,
+"Georgetown Waterfront Park, Georgetown, Ward 2, Washington, "
+],
+"Golden Gate Bridge Welcome Center, San Francisco": [
+37.8199,
+-122.4783,
+"manual"
+],
+"Palace of Fine Arts, San Francisco": [
+37.8029186,
+-122.4484029,
+"Palace of Fine Arts, 3301, Lyon Street, Marina District, San"
+],
+"Alcatraz Island, San Francisco": [
+37.8267214,
+-122.422759,
+"Alcatraz Island, San Francisco, California, United States"
+],
+"Pier 39, San Francisco": [
+37.8098463,
+-122.4103491,
+"Pier 39, North Beach, San Francisco, California, 94133, Unit"
+],
+"Lombard Street, San Francisco 94133": [
+37.8021196,
+-122.418716,
+"Lombard Street, Russian Hill, Nob Hill, San Francisco, Calif"
+],
+"Coit Tower, San Francisco": [
+37.8023791,
+-122.4058344,
+"Coit Tower, Telegraph Hill Boulevard, Telegraph Hill, North "
+],
+"Dragon Gate, Chinatown, San Francisco": [
+37.7906877,
+-122.4055936,
+"Dragon Gate, 401, Grant Avenue, Chinatown, San Francisco, Ca"
+],
+"Alamo Square, San Francisco": [
+37.7763599,
+-122.4347,
+"Alamo Square, Western Addition, San Francisco, California, 9"
+],
+"de Young Museum, San Francisco": [
+37.7714976,
+-122.4690915,
+"de Young Museum, 50, Hagiwara Tea Garden Drive, Inner Richmo"
+],
+"Twin Peaks, San Francisco": [
+37.7524145,
+-122.4475866,
+"Twin Peaks, Midtown Terrace, San Francisco, California, 9413"
+],
+"Cloud Gate, Chicago": [
+41.8826813,
+-87.6233399,
+"Cloud Gate, AT&T Plaza, Jewelers Row, Loop, Chicago, South C"
+],
+"Art Institute of Chicago": [
+41.879605,
+-87.6230716,
+"The Art Institute of Chicago, 111, South Michigan Avenue, Je"
+],
+"Willis Tower, Chicago": [
+41.878738,
+-87.6359612,
+"Willis Tower, 233, South Wacker Drive, Financial District, L"
+],
+"Chicago Riverwalk": [
+41.887234,
+-87.6272264,
+"Chicago Riverwalk, Loop, Chicago, South Chicago Township, Co"
+],
+"Chicago Water Tower": [
+41.8971757,
+-87.6244367,
+"Chicago Water Tower, 806, North Michigan Avenue, Streetervil"
+],
+"Navy Pier, Chicago": [
+41.8917999,
+-87.6041447,
+"Navy Pier, 600, East Grand Avenue, Near North Side, Chicago,"
+],
+"Buckingham Fountain, Chicago": [
+41.875802,
+-87.6189718,
+"Buckingham Fountain, 301, South Columbus Drive, Loop, Chicag"
+],
+"Field Museum, Chicago": [
+41.8662215,
+-87.6168913,
+"Field Museum, 1400, South Lake Shore Drive, Indian Village, "
+],
+"Boston Common": [
+42.35504,
+-71.066071,
+"Boston Common, Beacon Hill, Boston, Suffolk County, Massachu"
+],
+"Massachusetts State House": [
+42.358602,
+-71.0638751,
+"Massachusetts State House, 24, Beacon Street, Beacon Hill, B"
+],
+"Faneuil Hall, Boston": [
+42.3600335,
+-71.0562341,
+"Faneuil Hall, 1, Faneuil Hall Square, Government Center/Fane"
+],
+"Old North Church, Boston": [
+42.366316,
+-71.0544478,
+"Old North Church, 193, Salem Street, North End, Boston, Suff"
+],
+"USS Constitution, Charlestown": [
+42.3724393,
+-71.0565455,
+"USS Constitution, 24, Fifth Street, East Cambridge, Cambridg"
+],
+"Boston Public Garden": [
+42.3540901,
+-71.0700402,
+"Boston Public Garden, 4, Beacon Hill, Boston, Suffolk County"
+],
+"Trinity Church, Copley Square, Boston": [
+42.3499,
+-71.0752,
+"manual"
+],
+"Fenway Park, Boston": [
+42.3464614,
+-71.0970999,
+"Fenway Park, 4, Jersey Street, Landsdown, Fenway-Kenmore, Bo"
+],
+"Harvard Yard, Cambridge": [
+42.3740899,
+-71.1167159,
+"Harvard Yard, 2, Mid-Cambridge, Cambridge, Middlesex County,"
+],
+"Massachusetts Institute of Technology, Cambridge": [
+42.3582529,
+-71.0966272,
+"Massachusetts Institute of Technology, Acorn Street, Cambrid"
+],
+"Seaport Boulevard, Boston": [
+42.3515229,
+-71.0448115,
+"Seaport Boulevard, Seaport, Boston, Suffolk County, Massachu"
+],
+"Waikiki Beach, Honolulu": [
+21.2741046,
+-157.8243118,
+"Waikīkī Beach, Waikīkī, East Honolulu, Honolulu, Honolulu Co"
+],
+"Diamond Head State Monument": [
+21.2624863,
+-157.8067896,
+"Diamond Head State Monument, Kaimukī, East Honolulu, Honolul"
+],
+"Pearl Harbor National Memorial": [
+21.3674843,
+-157.9384488,
+"Pearl Harbor National Memorial, Arizona Street, Āliamanu, Ai"
+],
+"Iolani Palace, Honolulu": [
+21.3068147,
+-157.8587655,
+"ʻIolani Palace, 364, South King Street, Downtown, Hawaii Cap"
+],
+"Hanauma Bay": [
+21.2696208,
+-157.6938065,
+"Hanauma Bay, East Honolulu, Kailua, Honolulu County, Hawaii,"
+],
+"Lanikai Beach": [
+21.3917342,
+-157.7148121,
+"Lanikai Beach, Lanikai, Kailua, Honolulu County, Hawaii, Uni"
+],
+"Kualoa Ranch": [
+21.5208318,
+-157.8372577,
+"Kualoa Ranch, 49-560, Kamehameha Highway, Kaneohe, Honolulu "
+],
+"Waimea Bay Beach Park": [
+21.6415,
+-158.0657,
+"manual"
+],
+"Haleiwa, Hawaii": [
+21.5935975,
+-158.1044697,
+"Haleiwa, Honolulu County, Hawaii, 96712, United States"
+],
+"San Francisco, California": [
+37.7879363,
+-122.4075201,
+"San Francisco, California, United States"
+],
+"Yosemite Valley": [
+37.7327236,
+-119.6057042,
+"Yosemite Valley, Yosemite Village, Mariposa County, Californ"
+],
+"Monterey, California": [
+36.6002,
+-121.8947,
+"manual"
+],
+"Bixby Creek Bridge": [
+36.3715858,
+-121.901932,
+"Bixby Creek Bridge, Monterey County, California, 93921, Unit"
+],
+"Santa Barbara, California": [
+34.4221319,
+-119.702667,
+"Santa Barbara, Santa Barbara County, California, United Stat"
+],
+"Los Angeles, California": [
+34.0536923,
+-118.2427676,
+"Los Angeles, Los Angeles County, California, United States"
+],
+"San Diego, California": [
+32.7157062,
+-117.1638284,
+"San Diego, San Diego County, California, United States"
+],
+"Elizabeth Tower, London": [
+51.5006944,
+-0.1245749,
+"Elizabeth Tower, Bridge Street, Westminster, Millbank, City "
+],
+"Westminster Abbey": [
+51.499399,
+-0.127391,
+"Westminster Abbey, 20, Dean's Yard, Westminster, Millbank, C"
+],
+"London Eye": [
+51.5008617,
+-0.1194447,
+"London Eye, Westminster Bridge Road, South Bank, Lambeth, Lo"
+],
+"Buckingham Palace": [
+51.5008349,
+-0.1430045,
+"Buckingham Palace, Buckingham Gate, Victoria, City of Westmi"
+],
+"Tower of London": [
+51.508217,
+-0.0761879,
+"Tower of London, Tower Hill, East Smithfield, Tower Hill, Wh"
+],
+"Tower Bridge, London": [
+51.5055158,
+-0.0753665,
+"Tower Bridge, Horsleydown Old Stairs, Butler's Wharf, Bermon"
+],
+"St Paul's Cathedral, London": [
+51.5137872,
+-0.0984506,
+"St Paul's Cathedral, St Paul's Churchyard, West Smithfield, "
+],
+"British Museum": [
+51.5193118,
+-0.1267051,
+"British Museum, Great Russell Street, St Giles, Bloomsbury, "
+],
+"Covent Garden Market, London": [
+51.5119791,
+-0.1227413,
+"Covent Garden Market, Russell Street, St Clement Danes, Cove"
+],
+"Trafalgar Square, London": [
+51.5074204,
+-0.1283555,
+"Trafalgar Square, Westminster, Covent Garden, City of Westmi"
+],
+"Natural History Museum, London": [
+51.4965109,
+-0.1760019,
+"Natural History Museum, Cromwell Road, Brompton, Royal Borou"
+],
+"Portobello Road, London": [
+51.5163362,
+-0.20532,
+"Portobello Road, Notting Hill, Royal Borough of Kensington a"
+],
+"Edinburgh Castle": [
+55.9486914,
+-3.2004318,
+"Edinburgh Castle, Castlehill, Abbeyhill, Old Town, City of E"
+],
+"St Giles' Cathedral, Edinburgh": [
+55.9494838,
+-3.190874,
+"St Giles' Cathedral, High Street, Abbeyhill, Old Town, City "
+],
+"Victoria Street, Edinburgh": [
+55.9486505,
+-3.1937686,
+"Victoria Street, Abbeyhill, Old Town, City of Edinburgh, Alb"
+],
+"National Museum of Scotland": [
+55.9470714,
+-3.1893355,
+"National Museum of Scotland, Chambers Street, Abbeyhill, Old"
+],
+"Palace of Holyroodhouse": [
+55.9526948,
+-3.171613,
+"Palace of Holyroodhouse, Canongate, Holyrood, Abbeyhill, Old"
+],
+"Arthur's Seat, Edinburgh": [
+55.9440693,
+-3.161603,
+"Arthur's Seat, City of Edinburgh, Alba / Scotland, EH8 8HG, "
+],
+"Calton Hill, Edinburgh": [
+55.9552543,
+-3.1827977,
+"Calton Hill, Broughton, New Town/Broughton, City of Edinburg"
+],
+"Scott Monument, Edinburgh": [
+55.9523603,
+-3.1932563,
+"Scott Monument, Princes Street, The Mound, Abbeyhill, Old To"
+],
+"Dean Village, Edinburgh": [
+55.9522594,
+-3.2182207,
+"Dean Village, West End, City of Edinburgh, Alba / Scotland, "
+],
+"Royal Yacht Britannia, Leith": [
+55.9821463,
+-3.1773092,
+"HMY Britannia, 100, Ocean Drive, Fort, North Leith, Leith, C"
+],
+"Edinburgh": [
+55.9533456,
+-3.1883749,
+"City of Edinburgh, Alba / Scotland, United Kingdom"
+],
+"Stirling Castle": [
+56.1240308,
+-3.9480115,
+"Stirling Castle, Back Walk, Lower Town, Old Town, Stirling, "
+],
+"Glencoe, Highland": [
+56.6827647,
+-5.1014552,
+"Glencoe, Highland, Alba / Scotland, PH49 4HS, United Kingdom"
+],
+"Glenfinnan Viaduct": [
+56.8758341,
+-5.4291833,
+"Glenfinnan Viaduct, Glenfinnan Viaduct Trail, Glenfinnan, Hi"
+],
+"Old Man of Storr": [
+57.5069624,
+-6.1746388,
+"Old Man of Storr, Highland, Alba / Scotland, United Kingdom"
+],
+"Eilean Donan Castle": [
+57.2740963,
+-5.5159162,
+"Eilean Donan, Lagg, Dornie, Highland, Alba / Scotland, Unite"
+],
+"Urquhart Castle": [
+57.3241087,
+-4.4419894,
+"Urquhart Castle, Urquhart Castle Drive, Strone, Lewiston, Hi"
+],
+"Inverness": [
+57.4790124,
+-4.225739,
+"Inverness, Highland, Alba / Scotland, IV1 1AN, United Kingdo"
+],
+"London": [
+51.5074456,
+-0.1277653,
+"Greater London, England, United Kingdom"
+],
+"Windsor Castle": [
+51.4837886,
+-0.6040419,
+"Windsor Castle, Thames Street, Clewer New Town, Clewer Villa"
+],
+"Stonehenge": [
+51.1788293,
+-1.826183,
+"Stonehenge, A303, Amesbury, Wiltshire, England, SP4 7DE, Uni"
+],
+"Bath, Somerset": [
+51.3813864,
+-2.3596963,
+"Bath, Bath and North East Somerset, West of England, England"
+],
+"Bibury": [
+51.7583795,
+-1.8321036,
+"Bibury, Cotswold, Gloucestershire, England, United Kingdom"
+],
+"Oxford": [
+51.7520131,
+-1.2578499,
+"Oxford, Oxfordshire, England, United Kingdom"
+],
+"Stratford-upon-Avon": [
+52.1927803,
+-1.70634,
+"Stratford-upon-Avon, Stratford-on-Avon, Warwickshire, Englan"
+],
+"York": [
+53.9656579,
+-1.0743052,
+"York, York and North Yorkshire, England, United Kingdom"
+],
+"Bowness-on-Windermere": [
+54.3647264,
+-2.9195522,
+"Bowness on Windermere, Westmorland and Furness, England, LA2"
+],
+"Rijksmuseum, Amsterdam": [
+52.3598431,
+4.8850395,
+"Rijksmuseum, Paulus Potterstraat, Museumkwartier, Oud-Zuid, "
+],
+"Van Gogh Museum, Amsterdam": [
+52.3583673,
+4.88109,
+"Van Gogh Museum, 7, Paulus Potterstraat, Museumkwartier, Oud"
+],
+"Vondelpark, Amsterdam": [
+52.3571974,
+4.864119,
+"Vondelpark, Zuid, Amsterdam, Noord-Holland, Nederland"
+],
+"Anne Frank House, Amsterdam": [
+52.3751558,
+4.8840807,
+"Anne Frank Huis, 267, Prinsengracht, Grachtengordel, Centrum"
+],
+"Royal Palace of Amsterdam": [
+52.3731,
+4.8913,
+"manual"
+],
+"Herengracht 476, Amsterdam": [
+52.3651139,
+4.8916062,
+"476, Herengracht, Grachtengordel, Centrum, Amsterdam, Noord-"
+],
+"Noordermarkt, Amsterdam": [
+52.3799538,
+4.8868719,
+"Noordermarkt, Jordaan, Centrum, Amsterdam, Noord-Holland, Ne"
+],
+"A'DAM Toren, Amsterdam": [
+52.3837725,
+4.9021378,
+"A'DAM Toren, 5, Overhoeksplein, Overhoeks, Noord, Amsterdam,"
+],
+"NEMO Science Museum, Amsterdam": [
+52.3738532,
+4.9121113,
+"NEMO Science Museum, 2, Oosterdok, Rapenburg, Nieuwmarkt/Las"
+],
+"Albert Cuypmarkt, Amsterdam": [
+52.3552329,
+4.8917785,
+"Albert Cuyp-markt, 1073, Albert Cuypstraat, Oude Pijp, Zuid,"
+],
+"Old Town Square, Prague": [
+50.0874453,
+14.4209714,
+"Staroměstské náměstí, Josefov, obvod Praha 1, Praha, Česko"
+],
+"Prague astronomical clock": [
+50.0869802,
+14.4207138,
+"Staroměstský orloj, Staroměstské náměstí, Staré Město, obvod"
+],
+"Wenceslas Square, Prague": [
+50.0815867,
+14.4271699,
+"Václavské náměstí, Nové Město, obvod Praha 1, Praha, Česko"
+],
+"Charles Bridge, Prague": [
+50.0869957,
+14.4079481,
+"Karlův most, Malá Strana, obvod Praha 1, Praha, 118 01, Česk"
+],
+"Prague Castle": [
+50.0908114,
+14.4005225,
+"Pražský hrad, náměstí U Svatého Jiří, Malá Strana, obvod Pra"
+],
+"St. Vitus Cathedral, Prague": [
+50.0908638,
+14.400571,
+"Katedrála svatého Víta, Václava a Vojtěcha, Vikářská, Hradča"
+],
+"Lennon Wall, Prague": [
+50.0862417,
+14.4068148,
+"Lennonova zeď, Velkopřevorské náměstí, Malá Strana, obvod Pr"
+],
+"Petřín Lookout Tower": [
+50.0835,
+14.3951,
+"manual"
+],
+"Dancing House, Prague": [
+50.0754502,
+14.4142083,
+"Dancing House, Jiráskovo náměstí, Vyšehrad, obvod Praha 2, P"
+],
+"Vyšehrad, Prague": [
+50.0642146,
+14.4194469,
+"Vyšehrad, Vratislavova, Vyšehrad, obvod Praha 2, Praha, 128 "
+],
+"Stephansdom, Wien": [
+48.2084923,
+16.3731269,
+"Stephansdom, 3, Stephansplatz, Stubenviertel, Katastralgemei"
+],
+"Hofburg, Wien": [
+48.2063293,
+16.3656259,
+"Hofburg, Michaeler Durchgang, Widmerviertel, Katastralgemein"
+],
+"Wiener Staatsoper": [
+48.2032864,
+16.3691936,
+"Wiener Staatsoper, 2, Opernring, Kärntner Viertel, Katastral"
+],
+"Kunsthistorisches Museum, Wien": [
+48.2037395,
+16.3617819,
+"Kunsthistorisches Museum, 5, Burgring, Kärntner Viertel, Kat"
+],
+"Naschmarkt, Wien": [
+48.1981802,
+16.3626217,
+"Naschmarkt, Laimgrube, Mariahilf, Katastralgemeinde Mariahil"
+],
+"Karlskirche, Wien": [
+48.1982785,
+16.3718951,
+"Karlskirche, 10, Karlsplatz, Freihausviertel, Wieden, Wien, "
+],
+"Oberes Belvedere, Wien": [
+48.1915415,
+16.3808882,
+"Oberes Belvedere, 27, Prinz-Eugen-Straße, Wieden, Katastralg"
+],
+"Schloss Schönbrunn, Wien": [
+48.1849894,
+16.3115684,
+"Schloss Schönbrunn, 47, Schönbrunner Schloßstraße, Katastral"
+],
+"Hundertwasserhaus, Wien": [
+48.2074032,
+16.3938723,
+"Hundertwasserhaus, 36-38, Kegelgasse, Katastralgemeinde Land"
+],
+"Wiener Riesenrad": [
+48.2167405,
+16.3959085,
+"Riesenrad, 90, Wurstelprater, Leopoldstadt, Katastralgemeind"
+],
+"Torre de Belém, Lisboa": [
+38.691586,
+-9.2159288,
+"Torre de Belém, Avenida de Brasília, Pedrouços, São Francisc"
+],
+"Mosteiro dos Jerónimos, Lisboa": [
+38.6977531,
+-9.2055912,
+"Mosteiro dos Jerónimos, Praça do Império, São Francisco Xavi"
+],
+"LX Factory, Lisboa": [
+38.7026001,
+-9.1786619,
+"LX Factory, 103, Alcântara, Lisboa, 1300-501, Portugal"
+],
+"Praça do Comércio, Lisboa": [
+38.7077151,
+-9.1365238,
+"Praça do Comércio, São Nicolau, Santa Maria Maior, Madalena,"
+],
+"Elevador de Santa Justa, Lisboa": [
+38.7121169,
+-9.1393753,
+"Elevador de Santa Justa, Rua de Santa Justa, Santa Maria Mai"
+],
+"Miradouro de São Pedro de Alcântara, Lisboa": [
+38.7154576,
+-9.1440371,
+"Miradouro de São Pedro de Alcântara, Rua de São Pedro de Alc"
+],
+"Castelo de São Jorge, Lisboa": [
+38.7139258,
+-9.133483,
+"Castelo de São Jorge, Rua de Santa Cruz do Castelo, Castelo,"
+],
+"Miradouro de Santa Luzia, Lisboa": [
+38.7117382,
+-9.1301295,
+"Miradouro de Santa Luzia, Largo de Santa Luzia, Santiago, Sa"
+],
+"Largo da Graça, Lisboa": [
+38.7172336,
+-9.1298414,
+"Largo da Graça, São Vicente de Fora, Graça, São Vicente, Lis"
+],
+"Acropolis of Athens": [
+37.9716894,
+23.7263197,
+"Ακρόπολη, Περίπατος, Αναφιώτικα, Πετράλωνα, 3η Κοινότητα Αθη"
+],
+"Delphi archaeological site": [
+38.4811538,
+22.5005486,
+"Δελφοί, Ε4, Κοινότητα Δελφών, Δημοτική Ενότητα Δελφών, Δήμος"
+],
+"Meteora, Kalabaka": [
+39.7067046,
+21.6234827,
+"Meteora, 2, Τρικάλων, Αρόη, Καλαμπάκα, Δήμος Μετεώρων, Περιφ"
+],
+"Mykonos town": [
+37.4450377,
+25.3259658,
+"Μύκονος, Δήμος Μυκόνου, Περιφερειακή Ενότητα Μυκόνου, Περιφέ"
+],
+"Oia, Santorini": [
+36.4622122,
+25.3757257,
+"Οία, Δημοτική Ενότητα Οίας, Δήμος Θήρας, Περιφερειακή Ενότητ"
+],
+"Chania, Crete": [
+35.5120831,
+24.0191544,
+"Χανιά, Δήμος Χανίων, Περιφερειακή Ενότητα Χανίων, Περιφέρεια"
+],
+"Zürich": [
+47.3744489,
+8.5410422,
+"Zürich, Bezirk Zürich, Zürich, Schweiz / Suisse / Svizzera /"
+],
+"Kapellbrücke, Luzern": [
+47.0518334,
+8.307713,
+"Kapellbrücke, Bahnhofstrasse, Altstadt, Luzern, 6002, Schwei"
+],
+"Bern": [
+46.9484742,
+7.4521749,
+"Bern, Verwaltungskreis Bern-Mittelland, Verwaltungsregion Be"
+],
+"Interlaken": [
+46.6855231,
+7.8585139,
+"Interlaken, Verwaltungskreis Interlaken-Oberhasli, Verwaltun"
+],
+"Lauterbrunnen": [
+46.5939043,
+7.9078016,
+"Lauterbrunnen, Verwaltungskreis Interlaken-Oberhasli, Verwal"
+],
+"Zermatt": [
+46.0212076,
+7.749254,
+"Zermatt, Visp, Oberwallis, Valais/Wallis, 3920, Schweiz / Su"
+],
+"Château de Chillon": [
+46.4142394,
+6.9276018,
+"Château de Chillon, Quai Alfred Chatelanat, Veytaux, Distric"
+],
+"Genève": [
+46.2017559,
+6.1466014,
+"Genève, Schweiz / Suisse / Svizzera / Svizra"
+],
+"Sensō-ji, Taito, Tokyo": [
+35.7134032,
+139.7955265,
+"金龍山 浅草寺, 1, 浅草二丁目, 浅草, 台東区, 東京都, 111-0032, 日本"
+],
+"Tokyo Skytree": [
+35.7100543,
+139.8107141,
+"東京スカイツリー, 2, 押上一丁目, 押上, 墨田区, 東京都, 131-0045, 日本"
+],
+"Akihabara Station": [
+35.6988944,
+139.7740416,
+"秋葉原駅, 東側交通広場, 神田花岡町, 千代田区, 東京都, 101-0028, 日本"
+],
+"Tokyo Imperial Palace": [
+35.6838467,
+139.7506859,
+"皇居, 1, 千代田区, 東京都, 100-0001, 日本"
+],
+"Ginza 4-chome, Tokyo": [
+35.67117,
+139.766249,
+"銀座四丁目, 銀座, 中央区, 東京都, 104-0061, 日本"
+],
+"Tokyo Tower": [
+35.6584491,
+139.745536,
+"東京タワー, 東京タワー通り, 芝公園四丁目, 芝公園, 港区, 東京都, 106-0041, 日本"
+],
+"Meiji Jingu, Shibuya": [
+35.6748417,
+139.6996266,
+"明治神宮, 1, 代々木神園町, 渋谷区, 東京都, 151-8557, 日本"
+],
+"Shibuya Scramble Crossing": [
+35.6594951,
+139.7004982,
+"渋谷駅前交差点, 神宮通り, 道玄坂二丁目, 道玄坂, 渋谷区, 東京都, 150-0043, 日本"
+],
+"Shinjuku Gyoen": [
+35.6850716,
+139.7095466,
+"新宿御苑, 内藤町, 新宿区, 東京都, 160-0014, 日本"
+],
+"Tokyo Metropolitan Government Building": [
+35.6894957,
+139.6917094,
+"東京都庁舎 第一本庁舎, 緑の橋, 西新宿二丁目, 西新宿, 新宿区, 東京都, 160-0023, 日本"
+],
+"Fushimi Inari Taisha": [
+34.9675192,
+135.7797101,
+"伏見稲荷大社, 伏見区, 京都市, 京都府, 612-0882, 日本"
+],
+"Kiyomizu-dera": [
+34.994303,
+135.7844389,
+"清水寺, 常盤橋, 清水一丁目, 辰巳町, 東山区, 京都市, 京都府, 605-0862, 日本"
+],
+"Hokan-ji, Kyoto": [
+34.9984916,
+135.7793183,
+"法観寺, 八坂通, 上田町, 辰巳町, 東山区, 京都市, 京都府, 605-0854, 日本"
+],
+"Hanamikoji, Kyoto": [
+35.003,
+135.775,
+"manual"
+],
+"Kinkaku-ji": [
+35.0395293,
+135.7295373,
+"金閣寺, 金閣寺町, 馬喰町, 北区, 京都市, 京都府, 603-8361, 日本"
+],
+"Nijo Castle, Kyoto": [
+35.0140076,
+135.7485369,
+"二条城, 東橋, 二条城町, 中京区, 京都市, 京都府, 604-8305, 日本"
+],
+"Nishiki Market, Kyoto": [
+35.0050244,
+135.7655699,
+"錦市場, 錦小路通, 東魚屋町, 中京区, 京都市, 京都府, 604-8125, 日本"
+],
+"Arashiyama Bamboo Grove": [
+35.0167419,
+135.6711482,
+"嵐山竹林, 竹林の道, 嵯峨小倉山田淵山町, 右京区, 京都市, 京都府, 616-0000, 日本"
+],
+"Tenryu-ji, Kyoto": [
+35.0162243,
+135.6729408,
+"天龍寺, 竹林の道, 嵯峨野々宮町, 右京区, 京都市, 京都府, 616-0000, 日本"
+],
+"Ginkaku-ji": [
+35.0268996,
+135.7983714,
+"銀閣寺, 銀閣寺町, 左京区, 京都市, 京都府, 606-8402, 日本"
+],
+"Heian Shrine, Kyoto": [
+35.0160683,
+135.7828961,
+"平安神宮, 岡崎西天王町, 左京区, 京都市, 京都府, 606-8341, 日本"
+],
+"Osaka Castle": [
+34.6871828,
+135.5253958,
+"大阪城, 大手前歩道橋, 大手前一丁目, 中央区, 大阪市, 大阪府, 540-0008, 日本"
+],
+"Umeda Sky Building": [
+34.7052927,
+135.4905349,
+"梅田スカイビル, ひらめきの道, グラングリーン大阪, 北区, 大阪市, 大阪府, 530-0076, 日本"
+],
+"Dotonbori, Osaka": [
+34.6690306,
+135.5015715,
+"道頓堀, 道頓堀一丁目, 中央区, 大阪市, 大阪府, 542-0071, 日本"
+],
+"Kuromon Market, Osaka": [
+34.6669185,
+135.5117057,
+"Osaka Metro千日前線, 黒門市場, 日本橋一丁目, 中央区, 大阪市, 大阪府, 542-0073, 日本"
+],
+"Tsutenkaku, Osaka": [
+34.6525393,
+135.5063098,
+"通天閣, 6, 新世界市場, 恵美須東一丁目, 浪速区, 大阪市, 大阪府, 556-0002, 日本"
+],
+"Shitennoji, Osaka": [
+34.6530606,
+135.5128099,
+"四天王寺, 伶人町線, 逢阪二丁目, 天王寺区, 大阪市, 大阪府, 543-0062, 日本"
+],
+"Universal Studios Japan": [
+34.6656393,
+135.4324527,
+"ユニバーサル・スタジオ・ジャパン, 2-1-33, Rodeo Drive, 桜島二丁目, 此花区, 大阪市, 大阪府,"
+],
+"Osaka Aquarium Kaiyukan": [
+34.6545,
+135.429,
+"manual"
+],
+"Tokyo Station": [
+35.6825851,
+139.7661774,
+"東京駅(改札外);M12出入口, 丸の内一丁目, 丸の内, 千代田区, 東京都, 100-0005, 日本"
+],
+"Hakone, Kanagawa": [
+35.2323662,
+139.1068849,
+"箱根, 足柄下郡, 神奈川県, 250-0398, 日本"
+],
+"Kyoto Station": [
+34.9864515,
+135.7588365,
+"京都駅前, 中央通り, 東塩小路町, 下京区, 京都市, 京都府, 600-8216, 日本"
+],
+"Nara Park": [
+34.6829008,
+135.8545975,
+"奈良公園, 奈良市, 奈良県, 日本"
+],
+"Osaka Station": [
+34.7015919,
+135.4971753,
+"大阪駅前, 市道南北線, 梅田三丁目, 北区, 大阪市, 大阪府, 530-0001, 日本"
+],
+"Hiroshima Peace Memorial": [
+34.3954661,
+132.4535245,
+"原爆ドーム, 10, 大手町一丁目, 中区, 広島市, 広島県, 730-0051, 日本"
+],
+"Itsukushima Shrine": [
+34.2965274,
+132.3190065,
+"厳島神社, 廿日市市, 広島県, 日本"
+]
+}

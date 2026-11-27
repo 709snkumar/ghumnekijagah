@@ -2931,5 +2931,338 @@
   ],
   "tags_all": "#Japan #JapanTravel #Tokyo #Kyoto #Osaka #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
   "region": "Japan"
+ },
+ {
+  "id": "florence",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "classic",
+  "flag": "🇮🇹",
+  "title": [
+   "Florence In",
+   "4 Days"
+  ],
+  "ribbon": "Tourist Map · Renaissance Art & Tuscan Views",
+  "hero": "photos/florence-cathedral.jpg",
+  "inset": {
+   "box": [
+    20,
+    470,
+    230,
+    720
+   ],
+   "name": "Pisa",
+   "sub": "Day 4 · about 1 h by train",
+   "photo": "photos/eu-leaning-tower-pisa.jpg"
+  },
+  "inset_sub": "Day 4 · about 1 h by train",
+  "days": [
+   {
+    "t": "Duomo & Signoria",
+    "s": "Florence Cathedral · Piazza della Signoria · Uffizi · Ponte Vecchio"
+   },
+   {
+    "t": "Michelangelo & Markets",
+    "s": "Accademia (David) · Medici Chapels · Mercato Centrale · Santa Croce"
+   },
+   {
+    "t": "Oltrarno & Views",
+    "s": "Pitti Palace · Boboli Gardens · Piazzale Michelangelo sunset"
+   },
+   {
+    "t": "Day Trip: Pisa",
+    "s": "Leaning Tower · Piazza dei Miracoli"
+   }
+  ],
+  "tips": [
+   "<b>Duomo climb:</b> book a timed slot ahead",
+   "<b>Uffizi & Accademia:</b> reserve tickets online",
+   "<b>Sunset:</b> walk up to Piazzale Michelangelo",
+   "<b>Walkable:</b> the historic centre is compact"
+  ],
+  "caption": "Florence in 4 days 🇮🇹 Tourist map of Renaissance art & Tuscan views\n\nDay 1 – Duomo & Signoria: Florence Cathedral, Piazza della Signoria, the Uffizi, Ponte Vecchio\nDay 2 – Michelangelo & Markets: Galleria dell'Accademia, Medici Chapels, Mercato Centrale, Santa Croce\nDay 3 – Oltrarno & Views: Pitti Palace, Boboli Gardens, sunset at Piazzale Michelangelo\nDay 4 – Day trip to Pisa: the Leaning Tower and Piazza dei Miracoli\n\nDid you know? Brunelleschi's dome on Florence Cathedral was completed in 1436, and the Historic Centre of Florence is a UNESCO World Heritage Site. The Ponte Vecchio is famous for the shops built right along the bridge.\n\nTip: Book the Duomo climb and the Accademia ahead so you are not stuck in long queues.\n\nSave this map for your Florence trip 🎨",
+  "tags": "#Florence #Firenze #Italy #Tuscany #EuropeTravel",
+  "stops": [
+   {
+    "name": "Florence Cathedral",
+    "day": 1,
+    "geo": "Cattedrale di Santa Maria del Fiore, Firenze",
+    "photo": "photos/eu-florence-duomo.jpg"
+   },
+   {
+    "name": "Piazza della Signoria",
+    "day": 1,
+    "geo": "Piazza della Signoria, Firenze",
+    "photo": "photos/piazza-della-signoria.jpg"
+   },
+   {
+    "name": "Uffizi Gallery",
+    "day": 1,
+    "geo": "Galleria degli Uffizi, Firenze",
+    "photo": "photos/uffizi.jpg"
+   },
+   {
+    "name": "Ponte Vecchio",
+    "day": 1,
+    "geo": "Ponte Vecchio, Firenze",
+    "photo": "photos/ponte-vecchio.jpg"
+   },
+   {
+    "name": "Accademia (David)",
+    "day": 2,
+    "geo": "Galleria dell'Accademia, Firenze",
+    "photo": null
+   },
+   {
+    "name": "Medici Chapels",
+    "day": 2,
+    "geo": "Cappelle Medicee, Firenze",
+    "photo": null
+   },
+   {
+    "name": "Mercato Centrale",
+    "day": 2,
+    "geo": "Mercato Centrale, Firenze",
+    "photo": null
+   },
+   {
+    "name": "Santa Croce",
+    "day": 2,
+    "geo": "Basilica di Santa Croce, Firenze",
+    "photo": "photos/basilica-of-santa-croce-florence.jpg"
+   },
+   {
+    "name": "Pitti Palace",
+    "day": 3,
+    "geo": "Palazzo Pitti, Firenze",
+    "photo": null
+   },
+   {
+    "name": "Boboli Gardens",
+    "day": 3,
+    "geo": "Giardino di Boboli, Firenze",
+    "photo": null
+   },
+   {
+    "name": "Piazzale Michelangelo",
+    "day": 3,
+    "geo": "Piazzale Michelangelo, Firenze",
+    "photo": null
+   }
+  ],
+  "tags_all": "#Florence #Firenze #Italy #Tuscany #EuropeTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "seattle",
+  "region": "USA",
+  "kind": "city",
+  "theme": "ocean",
+  "flag": "🇺🇸",
+  "title": [
+   "Seattle In",
+   "4 Days"
+  ],
+  "ribbon": "Tourist Map · Markets, Waterfront & Mountains",
+  "hero": "photos/pike-place-market.jpg",
+  "inset": {
+   "box": [
+    20,
+    470,
+    230,
+    720
+   ],
+   "name": "Mount Rainier",
+   "sub": "Day 4 · about 2 h drive",
+   "photo": "photos/mount-rainier.jpg"
+  },
+  "inset_sub": "Day 4 · about 2 h drive",
+  "days": [
+   {
+    "t": "Market & Waterfront",
+    "s": "Pike Place Market · Seattle Great Wheel · Pioneer Square"
+   },
+   {
+    "t": "Seattle Center",
+    "s": "Space Needle · Chihuly Garden and Glass · MoPOP · Kerry Park view"
+   },
+   {
+    "t": "Fremont & Ballard",
+    "s": "Ballard Locks · Fremont Troll · Gas Works Park"
+   },
+   {
+    "t": "Day Trip: Mount Rainier",
+    "s": "National park · Paradise area trails & viewpoints"
+   }
+  ],
+  "tips": [
+   "<b>Pike Place:</b> go early, before the crowds",
+   "<b>Kerry Park:</b> classic skyline view at sunset",
+   "<b>Weather:</b> pack a light rain jacket",
+   "<b>Mount Rainier:</b> check road conditions first"
+  ],
+  "caption": "Seattle in 4 days 🇺🇸 Tourist map of markets, waterfront & mountains\n\nDay 1 – Market & Waterfront: Pike Place Market, Seattle Great Wheel, Pioneer Square\nDay 2 – Seattle Center: Space Needle, Chihuly Garden and Glass, Museum of Pop Culture, Kerry Park viewpoint\nDay 3 – Fremont & Ballard: Ballard Locks, the Fremont Troll, Gas Works Park\nDay 4 – Day trip to Mount Rainier National Park\n\nDid you know? The Space Needle was built for the 1962 World's Fair, and Pike Place Market has been running since 1907. Mount Rainier National Park, established in 1899, is one of the oldest national parks in the USA.\n\nTip: At the Ballard Locks, watch boats move between Lake Washington's waters and Puget Sound, and in summer look for salmon at the fish ladder.\n\nSave this map for your Seattle trip 🏔️",
+  "tags": "#Seattle #SpaceNeedle #PikePlaceMarket #Washington #USATravel",
+  "stops": [
+   {
+    "name": "Pike Place Market",
+    "day": 1,
+    "geo": "Pike Place Market, Seattle",
+    "photo": "photos/pike-place-market.jpg"
+   },
+   {
+    "name": "Seattle Great Wheel",
+    "day": 1,
+    "geo": "Seattle Great Wheel",
+    "photo": "photos/seattle-great-wheel.jpg"
+   },
+   {
+    "name": "Pioneer Square",
+    "day": 1,
+    "geo": "Pioneer Square, Seattle",
+    "photo": null
+   },
+   {
+    "name": "Space Needle",
+    "day": 2,
+    "geo": "Space Needle, Seattle",
+    "photo": "photos/space-needle.jpg"
+   },
+   {
+    "name": "Chihuly Garden and Glass",
+    "day": 2,
+    "geo": "Chihuly Garden and Glass, Seattle",
+    "photo": null
+   },
+   {
+    "name": "MoPOP",
+    "day": 2,
+    "geo": "Museum of Pop Culture, Seattle",
+    "photo": null
+   },
+   {
+    "name": "Kerry Park",
+    "day": 2,
+    "geo": "Kerry Park, Seattle",
+    "photo": null
+   },
+   {
+    "name": "Ballard Locks",
+    "day": 3,
+    "geo": "Hiram M. Chittenden Locks, Seattle",
+    "photo": null
+   },
+   {
+    "name": "Fremont Troll",
+    "day": 3,
+    "geo": "Fremont Troll, Seattle",
+    "photo": "photos/fremont-troll.jpg"
+   },
+   {
+    "name": "Gas Works Park",
+    "day": 3,
+    "geo": "Gas Works Park, Seattle",
+    "photo": null
+   }
+  ],
+  "tags_all": "#Seattle #SpaceNeedle #PikePlaceMarket #Washington #USATravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "hiroshima",
+  "region": "Japan",
+  "kind": "city",
+  "theme": "sakura",
+  "flag": "🇯🇵",
+  "title": [
+   "Hiroshima In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Peace Park, Gardens & Miyajima",
+  "hero": "photos/hiroshima-castle.jpg",
+  "inset": {
+   "box": [
+    20,
+    470,
+    230,
+    720
+   ],
+   "name": "Miyajima",
+   "sub": "Day 3 · train + ferry",
+   "photo": "photos/itsukushima-shrine.jpg"
+  },
+  "inset_sub": "Day 3 · train + ferry",
+  "days": [
+   {
+    "t": "Peace Memorial Park",
+    "s": "Atomic Bomb Dome · Peace Memorial Park · Peace Memorial Museum · Hondōri"
+   },
+   {
+    "t": "Castle, Garden & Food",
+    "s": "Hiroshima Castle · Shukkeien Garden · Mitaki-dera · Okonomimura"
+   },
+   {
+    "t": "Day Trip: Miyajima",
+    "s": "Itsukushima Shrine floating torii · Mount Misen"
+   }
+  ],
+  "tips": [
+   "<b>Peace Museum:</b> allow at least 2 hours",
+   "<b>Miyajima:</b> check tide times for the torii",
+   "<b>Food:</b> try Hiroshima-style okonomiyaki",
+   "<b>Getting around:</b> city trams cover the centre"
+  ],
+  "caption": "Hiroshima in 3 days 🇯🇵 Tourist map of the Peace Park, gardens & Miyajima\n\nDay 1 – Peace Memorial Park: Atomic Bomb Dome, Peace Memorial Park, Peace Memorial Museum, Hondōri arcade\nDay 2 – Castle, Garden & Food: Hiroshima Castle, Shukkeien Garden, Mitaki-dera temple, okonomiyaki at Okonomimura\nDay 3 – Day trip to Miyajima: Itsukushima Shrine and its famous torii gate, Mount Misen\n\nDid you know? The Hiroshima Peace Memorial (Genbaku Dome) and Itsukushima Shrine both became UNESCO World Heritage Sites in 1996. Hiroshima Castle's main keep is a reconstruction completed in 1958.\n\nTip: Visit Miyajima at both high and low tide. At high tide the torii seems to float, and at low tide you can walk out to it.\n\nSave this map for your Hiroshima trip 🕊️",
+  "tags": "#Hiroshima #Miyajima #Japan #JapanTravel #Itsukushima",
+  "stops": [
+   {
+    "name": "Atomic Bomb Dome",
+    "day": 1,
+    "geo": "Atomic Bomb Dome, Hiroshima",
+    "photo": "photos/hiroshima-peace-memorial.jpg"
+   },
+   {
+    "name": "Peace Memorial Park",
+    "day": 1,
+    "geo": "Hiroshima Peace Memorial Park",
+    "photo": null,
+    "side": "l"
+   },
+   {
+    "name": "Peace Memorial Museum",
+    "day": 1,
+    "geo": "Hiroshima Peace Memorial Museum",
+    "photo": null
+   },
+   {
+    "name": "Hondōri",
+    "day": 1,
+    "geo": "Hondori, Hiroshima",
+    "photo": null
+   },
+   {
+    "name": "Hiroshima Castle",
+    "day": 2,
+    "geo": "Hiroshima Castle",
+    "photo": "photos/hiroshima-castle.jpg"
+   },
+   {
+    "name": "Shukkeien Garden",
+    "day": 2,
+    "geo": "Shukkeien, Hiroshima",
+    "photo": "photos/shukkei-en.jpg"
+   },
+   {
+    "name": "Mitaki-dera",
+    "day": 2,
+    "geo": "Mitaki-dera, Hiroshima",
+    "photo": "photos/mitaki-dera.jpg"
+   },
+   {
+    "name": "Okonomimura",
+    "day": 2,
+    "geo": "Okonomimura, Hiroshima",
+    "photo": null
+   }
+  ],
+  "tags_all": "#Hiroshima #Miyajima #Japan #JapanTravel #Itsukushima #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  }
 ]

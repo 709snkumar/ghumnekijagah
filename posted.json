@@ -46,5 +46,53 @@
   "slot": "2026-11-27T21:00:00+05:30",
   "id": "newyork",
   "theme": "ocean"
+ },
+ {
+  "date": "2026-11-28",
+  "slot": "2026-11-28T00:00:00+05:30",
+  "id": "barcelona",
+  "theme": "sunset"
+ },
+ {
+  "date": "2026-11-28",
+  "slot": "2026-11-28T03:00:00+05:30",
+  "id": "california",
+  "theme": "forest"
+ },
+ {
+  "date": "2026-11-28",
+  "slot": "2026-11-28T06:00:00+05:30",
+  "id": "england",
+  "theme": "sunset"
+ },
+ {
+  "date": "2026-11-28",
+  "slot": "2026-11-28T09:00:00+05:30",
+  "id": "florence",
+  "theme": "classic"
+ },
+ {
+  "date": "2026-11-28",
+  "slot": "2026-11-28T12:00:00+05:30",
+  "id": "hiroshima",
+  "theme": "sakura"
+ },
+ {
+  "date": "2026-11-28",
+  "slot": "2026-11-28T15:00:00+05:30",
+  "id": "italy",
+  "theme": "forest"
+ },
+ {
+  "date": "2026-11-28",
+  "slot": "2026-11-28T18:00:00+05:30",
+  "id": "kyoto",
+  "theme": "sunset"
+ },
+ {
+  "date": "2026-11-28",
+  "slot": "2026-11-28T21:00:00+05:30",
+  "id": "oahu",
+  "theme": "sunset"
  }
 ]

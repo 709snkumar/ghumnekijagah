@@ -1190,9 +1190,9 @@
 "京都駅前, 中央通り, 東塩小路町, 下京区, 京都市, 京都府, 600-8216, 日本"
 ],
 "Nara Park": [
-34.6829008,
-135.8545975,
-"奈良公園, 奈良市, 奈良県, 日本"
+34.6851,
+135.843,
+"Nara Park deer area, Tobihino (hand-fixed)"
 ],
 "Osaka Station": [
 34.7015919,
@@ -1353,5 +1353,165 @@
 34.4199296,
 132.4384108,
 "三瀧寺, 広島高速4号線, 己斐上六丁目, 西区, 広島市, 広島県, 733-0802, 日本"
+],
+"Piazza San Marco, Venezia": [
+45.4342571,
+12.3386717,
+"Piazza San Marco, San Marco, Venezia-Murano-Burano, Lido, Venezia, Ven"
+],
+"Basilica di San Marco, Venezia": [
+45.4345479,
+12.3398218,
+"Basilica di San Marco, Piazzetta dei Leoncini, San Marco, Venezia-Mura"
+],
+"Palazzo Ducale, Venezia": [
+45.4342108,
+12.340592,
+"Palazzo Ducale, Ponte della Paglia, San Marco, Venezia-Murano-Burano, "
+],
+"Ponte di Rialto, Venezia": [
+45.4380688,
+12.3356548,
+"Ponte di Rialto, San Polo, Venezia-Murano-Burano, Murano, Venezia, Ven"
+],
+"Mercato di Rialto, Venezia": [
+45.4396366,
+12.3345223,
+"Mercato di Rialto, Calle Prima de la Donzella, San Polo, Venezia-Muran"
+],
+"Gallerie dell'Accademia, Venezia": [
+45.4313662,
+12.3280919,
+"Gallerie dell'Accademia, 1050, Campo de la Carità, Dorsoduro, Venezia-"
+],
+"Santa Maria della Salute, Venezia": [
+45.4305726,
+12.3347318,
+"Santa Maria della Salute, Campo de la Salute, Dorsoduro, Venezia-Muran"
+],
+"Peggy Guggenheim Collection, Venezia": [
+45.4308025,
+12.3315406,
+"Collezione Peggy Guggenheim, Corte Venier dai Leoni, Dorsoduro, Venezi"
+],
+"Ca' d'Oro, Venezia": [
+45.44088,
+12.3338523,
+"Ca' d'Oro, Calle Ca' D'Oro, Cannaregio, Venezia-Murano-Burano, Murano,"
+],
+"Jackson Square, New Orleans": [
+29.9574673,
+-90.0629499,
+"Jackson Square, 700, French Quarter, New Orleans, Orleans Parish, Loui"
+],
+"St. Louis Cathedral, New Orleans": [
+29.957999,
+-90.0637541,
+"Cathedral-Basilica of Saint Louis King of France, 615, Pere Antoine Al"
+],
+"Cafe du Monde, New Orleans": [
+29.957561,
+-90.0618544,
+"Café du Monde, 800, Decatur Street, French Market, French Quarter, New"
+],
+"Bourbon Street, New Orleans": [
+29.956647,
+-90.0674118,
+"Bourbon Street, French Quarter, New Orleans, Orleans Parish, Louisiana"
+],
+"French Market, New Orleans": [
+29.9593429,
+-90.0602566,
+"French Market, French Quarter, New Orleans, Orleans Parish, Louisiana,"
+],
+"Frenchmen Street, New Orleans": [
+29.9643,
+-90.0578,
+"Frenchmen St music blocks, Marigny (hand-fixed)"
+],
+"The National WWII Museum, New Orleans": [
+29.9431,
+-90.0704,
+"945 Magazine St, Warehouse District (hand-fixed)"
+],
+"Lafayette Cemetery No. 1, New Orleans": [
+29.9289,
+-90.0851,
+"1400 Washington Ave, Garden District (hand-fixed)"
+],
+"Audubon Park, New Orleans": [
+29.9305142,
+-90.1262897,
+"Audubon Park, Greenville, New Orleans, Orleans Parish, Louisiana, Unit"
+],
+"City Park, New Orleans": [
+30.0006067,
+-90.0932876,
+"City Park, Lakeview, New Orleans, Orleans Parish, Louisiana, United St"
+],
+"Todai-ji, Nara": [
+34.6882437,
+135.8397568,
+"東大寺, 雑司町, 奈良市, 奈良県, 630-8211, 日本"
+],
+"Kasuga Taisha, Nara": [
+34.6805063,
+135.8460746,
+"春日大社, 春日野町, 奈良市, 奈良県, 630-8212, 日本"
+],
+"Kofuku-ji, Nara": [
+34.6829744,
+135.8318653,
+"興福寺, 奈良市, 奈良県, 日本"
+],
+"Isuien Garden, Nara": [
+34.6854662,
+135.8379189,
+"依水園, 春日野町, 奈良市, 奈良県, 日本"
+],
+"Naramachi, Nara": [
+34.6783566,
+135.837091,
+"奈良町天神社, 奈良名張線, 福智院町, 川之上突抜町, 奈良市, 奈良県, 630-8301, 日本"
+],
+"Heijo Palace, Nara": [
+34.6943198,
+135.7981181,
+"平城宮跡 (Heijō Palace Site), 谷田奈良線, 佐紀町, 奈良市, 奈良県, 630-8003, 日本"
+],
+"Yakushi-ji, Nara": [
+34.6685633,
+135.7845628,
+"薬師寺, 西ノ京町, 奈良市, 奈良県, 630-8563, 日本"
+],
+"Toshodai-ji, Nara": [
+34.6757374,
+135.7853483,
+"唐招提寺, 唐招提寺橋, 五条町, 奈良市, 奈良県, 630-8033, 日本"
+],
+"Ca' Rezzonico, Venezia": [
+45.4332472,
+12.3271242,
+"Ca' Rezzonico, Fondamenta del Tragheto, Dorsoduro, Venezia-Murano-Bura"
+],
+"Teatro La Fenice, Venezia": [
+45.4337096,
+12.3338572,
+"Teatro La Fenice, 1965, Campo San Fantin, San Marco, Venezia-Murano-Bu"
+],
+"Nigatsu-do, Nara": [
+34.6892745,
+135.8442675,
+"二月堂, 登廊, 雑司町, 奈良市, 奈良県, 630-8211, 日本"
+],
+"Nara National Museum": [
+34.6830955,
+135.8383105,
+"奈良国立博物館, 登大路, 水門町, 春日野町, 奈良市, 奈良県, 630-8211, 日本"
+],
+"Sarusawa Pond, Nara": [
+34.6814362,
+135.8309487,
+"猿沢池, 川之上突抜町, 奈良市, 奈良県, 日本"
 ]
 }

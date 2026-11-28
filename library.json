@@ -3264,5 +3264,326 @@
    }
   ],
   "tags_all": "#Hiroshima #Miyajima #Japan #JapanTravel #Itsukushima #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "venice",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "ocean",
+  "flag": "🇮🇹",
+  "title": [
+   "Venice In",
+   "4 Days"
+  ],
+  "ribbon": "Tourist Map · Canals, Palaces & Lagoon Islands",
+  "hero": "photos/grand-canal-venice.jpg",
+  "inset": {
+   "box": [
+    20,
+    470,
+    230,
+    720
+   ],
+   "name": "Burano & Murano",
+   "sub": "Day 4 · by vaporetto (water bus)",
+   "photo": "photos/burano.jpg"
+  },
+  "inset_sub": "Day 4 · by vaporetto (water bus)",
+  "days": [
+   {
+    "t": "San Marco",
+    "s": "Piazza San Marco · St Mark's Basilica · Doge's Palace · La Fenice"
+   },
+   {
+    "t": "Grand Canal & Rialto",
+    "s": "Rialto Bridge · Rialto Market · Ca' d'Oro · vaporetto ride"
+   },
+   {
+    "t": "Dorsoduro",
+    "s": "Gallerie dell'Accademia · Peggy Guggenheim · Santa Maria della Salute · Ca' Rezzonico"
+   },
+   {
+    "t": "Day Trip: Lagoon Islands",
+    "s": "Murano glass · colourful Burano"
+   }
+  ],
+  "tips": [
+   "<b>Vaporetto:</b> a multi-day pass saves money",
+   "<b>St Mark's & Doge's Palace:</b> book ahead",
+   "<b>Acqua alta:</b> check high-water alerts in autumn/winter",
+   "<b>Get lost:</b> quiet lanes away from San Marco"
+  ],
+  "caption": "Venice in 4 days 🇮🇹 Tourist map of canals, palaces & lagoon islands\n\nDay 1 – San Marco: Piazza San Marco, St Mark's Basilica, the Doge's Palace, Teatro La Fenice\nDay 2 – Grand Canal & Rialto: Rialto Bridge, Rialto Market, Ca' d'Oro, a vaporetto ride down the Grand Canal\nDay 3 – Dorsoduro: Gallerie dell'Accademia, Peggy Guggenheim Collection, Santa Maria della Salute, Ca' Rezzonico\nDay 4 – Day trip to the lagoon islands: Murano for glassmaking and colourful Burano\n\nDid you know? Venice and its Lagoon is a UNESCO World Heritage Site, and the stone Rialto Bridge was completed in 1591. The church of Santa Maria della Salute was built as thanks for the end of the plague of 1630.\n\nTip: Book St Mark's Basilica and the Doge's Palace ahead, and keep evenings free to wander the quiet canals once the day-trippers leave.\n\nSave this map for your Venice trip 🛶",
+  "tags": "#Venice #Venezia #Italy #GrandCanal #EuropeTravel",
+  "stops": [
+   {
+    "name": "Piazza San Marco",
+    "day": 1,
+    "geo": "Piazza San Marco, Venezia",
+    "photo": null
+   },
+   {
+    "name": "St Mark's Basilica",
+    "day": 1,
+    "geo": "Basilica di San Marco, Venezia",
+    "photo": "photos/st-mark-s-basilica.jpg"
+   },
+   {
+    "name": "Doge's Palace",
+    "day": 1,
+    "geo": "Palazzo Ducale, Venezia",
+    "photo": "photos/doge-s-palace.jpg"
+   },
+   {
+    "name": "Teatro La Fenice",
+    "day": 1,
+    "geo": "Teatro La Fenice, Venezia",
+    "photo": null
+   },
+   {
+    "name": "Rialto Bridge",
+    "day": 2,
+    "geo": "Ponte di Rialto, Venezia",
+    "photo": "photos/rialto-bridge.jpg"
+   },
+   {
+    "name": "Rialto Market",
+    "day": 2,
+    "geo": "Mercato di Rialto, Venezia",
+    "photo": null
+   },
+   {
+    "name": "Ca' d'Oro",
+    "day": 2,
+    "geo": "Ca' d'Oro, Venezia",
+    "photo": "photos/ca-d-oro.jpg"
+   },
+   {
+    "name": "Accademia",
+    "day": 3,
+    "geo": "Gallerie dell'Accademia, Venezia",
+    "photo": null
+   },
+   {
+    "name": "Peggy Guggenheim",
+    "day": 3,
+    "geo": "Peggy Guggenheim Collection, Venezia",
+    "photo": null
+   },
+   {
+    "name": "Santa Maria della Salute",
+    "day": 3,
+    "geo": "Santa Maria della Salute, Venezia",
+    "photo": "photos/santa-maria-della-salute.jpg"
+   },
+   {
+    "name": "Ca' Rezzonico",
+    "day": 3,
+    "geo": "Ca' Rezzonico, Venezia",
+    "photo": null
+   }
+  ],
+  "tags_all": "#Venice #Venezia #Italy #GrandCanal #EuropeTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "neworleans",
+  "region": "USA",
+  "kind": "city",
+  "theme": "sunset",
+  "flag": "🇺🇸",
+  "title": [
+   "New Orleans In",
+   "4 Days"
+  ],
+  "ribbon": "Tourist Map · Jazz, Food & the French Quarter",
+  "hero": "photos/jackson-square-new-orleans.jpg",
+  "days": [
+   {
+    "t": "French Quarter",
+    "s": "Jackson Square · St. Louis Cathedral · Café du Monde · French Market"
+   },
+   {
+    "t": "History & Jazz",
+    "s": "National WWII Museum · Bourbon Street · live music on Frenchmen Street"
+   },
+   {
+    "t": "Garden District",
+    "s": "St. Charles streetcar · Lafayette Cemetery No. 1 · Audubon Park"
+   },
+   {
+    "t": "City Park",
+    "s": "Oak-shaded City Park · New Orleans Museum of Art · sculpture garden"
+   }
+  ],
+  "tips": [
+   "<b>Streetcar:</b> ride the St. Charles line uptown",
+   "<b>Beignets:</b> go early to beat the line",
+   "<b>Live music:</b> Frenchmen Street for local jazz",
+   "<b>Cemeteries:</b> check access & tours before you go"
+  ],
+  "caption": "New Orleans in 4 days 🇺🇸 Tourist map of jazz, food & the French Quarter\n\nDay 1 – French Quarter: Jackson Square, St. Louis Cathedral, beignets at Café du Monde, the French Market\nDay 2 – History & Jazz: The National WWII Museum, Bourbon Street, live music on Frenchmen Street\nDay 3 – Garden District: St. Charles streetcar, Lafayette Cemetery No. 1, Audubon Park\nDay 4 – City Park: giant oak trees, the New Orleans Museum of Art and its sculpture garden\n\nDid you know? Café du Monde has been serving coffee and beignets since 1862, and the St. Charles streetcar line is one of the oldest continuously operating street railways in the world. St. Louis Cathedral is one of the oldest cathedrals in the USA.\n\nTip: Skip the car — the French Quarter is walkable and the streetcar takes you uptown to the Garden District.\n\nSave this map for your New Orleans trip 🎷",
+  "tags": "#NewOrleans #NOLA #FrenchQuarter #Louisiana #USATravel",
+  "stops": [
+   {
+    "name": "Jackson Square",
+    "day": 1,
+    "geo": "Jackson Square, New Orleans",
+    "photo": "photos/jackson-square-new-orleans.jpg"
+   },
+   {
+    "name": "St. Louis Cathedral",
+    "day": 1,
+    "geo": "St. Louis Cathedral, New Orleans",
+    "photo": "photos/st-louis-cathedral-new-orleans.jpg"
+   },
+   {
+    "name": "Café du Monde",
+    "day": 1,
+    "geo": "Cafe du Monde, New Orleans",
+    "photo": "photos/caf-du-monde.jpg"
+   },
+   {
+    "name": "French Market",
+    "day": 1,
+    "geo": "French Market, New Orleans",
+    "photo": null
+   },
+   {
+    "name": "National WWII Museum",
+    "day": 2,
+    "geo": "The National WWII Museum, New Orleans",
+    "photo": null
+   },
+   {
+    "name": "Bourbon Street",
+    "day": 2,
+    "geo": "Bourbon Street, New Orleans",
+    "photo": "photos/bourbon-street.jpg"
+   },
+   {
+    "name": "Frenchmen Street",
+    "day": 2,
+    "geo": "Frenchmen Street, New Orleans",
+    "photo": null
+   },
+   {
+    "name": "Lafayette Cemetery No. 1",
+    "day": 3,
+    "geo": "Lafayette Cemetery No. 1, New Orleans",
+    "photo": "photos/lafayette-cemetery-no-1.jpg"
+   },
+   {
+    "name": "Audubon Park",
+    "day": 3,
+    "geo": "Audubon Park, New Orleans",
+    "photo": null
+   },
+   {
+    "name": "City Park",
+    "day": 4,
+    "geo": "City Park, New Orleans",
+    "photo": null
+   }
+  ],
+  "tags_all": "#NewOrleans #NOLA #FrenchQuarter #Louisiana #USATravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "tsize": 76
+ },
+ {
+  "id": "nara",
+  "region": "Japan",
+  "kind": "city",
+  "theme": "sakura",
+  "flag": "🇯🇵",
+  "title": [
+   "Nara In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Deer, Temples & Ancient Capital",
+  "hero": "photos/t-dai-ji.jpg",
+  "days": [
+   {
+    "t": "Nara Park & Todai-ji",
+    "s": "Nara Park deer · Todai-ji Great Buddha · Nigatsu-do view · Isuien Garden"
+   },
+   {
+    "t": "Shrines & Old Town",
+    "s": "Kasuga Taisha lanterns · Nara National Museum · Kofuku-ji · Sarusawa Pond · Naramachi"
+   },
+   {
+    "t": "Day Trip: Nishinokyo",
+    "s": "Heijo Palace site · Yakushi-ji · Toshodai-ji"
+   }
+  ],
+  "tips": [
+   "<b>Deer:</b> buy only official deer crackers, bow gently",
+   "<b>Early start:</b> Todai-ji is calmest in the morning",
+   "<b>Day 3:</b> Nishinokyo temples are a short train ride west",
+   "<b>Easy trip:</b> under an hour from Kyoto or Osaka by train"
+  ],
+  "caption": "Nara in 3 days 🇯🇵 Tourist map of deer, temples & Japan's ancient capital\n\nDay 1 – Nara Park & Todai-ji: meet the free-roaming deer, the Great Buddha Hall at Todai-ji, the view from Nigatsu-do, Isuien Garden\nDay 2 – Shrines & Old Town: Kasuga Taisha and its lanterns, Nara National Museum, Kofuku-ji's five-storey pagoda, Sarusawa Pond, the old merchant lanes of Naramachi\nDay 3 – Day trip to Nishinokyo: Heijo Palace site, Yakushi-ji, Toshodai-ji\n\nDid you know? Nara was Japan's capital from 710 to 784, and the Historic Monuments of Ancient Nara are a UNESCO World Heritage Site. Todai-ji's Great Buddha Hall houses a giant bronze Buddha first cast in the 8th century.\n\nTip: The deer in Nara Park bow for crackers, but they can nip — keep snacks and maps out of reach.\n\nSave this map for your Nara trip 🦌",
+  "tags": "#Nara #Japan #Todaiji #NaraDeer #JapanTravel",
+  "stops": [
+   {
+    "name": "Nara Park",
+    "day": 1,
+    "geo": "Nara Park",
+    "photo": "photos/wp-nara-park.jpg"
+   },
+   {
+    "name": "Todai-ji",
+    "day": 1,
+    "geo": "Todai-ji, Nara",
+    "photo": "photos/t-dai-ji.jpg"
+   },
+   {
+    "name": "Isuien Garden",
+    "day": 1,
+    "geo": "Isuien Garden, Nara",
+    "photo": null
+   },
+   {
+    "name": "Kasuga Taisha",
+    "day": 2,
+    "geo": "Kasuga Taisha, Nara",
+    "photo": "photos/kasuga-taisha.jpg"
+   },
+   {
+    "name": "Nara National Museum",
+    "day": 2,
+    "geo": "Nara National Museum",
+    "photo": null
+   },
+   {
+    "name": "Kofuku-ji",
+    "day": 2,
+    "geo": "Kofuku-ji, Nara",
+    "photo": null
+   },
+   {
+    "name": "Sarusawa Pond",
+    "day": 2,
+    "geo": "Sarusawa Pond, Nara",
+    "photo": null
+   },
+   {
+    "name": "Naramachi",
+    "day": 2,
+    "geo": "Naramachi, Nara",
+    "photo": null
+   }
+  ],
+  "tags_all": "#Nara #Japan #Todaiji #NaraDeer #JapanTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "inset": {
+   "box": [
+    20,
+    470,
+    230,
+    720
+   ],
+   "name": "Toshodai-ji & Yakushi-ji",
+   "sub": "Day 3 · short train ride west",
+   "photo": "photos/t-sh-dai-ji.jpg"
+  },
+  "inset_sub": "Day 3 · short train ride west"
  }
 ]

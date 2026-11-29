@@ -1513,5 +1513,185 @@
 34.6814362,
 135.8309487,
 "猿沢池, 川之上突抜町, 奈良市, 奈良県, 日本"
+],
+"Marienplatz, Munich": [
+48.1371436,
+11.5753989,
+"Marienplatz, Kreuzviertel, Altstadt-Lehel, München, Bayern, 80331, Deu"
+],
+"Frauenkirche, Munich": [
+48.1385821,
+11.573592,
+"Frauenkirche, 1, Frauenplatz, Kreuzviertel, Altstadt-Lehel, München, B"
+],
+"Viktualienmarkt, Munich": [
+48.135109,
+11.5755367,
+"Viktualienmarkt, Angerviertel, Altstadt-Lehel, München, Bayern, 80331,"
+],
+"Hofbräuhaus, Munich": [
+48.1376334,
+11.5799788,
+"Hofbräuhaus, Platzl, Graggenauerviertel, Altstadt-Lehel, München, Baye"
+],
+"Residenz, Munich": [
+48.1411608,
+11.5790446,
+"Residenz, Residenzstraße, Graggenauerviertel, Altstadt-Lehel, München,"
+],
+"Englischer Garten, Munich": [
+48.164861,
+11.6064042,
+"Englischer Garten, Schwabing-Freimann, München, Bayern, 80538, Deutsch"
+],
+"Deutsches Museum": [
+48.1300409,
+11.582909,
+"Deutsches Museum, 1, Museumsinsel, Gärtnerplatz, Isarvorstadt, Ludwigs"
+],
+"Nymphenburg Palace": [
+48.1582569,
+11.5032967,
+"Schloss Nymphenburg, 1, Chevauleger Brücke, Nymphenburg, Neuhausen-Nym"
+],
+"Olympiapark, Munich": [
+48.1687059,
+11.5503638,
+"Olympiapark, München, Bayern, Deutschland"
+],
+"BMW Welt": [
+48.1772189,
+11.5563758,
+"BMW Welt, 1, Am Olympiapark, Am Riesenfeld, Milbertshofen-Am Hart, Mün"
+],
+"Alte Pinakothek": [
+48.1482838,
+11.5699796,
+"Alte Pinakothek, 27, Barer Straße, Kunstareal, Maxvorstadt, München, B"
+],
+"Trinity College Dublin": [
+53.3437061,
+-6.2544278,
+"Trinity College Dublin, College Green, Mansion House A ED, Dublin, Cou"
+],
+"Dublin Castle": [
+53.3426623,
+-6.2670042,
+"Dublin Castle, Royal Exchange A ED, Dublin, County Dublin, Leinster, É"
+],
+"Temple Bar, Dublin": [
+53.3454957,
+-6.2631139,
+"Temple Bar, Royal Exchange A Ward 1986, Dublin, County Dublin, Leinste"
+],
+"Christ Church Cathedral, Dublin": [
+53.3434078,
+-6.2712027,
+"Christ Church Cathedral, 6, Christchurch Place, Wood Quay A Ward 1986,"
+],
+"St Patrick's Cathedral, Dublin": [
+53.3395644,
+-6.2714758,
+"Saint Patrick's Cathedral, Patrick Street, Wood Quay A Ward 1986, Dubl"
+],
+"Guinness Storehouse": [
+53.3418606,
+-6.2867344,
+"Guinness Storehouse, Market Street South, Guinness Brewery, Ushers C W"
+],
+"Kilmainham Gaol": [
+53.3416911,
+-6.309565,
+"Kilmainham Gaol, Inchicore Road, Kilmainham B ED, Dublin, County Dubli"
+],
+"St Stephen's Green": [
+53.3380517,
+-6.2590232,
+"St Stephen's Green, Mansion House B ED, Dublin, County Dublin, Leinste"
+],
+"National Museum of Ireland - Archaeology": [
+53.3402355,
+-6.2549637,
+"National Museum of Ireland, Archaeology, Kildare Street, Mansion House"
+],
+"Ha'penny Bridge": [
+53.3463273,
+-6.2630949,
+"Ha'penny Bridge, North City Ward 1986, Dublin, County Dublin, Leinster"
+],
+"Phoenix Park": [
+53.3589378,
+-6.3307105,
+"Phoenix Park, Phoenix Park Ward 1986, Dublin, Fingal, County Dublin, L"
+],
+"Hungarian Parliament Building": [
+47.5070496,
+19.0459186,
+"Országház, 1-3, Kossuth Lajos tér, Lipótváros, V. kerület, Budapest, 1"
+],
+"Buda Castle": [
+47.4959913,
+19.0398008,
+"Budavári Palota, Dózsa György tér, Tabán, I. kerület, Budapest, 1013, "
+],
+"Fisherman's Bastion": [
+47.5023053,
+19.0346998,
+"Halászbástya, Schulek Frigyes lépcső, Buda, Víziváros, I. kerület, Bud"
+],
+"Matthias Church": [
+47.5020118,
+19.0342109,
+"Budavári Nagyboldogasszony-templom, 2, Szentháromság tér, Vár, I. kerü"
+],
+"Chain Bridge, Budapest": [
+47.4989791,
+19.0436494,
+"Széchenyi lánchíd, 24498;14397;14398;14400, Széchenyi lánchíd, Lipótvá"
+],
+"St. Stephen's Basilica, Budapest": [
+47.5007938,
+19.0540162,
+"Szent István-bazilika, 1, Szent István tér, Lipótváros, V. kerület, Bu"
+],
+"Andrássy Avenue": [
+47.5082687,
+19.0677682,
+"Andrássy út, Terézváros, VI. kerület, Budapest, Magyarország"
+],
+"Heroes' Square, Budapest": [
+47.5153516,
+19.0770869,
+"Hősök tere, Városliget, XIV. kerület, Budapest, 1146, Magyarország"
+],
+"Széchenyi thermal bath": [
+47.5184354,
+19.0825223,
+"Széchenyi Gyógyfürdő és Uszoda, 9-11, Állatkerti körút, Városliget, XI"
+],
+"Great Market Hall, Budapest": [
+47.4865753,
+19.0589936,
+"Központi Vásárcsarnok, 1-3, Vámház körút, Pest, Belváros, V. kerület, "
+],
+"Dohány Street Synagogue": [
+47.4961024,
+19.0608682,
+"Dohány utcai zsinagóga, 2, Dohány utca, Erzsébetváros, VII. kerület, B"
+],
+"Gellért Hill": [
+47.486916,
+19.044562,
+"Gellért-hegy, Budapest, 1118, Magyarország"
+],
+"Margaret Island": [
+47.5269188,
+19.0478214,
+"Margit-sziget, Budapest, 1007, Magyarország"
+],
+"Országház, Budapest": [
+47.5070496,
+19.0459186,
+"Országház, 1-3, Kossuth Lajos tér, Lipótváros, V. kerület, Budapest, 1"
 ]
 }

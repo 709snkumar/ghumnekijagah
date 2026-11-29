@@ -715,7 +715,7 @@
    "Washington DC In",
    "4 Days"
   ],
-  "tsize": 80,
+  "tsize": 72,
   "ribbon": "Tourist Map · Monuments & Museums",
   "hero": "photos/wp-united-states-capitol.jpg",
   "days": [
@@ -1019,7 +1019,7 @@
   "days": [
    {
     "t": "The Freedom Trail",
-    "s": "Boston Common · State House · Faneuil Hall · Old North Church · USS Constitution"
+    "s": "Boston Common · State House · Faneuil Hall · Old North Church"
    },
    {
     "t": "Back Bay & Fenway",
@@ -3285,10 +3285,10 @@
     720
    ],
    "name": "Burano & Murano",
-   "sub": "Day 4 · by vaporetto (water bus)",
+   "sub": "Day 4 · by vaporetto",
    "photo": "photos/burano.jpg"
   },
-  "inset_sub": "Day 4 · by vaporetto (water bus)",
+  "inset_sub": "Day 4 · by vaporetto",
   "days": [
    {
     "t": "San Marco",
@@ -3300,7 +3300,7 @@
    },
    {
     "t": "Dorsoduro",
-    "s": "Gallerie dell'Accademia · Peggy Guggenheim · Santa Maria della Salute · Ca' Rezzonico"
+    "s": "Accademia · Peggy Guggenheim · Santa Maria della Salute · Ca' Rezzonico"
    },
    {
     "t": "Day Trip: Lagoon Islands",
@@ -3585,5 +3585,317 @@
    "photo": "photos/t-sh-dai-ji.jpg"
   },
   "inset_sub": "Day 3 · short train ride west"
+ },
+ {
+  "id": "munich",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "classic",
+  "flag": "🇩🇪",
+  "title": [
+   "Munich In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Old Town, Palaces & Beer Halls",
+  "hero": "photos/marienplatz.jpg",
+  "days": [
+   {
+    "t": "Old Town",
+    "s": "Marienplatz · Frauenkirche · Viktualienmarkt · Hofbräuhaus · Deutsches Museum"
+   },
+   {
+    "t": "Royal Munich & Parks",
+    "s": "Munich Residenz · Englischer Garten · Alte Pinakothek"
+   },
+   {
+    "t": "Palace & Olympic Park",
+    "s": "Nymphenburg Palace · Olympiapark · BMW Welt"
+   }
+  ],
+  "tips": [
+   "<b>Glockenspiel:</b> watch it chime on the New Town Hall",
+   "<b>Transit:</b> U-Bahn & S-Bahn reach every stop",
+   "<b>Surfers:</b> look for the Eisbach wave in the park",
+   "<b>Oktoberfest:</b> book rooms early for late Sept"
+  ],
+  "caption": "Munich in 3 days 🇩🇪 Tourist map of Bavaria's capital\n\nDay 1 – Old Town: Marienplatz and the New Town Hall Glockenspiel, the twin domes of the Frauenkirche, Viktualienmarkt food market, the Hofbräuhaus, the Deutsches Museum\nDay 2 – Royal Munich & parks: the Munich Residenz, a stroll through the Englischer Garten, old masters at the Alte Pinakothek\nDay 3 – Palace & Olympic Park: Nymphenburg Palace and gardens, Olympiapark from the 1972 Games, BMW Welt\n\nDid you know? The Frauenkirche was built in the late 1400s and its domed towers are a symbol of the city. Oktoberfest began in 1810 as a celebration of a royal wedding.\n\nTip: Watch the surfers riding the standing wave on the Eisbach at the edge of the Englischer Garten.\n\nSave this map for your Munich trip 🍺",
+  "tags": "#Munich #München #Germany #Bavaria #GermanyTravel",
+  "stops": [
+   {
+    "name": "Marienplatz",
+    "day": 1,
+    "geo": "Marienplatz, Munich",
+    "photo": "photos/marienplatz.jpg"
+   },
+   {
+    "name": "Frauenkirche",
+    "day": 1,
+    "geo": "Frauenkirche, Munich",
+    "photo": "photos/frauenkirche-munich.jpg"
+   },
+   {
+    "name": "Viktualienmarkt",
+    "day": 1,
+    "geo": "Viktualienmarkt, Munich",
+    "photo": null
+   },
+   {
+    "name": "Hofbräuhaus",
+    "day": 1,
+    "geo": "Hofbräuhaus, Munich",
+    "photo": "photos/hofbr-uhaus-am-platzl.jpg"
+   },
+   {
+    "name": "Deutsches Museum",
+    "day": 1,
+    "geo": "Deutsches Museum",
+    "photo": null
+   },
+   {
+    "name": "Munich Residenz",
+    "day": 2,
+    "geo": "Residenz, Munich",
+    "photo": null
+   },
+   {
+    "name": "Englischer Garten",
+    "day": 2,
+    "geo": "Englischer Garten, Munich",
+    "photo": "photos/englischer-garten.jpg"
+   },
+   {
+    "name": "Alte Pinakothek",
+    "day": 2,
+    "geo": "Alte Pinakothek",
+    "photo": null
+   },
+   {
+    "name": "Nymphenburg Palace",
+    "day": 3,
+    "geo": "Nymphenburg Palace",
+    "photo": "photos/nymphenburg-palace.jpg"
+   },
+   {
+    "name": "Olympiapark",
+    "day": 3,
+    "geo": "Olympiapark, Munich",
+    "photo": null
+   },
+   {
+    "name": "BMW Welt",
+    "day": 3,
+    "geo": "BMW Welt",
+    "photo": null
+   }
+  ],
+  "tags_all": "#Munich #München #Germany #Bavaria #GermanyTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "dublin",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "forest",
+  "flag": "🇮🇪",
+  "title": [
+   "Dublin In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Castles, Cathedrals & Old Pubs",
+  "hero": "photos/ha-penny-bridge.jpg",
+  "days": [
+   {
+    "t": "Trinity & Georgian Dublin",
+    "s": "Trinity College · National Museum · St Stephen's Green · Dublin Castle"
+   },
+   {
+    "t": "Liffey & Cathedrals",
+    "s": "Ha'penny Bridge · Temple Bar · Christ Church Cathedral · St Patrick's Cathedral"
+   },
+   {
+    "t": "West Dublin",
+    "s": "Guinness Storehouse · Kilmainham Gaol · Phoenix Park"
+   }
+  ],
+  "tips": [
+   "<b>Book ahead:</b> Book of Kells & Kilmainham Gaol sell out",
+   "<b>Walkable:</b> Days 1–2 are all on foot",
+   "<b>Weather:</b> pack a light rain jacket",
+   "<b>Music:</b> trad sessions in pubs most evenings"
+  ],
+  "caption": "Dublin in 3 days 🇮🇪 Tourist map of Ireland's capital\n\nDay 1 – Trinity & Georgian Dublin: Trinity College and the Book of Kells, the National Museum of Ireland – Archaeology, St Stephen's Green, Dublin Castle\nDay 2 – Liffey & cathedrals: the Ha'penny Bridge, the lanes of Temple Bar, Christ Church Cathedral, St Patrick's Cathedral\nDay 3 – West Dublin: the Guinness Storehouse, Kilmainham Gaol, Phoenix Park\n\nDid you know? Trinity College was founded in 1592, and the Book of Kells is an illuminated gospel manuscript made around 800 AD. The Ha'penny Bridge opened in 1816 and got its name from the halfpenny toll once charged to cross it.\n\nTip: Book timed tickets for the Book of Kells and Kilmainham Gaol ahead of your trip.\n\nSave this map for your Dublin trip ☘️",
+  "tags": "#Dublin #Ireland #VisitDublin #TrinityCollege #IrelandTravel",
+  "stops": [
+   {
+    "name": "Trinity College",
+    "day": 1,
+    "geo": "Trinity College Dublin",
+    "photo": null
+   },
+   {
+    "name": "National Museum",
+    "day": 1,
+    "geo": "National Museum of Ireland - Archaeology",
+    "photo": null
+   },
+   {
+    "name": "St Stephen's Green",
+    "day": 1,
+    "geo": "St Stephen's Green",
+    "photo": null
+   },
+   {
+    "name": "Dublin Castle",
+    "day": 1,
+    "geo": "Dublin Castle",
+    "photo": "photos/dublin-castle.jpg"
+   },
+   {
+    "name": "Ha'penny Bridge",
+    "day": 2,
+    "geo": "Ha'penny Bridge",
+    "photo": "photos/ha-penny-bridge.jpg"
+   },
+   {
+    "name": "Temple Bar",
+    "day": 2,
+    "geo": "Temple Bar, Dublin",
+    "photo": null
+   },
+   {
+    "name": "Christ Church Cathedral",
+    "day": 2,
+    "geo": "Christ Church Cathedral, Dublin",
+    "photo": "photos/christ-church-cathedral-dublin.jpg"
+   },
+   {
+    "name": "St Patrick's Cathedral",
+    "day": 2,
+    "geo": "St Patrick's Cathedral, Dublin",
+    "photo": null
+   },
+   {
+    "name": "Guinness Storehouse",
+    "day": 3,
+    "geo": "Guinness Storehouse",
+    "photo": null
+   },
+   {
+    "name": "Kilmainham Gaol",
+    "day": 3,
+    "geo": "Kilmainham Gaol",
+    "photo": "photos/kilmainham-gaol.jpg"
+   }
+  ],
+  "tags_all": "#Dublin #Ireland #VisitDublin #TrinityCollege #IrelandTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "budapest",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "royal",
+  "flag": "🇭🇺",
+  "title": [
+   "Budapest In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Danube, Castle Hill & Thermal Baths",
+  "hero": "photos/hungarian-parliament-building.jpg",
+  "days": [
+   {
+    "t": "Buda & Castle Hill",
+    "s": "Chain Bridge · Buda Castle · Matthias Church · Fisherman's Bastion · Gellért Hill"
+   },
+   {
+    "t": "Pest Highlights",
+    "s": "Parliament · St Stephen's Basilica · Dohány Street Synagogue · Great Market Hall"
+   },
+   {
+    "t": "Andrássy & the Baths",
+    "s": "Andrássy Avenue · Heroes' Square · Széchenyi Thermal Bath"
+   }
+  ],
+  "tips": [
+   "<b>Sunset:</b> Fisherman's Bastion & Gellért Hill views",
+   "<b>Baths:</b> bring swimwear and flip-flops",
+   "<b>Parliament:</b> book a guided tour ahead",
+   "<b>Night:</b> the Danube bridges light up after dark"
+  ],
+  "caption": "Budapest in 3 days 🇭🇺 Tourist map of the pearl of the Danube\n\nDay 1 – Buda & Castle Hill: cross the Chain Bridge, Buda Castle, Matthias Church, the views from Fisherman's Bastion, sunset on Gellért Hill\nDay 2 – Pest highlights: the Hungarian Parliament, St Stephen's Basilica, the Dohány Street Synagogue, the Great Market Hall\nDay 3 – Andrássy & the baths: walk Andrássy Avenue to Heroes' Square, then soak at the Széchenyi Thermal Bath\n\nDid you know? The Chain Bridge opened in 1849 as the first permanent bridge across the Danube in Budapest. The Banks of the Danube, the Buda Castle Quarter and Andrássy Avenue are a UNESCO World Heritage Site.\n\nTip: Take a night walk along the river — the Parliament and the bridges are lit up after dark.\n\nSave this map for your Budapest trip ♨️",
+  "tags": "#Budapest #Hungary #Danube #VisitBudapest #EuropeTravel",
+  "stops": [
+   {
+    "name": "Chain Bridge",
+    "day": 1,
+    "geo": "Chain Bridge, Budapest",
+    "photo": "photos/sz-chenyi-chain-bridge.jpg"
+   },
+   {
+    "name": "Buda Castle",
+    "day": 1,
+    "geo": "Buda Castle",
+    "photo": "photos/buda-castle.jpg"
+   },
+   {
+    "name": "Matthias Church",
+    "day": 1,
+    "geo": "Matthias Church",
+    "photo": "photos/matthias-church.jpg"
+   },
+   {
+    "name": "Fisherman's Bastion",
+    "day": 1,
+    "geo": "Fisherman's Bastion",
+    "photo": null
+   },
+   {
+    "name": "Gellért Hill",
+    "day": 1,
+    "geo": "Gellért Hill",
+    "photo": null
+   },
+   {
+    "name": "Parliament",
+    "day": 2,
+    "geo": "Hungarian Parliament Building",
+    "photo": "photos/hungarian-parliament-building.jpg"
+   },
+   {
+    "name": "St Stephen's Basilica",
+    "day": 2,
+    "geo": "St. Stephen's Basilica, Budapest",
+    "photo": null
+   },
+   {
+    "name": "Dohány Synagogue",
+    "day": 2,
+    "geo": "Dohány Street Synagogue",
+    "photo": null
+   },
+   {
+    "name": "Great Market Hall",
+    "day": 2,
+    "geo": "Great Market Hall, Budapest",
+    "photo": null
+   },
+   {
+    "name": "Andrássy Avenue",
+    "day": 3,
+    "geo": "Andrássy Avenue",
+    "photo": null
+   },
+   {
+    "name": "Heroes' Square",
+    "day": 3,
+    "geo": "Heroes' Square, Budapest",
+    "photo": "photos/heroes-square-budapest.jpg"
+   },
+   {
+    "name": "Széchenyi Bath",
+    "day": 3,
+    "geo": "Széchenyi thermal bath",
+    "photo": "photos/sz-chenyi-thermal-bath.jpg"
+   }
+  ],
+  "tags_all": "#Budapest #Hungary #Danube #VisitBudapest #EuropeTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  }
 ]

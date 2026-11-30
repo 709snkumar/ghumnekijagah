@@ -3897,5 +3897,278 @@
    }
   ],
   "tags_all": "#Budapest #Hungary #Danube #VisitBudapest #EuropeTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "copenhagen",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "ocean",
+  "flag": "🇩🇰",
+  "title": [
+   "Copenhagen In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Canals, Castles & Fairy Tales",
+  "hero": "photos/nyhavn.jpg",
+  "days": [
+   {
+    "t": "Old Town & Royal Copenhagen",
+    "s": "City Hall · Tivoli Gardens · Christiansborg · Round Tower · Rosenborg Castle"
+   },
+   {
+    "t": "Harbour & Palaces",
+    "s": "Nyhavn · Amalienborg · The Little Mermaid"
+   },
+   {
+    "t": "Christianshavn",
+    "s": "Church of Our Saviour spire · Freetown Christiania"
+   }
+  ],
+  "tips": [
+   "<b>Bike it:</b> rent a city bike, lanes are everywhere",
+   "<b>Book ahead:</b> Rosenborg's crown jewels get busy",
+   "<b>Boat tour:</b> canal cruises leave from Nyhavn",
+   "<b>Christiania:</b> ask before taking photos"
+  ],
+  "caption": "Copenhagen in 3 days 🇩🇰 Tourist map of Denmark's harbour capital\n\nDay 1 – Old Town & royal Copenhagen: City Hall Square, Tivoli Gardens, Christiansborg Palace, the Round Tower, Rosenborg Castle and the King's Garden\nDay 2 – Harbour & palaces: the colourful houses of Nyhavn, Amalienborg and the changing of the guard, The Little Mermaid on the Langelinie waterfront\nDay 3 – Christianshavn: climb the outside spiral of the Church of Our Saviour, then wander Freetown Christiania\n\nDid you know? Tivoli Gardens opened in 1843 and is one of the oldest amusement parks in the world. The Little Mermaid statue, inspired by Hans Christian Andersen's fairy tale, was unveiled in 1913 — and the Round Tower has a spiral ramp instead of stairs.\n\nTip: Copenhagen is flat and bike-friendly — a bike is the easiest way to link all three days.\n\nSave this map for your Copenhagen trip 🚲",
+  "tags": "#Copenhagen #Denmark #Nyhavn #VisitCopenhagen #Scandinavia",
+  "stops": [
+   {
+    "name": "City Hall",
+    "day": 1,
+    "geo": "Copenhagen City Hall",
+    "photo": null
+   },
+   {
+    "name": "Tivoli Gardens",
+    "day": 1,
+    "geo": "Tivoli Gardens, Copenhagen",
+    "photo": "photos/tivoli-gardens.jpg"
+   },
+   {
+    "name": "Christiansborg Palace",
+    "day": 1,
+    "geo": "Christiansborg Palace",
+    "photo": "photos/christiansborg-palace.jpg"
+   },
+   {
+    "name": "Round Tower",
+    "day": 1,
+    "geo": "Round Tower, Copenhagen",
+    "photo": "photos/rundet-rn.jpg"
+   },
+   {
+    "name": "Rosenborg Castle",
+    "day": 1,
+    "geo": "Rosenborg Castle",
+    "photo": "photos/rosenborg-castle.jpg"
+   },
+   {
+    "name": "Nyhavn",
+    "day": 2,
+    "geo": "Nyhavn, Copenhagen",
+    "photo": "photos/nyhavn.jpg"
+   },
+   {
+    "name": "Amalienborg",
+    "day": 2,
+    "geo": "Amalienborg",
+    "photo": "photos/amalienborg.jpg"
+   },
+   {
+    "name": "The Little Mermaid",
+    "day": 2,
+    "geo": "The Little Mermaid, Copenhagen",
+    "photo": "photos/the-little-mermaid-statue.jpg"
+   },
+   {
+    "name": "Church of Our Saviour",
+    "day": 3,
+    "geo": "Church of Our Saviour, Copenhagen",
+    "photo": "photos/church-of-our-saviour-copenhagen.jpg"
+   },
+   {
+    "name": "Christiania",
+    "day": 3,
+    "geo": "Freetown Christiania",
+    "photo": null
+   }
+  ],
+  "tags_all": "#Copenhagen #Denmark #Nyhavn #VisitCopenhagen #Scandinavia #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "philadelphia",
+  "region": "USA",
+  "kind": "city",
+  "theme": "classic",
+  "flag": "🇺🇸",
+  "title": [
+   "Philadelphia In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Liberty, Art & Old City",
+  "hero": "photos/independence-hall.jpg",
+  "days": [
+   {
+    "t": "Old City & Independence",
+    "s": "Independence Hall · Liberty Bell · Elfreth's Alley"
+   },
+   {
+    "t": "Center City",
+    "s": "City Hall · Reading Terminal Market · Rittenhouse Square · Italian Market"
+   },
+   {
+    "t": "Museums & Fairmount",
+    "s": "Philadelphia Museum of Art · Rodin Museum · Eastern State Penitentiary"
+   }
+  ],
+  "tips": [
+   "<b>Book ahead:</b> Independence Hall uses timed tickets",
+   "<b>Walkable:</b> Days 1–2 are easy on foot",
+   "<b>Eat:</b> try a cheesesteak at Reading Terminal",
+   "<b>Rocky Steps:</b> run up the Art Museum stairs"
+  ],
+  "caption": "Philadelphia in 3 days 🇺🇸 Tourist map of the birthplace of American independence\n\nDay 1 – Old City & Independence: Independence Hall, the Liberty Bell, Elfreth's Alley\nDay 2 – Center City: City Hall, lunch at Reading Terminal Market, Rittenhouse Square, the South 9th Street Italian Market\nDay 3 – Museums & Fairmount: the Philadelphia Museum of Art and its famous steps, the Rodin Museum, Eastern State Penitentiary\n\nDid you know? The Declaration of Independence (1776) and the US Constitution (1787) were both debated and signed in Independence Hall, a UNESCO World Heritage Site. Elfreth's Alley dates to the early 1700s and is one of the oldest continuously lived-in streets in the US.\n\nTip: Reserve Independence Hall tickets ahead, especially in summer and on holidays.\n\nSave this map for your Philly trip 🔔",
+  "tags": "#Philadelphia #Philly #LibertyBell #IndependenceHall #USATravel",
+  "stops": [
+   {
+    "name": "Independence Hall",
+    "day": 1,
+    "geo": "Independence Hall, Philadelphia",
+    "photo": "photos/independence-hall.jpg"
+   },
+   {
+    "name": "Liberty Bell",
+    "day": 1,
+    "geo": "Liberty Bell Center",
+    "photo": "photos/liberty-bell.jpg"
+   },
+   {
+    "name": "Elfreth's Alley",
+    "day": 1,
+    "geo": "Elfreth's Alley",
+    "photo": "photos/elfreth-s-alley.jpg"
+   },
+   {
+    "name": "City Hall",
+    "day": 2,
+    "geo": "Philadelphia City Hall",
+    "photo": "photos/philadelphia-city-hall.jpg"
+   },
+   {
+    "name": "Reading Terminal Market",
+    "day": 2,
+    "geo": "Reading Terminal Market",
+    "photo": "photos/reading-terminal-market.jpg"
+   },
+   {
+    "name": "Rittenhouse Square",
+    "day": 2,
+    "geo": "Rittenhouse Square",
+    "photo": "photos/rittenhouse-square.jpg"
+   },
+   {
+    "name": "Art Museum",
+    "day": 3,
+    "geo": "Philadelphia Museum of Art",
+    "photo": null
+   },
+   {
+    "name": "Rodin Museum",
+    "day": 3,
+    "geo": "Rodin Museum, Philadelphia",
+    "photo": null
+   },
+   {
+    "name": "Eastern State",
+    "day": 3,
+    "geo": "Eastern State Penitentiary",
+    "photo": null
+   }
+  ],
+  "tags_all": "#Philadelphia #Philly #LibertyBell #IndependenceHall #USATravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "zadj": 0,
+  "dlat": -0.002
+ },
+ {
+  "id": "kanazawa",
+  "region": "Japan",
+  "kind": "city",
+  "theme": "sakura",
+  "flag": "🇯🇵",
+  "title": [
+   "Kanazawa In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Gardens, Geisha Lanes & Samurai Streets",
+  "hero": "photos/kenroku-en.jpg",
+  "days": [
+   {
+    "t": "Garden & Castle",
+    "s": "Kanazawa Castle Park · Kenroku-en · 21st Century Museum"
+   },
+   {
+    "t": "Market & Geisha District",
+    "s": "Omicho Market · Higashi Chaya teahouses"
+   },
+   {
+    "t": "Samurai & Ninja Temple",
+    "s": "Oyama Shrine · Nagamachi samurai houses · Nishi Chaya · Myoryu-ji"
+   }
+  ],
+  "tips": [
+   "<b>Book ahead:</b> Myoryu-ji is by guided tour only",
+   "<b>Early start:</b> Kenroku-en is calm at opening",
+   "<b>Gold leaf:</b> try a gold-leaf ice cream in Higashi",
+   "<b>Getting there:</b> Hokuriku Shinkansen from Tokyo"
+  ],
+  "caption": "Kanazawa in 3 days 🇯🇵 Tourist map of gardens, geisha lanes & samurai streets\n\nDay 1 – Garden & castle: Kanazawa Castle Park, Kenroku-en garden, the 21st Century Museum of Contemporary Art\nDay 2 – Market & geisha district: seafood at Omicho Market, the wooden teahouses of Higashi Chaya\nDay 3 – Samurai & ninja temple: Oyama Shrine, the Nagamachi samurai district, Nishi Chaya, Myoryu-ji \"Ninja Temple\"\n\nDid you know? Kenroku-en is counted among the Three Great Gardens of Japan. Kanazawa produces most of Japan's gold leaf, and Myoryu-ji earned its \"Ninja Temple\" nickname from its hidden stairways and trap doors.\n\nTip: Myoryu-ji can only be visited on a guided tour — reserve a slot ahead.\n\nSave this map for your Kanazawa trip 🏯",
+  "tags": "#Kanazawa #Japan #Kenrokuen #Ishikawa #JapanTravel",
+  "stops": [
+   {
+    "name": "Kanazawa Castle",
+    "day": 1,
+    "geo": "Kanazawa Castle",
+    "photo": "photos/kanazawa-castle.jpg"
+   },
+   {
+    "name": "Kenroku-en",
+    "day": 1,
+    "geo": "Kenroku-en",
+    "photo": "photos/kenroku-en.jpg"
+   },
+   {
+    "name": "21st Century Museum",
+    "day": 1,
+    "geo": "21st Century Museum of Contemporary Art, Kanazawa",
+    "photo": "photos/21st-century-museum-of-contemporary-art-kanazawa.jpg"
+   },
+   {
+    "name": "Higashi Chaya",
+    "day": 2,
+    "geo": "Higashi Chaya District",
+    "photo": null
+   },
+   {
+    "name": "Oyama Shrine",
+    "day": 3,
+    "geo": "Oyama Shrine, Kanazawa",
+    "photo": null
+   },
+   {
+    "name": "Nagamachi",
+    "day": 3,
+    "geo": "Nagamachi, Kanazawa",
+    "photo": null
+   },
+   {
+    "name": "Myoryu-ji",
+    "day": 3,
+    "geo": "Myoryuji, Kanazawa",
+    "photo": null
+   }
+  ],
+  "tags_all": "#Kanazawa #Japan #Kenrokuen #Ishikawa #JapanTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "zadj": 1
  }
 ]

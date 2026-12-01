@@ -4170,5 +4170,304 @@
   ],
   "tags_all": "#Kanazawa #Japan #Kenrokuen #Ishikawa #JapanTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
   "zadj": 1
+ },
+ {
+  "id": "berlin",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "royal",
+  "flag": "🇩🇪",
+  "title": [
+   "Berlin In",
+   "4 Days"
+  ],
+  "ribbon": "Tourist Map · History, Walls & Museums",
+  "hero": "photos/brandenburg-gate.jpg",
+  "days": [
+   {
+    "t": "Historic Centre",
+    "s": "Reichstag · Brandenburg Gate · Holocaust Memorial · Checkpoint Charlie"
+   },
+   {
+    "t": "Museum Island & East",
+    "s": "Gendarmenmarkt · Berlin Cathedral · TV Tower · East Side Gallery"
+   },
+   {
+    "t": "Wall & Palace",
+    "s": "Berlin Wall Memorial · Charlottenburg Palace"
+   },
+   {
+    "t": "Day Trip to Potsdam",
+    "s": "Sanssouci Palace & gardens"
+   }
+  ],
+  "tips": [
+   "<b>Book ahead:</b> the Reichstag dome needs advance registration",
+   "<b>Transit:</b> an ABC ticket covers Potsdam too",
+   "<b>Respect:</b> the Holocaust Memorial is a place of remembrance",
+   "<b>Walk the Wall:</b> follow the cobblestone line in the streets"
+  ],
+  "caption": "Berlin in 4 days 🇩🇪 Tourist map of Germany's capital\n\nDay 1 – Historic centre: the Reichstag and its glass dome, Brandenburg Gate, the Memorial to the Murdered Jews of Europe and Checkpoint Charlie\nDay 2 – Museum Island & east: Gendarmenmarkt square, Berlin Cathedral, up the TV Tower at Alexanderplatz, then the murals of the East Side Gallery\nDay 3 – Wall & palace: the Berlin Wall Memorial on Bernauer Strasse, then baroque Charlottenburg Palace\nDay 4 – Day trip to Potsdam: Sanssouci Palace and its terraced gardens\n\nDid you know? The Brandenburg Gate was completed in 1791, and the Berlin Wall fell in 1989. The East Side Gallery is the longest surviving stretch of the Wall, and the palaces and parks of Potsdam are a UNESCO World Heritage Site.\n\nTip: register online in advance for a visit to the Reichstag dome.\n\nSave this map for your Berlin trip 🇩🇪",
+  "tags": "#Berlin #Germany #BrandenburgGate #VisitBerlin #Europe",
+  "stops": [
+   {
+    "name": "Reichstag",
+    "day": 1,
+    "geo": "Reichstag building",
+    "photo": "photos/reichstag-building.jpg"
+   },
+   {
+    "name": "Brandenburg Gate",
+    "day": 1,
+    "geo": "Brandenburg Gate",
+    "photo": "photos/brandenburg-gate.jpg"
+   },
+   {
+    "name": "Holocaust Memorial",
+    "day": 1,
+    "geo": "Memorial to the Murdered Jews of Europe",
+    "photo": "photos/memorial-to-the-murdered-jews-of-europe.jpg"
+   },
+   {
+    "name": "Checkpoint Charlie",
+    "day": 1,
+    "geo": "Checkpoint Charlie",
+    "photo": "photos/checkpoint-charlie.jpg"
+   },
+   {
+    "name": "Gendarmen­markt",
+    "day": 2,
+    "geo": "Gendarmenmarkt",
+    "photo": "photos/gendarmenmarkt.jpg"
+   },
+   {
+    "name": "Berlin Cathedral",
+    "day": 2,
+    "geo": "Berlin Cathedral",
+    "photo": "photos/berlin-cathedral.jpg"
+   },
+   {
+    "name": "TV Tower",
+    "day": 2,
+    "geo": "Berliner Fernsehturm",
+    "photo": null
+   },
+   {
+    "name": "East Side Gallery",
+    "day": 2,
+    "geo": "East Side Gallery",
+    "photo": "photos/east-side-gallery.jpg"
+   },
+   {
+    "name": "Berlin Wall Memorial",
+    "day": 3,
+    "geo": "Berlin Wall Memorial, Bernauer Strasse",
+    "photo": "photos/berlin-wall-memorial.jpg"
+   },
+   {
+    "name": "Charlottenburg Palace",
+    "day": 3,
+    "geo": "Charlottenburg Palace",
+    "photo": "photos/charlottenburg-palace.jpg"
+   }
+  ],
+  "inset": {
+   "box": [
+    20,
+    470,
+    230,
+    720
+   ],
+   "name": "Potsdam",
+   "sub": "Day 4 · about 40 min by train",
+   "photo": "photos/sanssouci.jpg"
+  },
+  "tags_all": "#Berlin #Germany #BrandenburgGate #VisitBerlin #Europe #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "sandiego",
+  "region": "USA",
+  "kind": "city",
+  "theme": "sunset",
+  "flag": "🇺🇸",
+  "title": [
+   "San Diego In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Beaches, Parks & Harbour",
+  "hero": "photos/la-jolla-cove.jpg",
+  "days": [
+   {
+    "t": "Balboa Park & Old Town",
+    "s": "Balboa Park · San Diego Zoo · Old Town State Historic Park"
+   },
+   {
+    "t": "Harbour & Downtown",
+    "s": "USS Midway Museum · Seaport Village · Gaslamp Quarter · Coronado"
+   },
+   {
+    "t": "Coastline",
+    "s": "Cabrillo National Monument · La Jolla Cove"
+   }
+  ],
+  "tips": [
+   "<b>Book ahead:</b> zoo tickets sell out on busy days",
+   "<b>Ferry:</b> cross the bay to Coronado from downtown",
+   "<b>Wildlife:</b> keep your distance from La Jolla sea lions",
+   "<b>Layers:</b> coastal mornings can be cool and grey"
+  ],
+  "caption": "San Diego in 3 days 🇺🇸 Tourist map of California's sunny harbour city\n\nDay 1 – Balboa Park & Old Town: the gardens and museums of Balboa Park, the San Diego Zoo, then Old Town San Diego State Historic Park\nDay 2 – Harbour & downtown: the USS Midway Museum, Seaport Village, the Gaslamp Quarter, and a ferry ride to Coronado and the Hotel del Coronado\nDay 3 – Coastline: views from Cabrillo National Monument on Point Loma, then sea lions and tide pools at La Jolla Cove\n\nDid you know? Cabrillo National Monument remembers Juan Rodríguez Cabrillo, whose 1542 expedition was the first European expedition to reach what is now the US West Coast. The USS Midway served as an aircraft carrier from 1945 to 1992, and the Hotel del Coronado opened in 1888.\n\nTip: rent a car or use rideshare for day 3 — the coastal sights are spread out.\n\nSave this map for your San Diego trip 🌴",
+  "tags": "#SanDiego #California #USA #LaJolla #VisitSanDiego",
+  "stops": [
+   {
+    "name": "Balboa Park",
+    "day": 1,
+    "geo": "Balboa Park, San Diego",
+    "photo": null
+   },
+   {
+    "name": "San Diego Zoo",
+    "day": 1,
+    "geo": "San Diego Zoo",
+    "photo": "photos/san-diego-zoo.jpg"
+   },
+   {
+    "name": "Old Town",
+    "day": 1,
+    "geo": "Old Town San Diego State Historic Park",
+    "photo": "photos/old-town-san-diego-state-historic-park.jpg"
+   },
+   {
+    "name": "USS Midway Museum",
+    "day": 2,
+    "geo": "USS Midway Museum",
+    "photo": "photos/uss-midway-cv-41.jpg"
+   },
+   {
+    "name": "Seaport Village",
+    "day": 2,
+    "geo": "Seaport Village, San Diego",
+    "photo": null,
+    "side": "l"
+   },
+   {
+    "name": "Gaslamp Quarter",
+    "day": 2,
+    "geo": "Gaslamp Quarter, San Diego",
+    "photo": "photos/gaslamp-quarter-san-diego.jpg"
+   },
+   {
+    "name": "Hotel del Coronado",
+    "day": 2,
+    "geo": "Hotel del Coronado",
+    "photo": null,
+    "side": "l"
+   },
+   {
+    "name": "Cabrillo National Monument",
+    "day": 3,
+    "geo": "Cabrillo National Monument",
+    "photo": "photos/cabrillo-national-monument.jpg"
+   },
+   {
+    "name": "La Jolla Cove",
+    "day": 3,
+    "geo": "La Jolla Cove",
+    "photo": "photos/la-jolla-cove.jpg"
+   }
+  ],
+  "tags_all": "#SanDiego #California #USA #LaJolla #VisitSanDiego #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "sapporo",
+  "region": "Japan",
+  "kind": "city",
+  "theme": "sakura",
+  "flag": "🇯🇵",
+  "title": [
+   "Sapporo In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Snow, Shrines & Beer",
+  "hero": "photos/d-ri-park.jpg",
+  "days": [
+   {
+    "t": "Central Sapporo",
+    "s": "Clock Tower · Odori Park · TV Tower · Nijo Market"
+   },
+   {
+    "t": "Shrine & Sweets",
+    "s": "Maruyama Park · Hokkaido Shrine · Shiroi Koibito Park"
+   },
+   {
+    "t": "Beer, Views & Nightlife",
+    "s": "Sapporo Beer Museum · Mount Moiwa · Susukino"
+   }
+  ],
+  "tips": [
+   "<b>Winter:</b> pack grippy shoes for icy pavements",
+   "<b>Book ahead:</b> rooms fill fast in Snow Festival week",
+   "<b>Night view:</b> ride the Mt. Moiwa ropeway at dusk",
+   "<b>Eat:</b> try miso ramen and soup curry"
+  ],
+  "caption": "Sapporo in 3 days 🇯🇵 Tourist map of Hokkaido's capital\n\nDay 1 – Central Sapporo: the historic Clock Tower, a stroll along Odori Park, the view from Sapporo TV Tower, seafood at Nijo Market\nDay 2 – Shrine & sweets: Maruyama Park and Hokkaido Shrine, then Shiroi Koibito Park\nDay 3 – Beer, views & nightlife: the Sapporo Beer Museum, the ropeway up Mount Moiwa for the night view, then the neon of Susukino\n\nDid you know? Sapporo hosted the 1972 Winter Olympics, and the Sapporo Snow Festival fills Odori Park with snow and ice sculptures every February. The Sapporo Clock Tower dates from 1878.\n\nTip: the subway links almost every stop — an IC card makes hopping around easy.\n\nSave this map for your Hokkaido trip ❄️",
+  "tags": "#Sapporo #Hokkaido #Japan #VisitJapan #SnowFestival",
+  "stops": [
+   {
+    "name": "Clock Tower",
+    "day": 1,
+    "geo": "Sapporo Clock Tower",
+    "photo": "photos/sapporo-clock-tower.jpg"
+   },
+   {
+    "name": "Odori Park",
+    "day": 1,
+    "geo": "Odori Park, Sapporo",
+    "photo": "photos/d-ri-park.jpg"
+   },
+   {
+    "name": "Sapporo TV Tower",
+    "day": 1,
+    "geo": "Sapporo TV Tower",
+    "photo": "photos/sapporo-tv-tower.jpg"
+   },
+   {
+    "name": "Nijo Market",
+    "day": 1,
+    "geo": "Nijo Market, Sapporo",
+    "photo": null
+   },
+   {
+    "name": "Hokkaido Shrine",
+    "day": 2,
+    "geo": "北海道神宮, 札幌市",
+    "photo": "photos/hokkaido-shrine.jpg"
+   },
+   {
+    "name": "Shiroi Koibito Park",
+    "day": 2,
+    "geo": "Shiroi Koibito Park",
+    "photo": null
+   },
+   {
+    "name": "Sapporo Beer Museum",
+    "day": 3,
+    "geo": "Sapporo Beer Museum",
+    "photo": "photos/sapporo-beer-museum.jpg"
+   },
+   {
+    "name": "Mount Moiwa",
+    "day": 3,
+    "geo": "Mount Moiwa",
+    "photo": "photos/mount-moiwa.jpg"
+   },
+   {
+    "name": "Susukino",
+    "day": 3,
+    "geo": "Susukino, Sapporo",
+    "photo": "photos/susukino.jpg"
+   }
+  ],
+  "tags_all": "#Sapporo #Hokkaido #Japan #VisitJapan #SnowFestival #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  }
 ]

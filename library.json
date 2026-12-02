@@ -4469,5 +4469,310 @@
    }
   ],
   "tags_all": "#Sapporo #Hokkaido #Japan #VisitJapan #SnowFestival #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "madrid",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "sunset",
+  "flag": "🇪🇸",
+  "title": [
+   "Madrid In",
+   "4 Days"
+  ],
+  "ribbon": "Tourist Map · Palaces, Plazas & Art",
+  "hero": "photos/royal-palace-of-madrid.jpg",
+  "days": [
+   {
+    "t": "Royal Madrid",
+    "s": "Royal Palace · Almudena Cathedral · Temple of Debod · Gran Vía"
+   },
+   {
+    "t": "Old Town",
+    "s": "Plaza Mayor · Mercado de San Miguel · Puerta del Sol"
+   },
+   {
+    "t": "Art & Parks",
+    "s": "Prado · Reina Sofía · Retiro Park · Puerta de Alcalá · Cibeles"
+   },
+   {
+    "t": "Day Trip to Toledo",
+    "s": "Hilltop old town above the Tagus"
+   }
+  ],
+  "tips": [
+   "<b>Book ahead:</b> reserve Royal Palace and Prado tickets online",
+   "<b>Eat late:</b> Madrid dines late, so plan dinner after 9 pm",
+   "<b>Sunset:</b> watch it from the Temple of Debod",
+   "<b>Toledo:</b> book the fast train from Atocha in advance"
+  ],
+  "caption": "Madrid in 4 days 🇪🇸 Tourist map of Spain's capital\n\nDay 1 – Royal Madrid: the Royal Palace, Almudena Cathedral, sunset at the Temple of Debod, then the lights of Gran Vía\nDay 2 – Old town: arcaded Plaza Mayor, tapas at Mercado de San Miguel and the buzz of Puerta del Sol\nDay 3 – Art & parks: the Prado, Picasso's Guernica at the Reina Sofía, a boat on the Retiro lake, Puerta de Alcalá and Cibeles\nDay 4 – Day trip to Toledo: the walled hilltop city above the Tagus river\n\nDid you know? The Temple of Debod is a genuine ancient Egyptian temple, gifted to Spain and rebuilt in Madrid. The historic city of Toledo is a UNESCO World Heritage Site, and so is the Paseo del Prado with the Retiro Park.\n\nTip: book Royal Palace and Prado tickets online to skip the queues.\n\nSave this map for your Madrid trip 🇪🇸",
+  "tags": "#Madrid #Spain #VisitMadrid #Toledo #Europe",
+  "stops": [
+   {
+    "name": "Royal Palace",
+    "day": 1,
+    "geo": "Royal Palace of Madrid",
+    "photo": "photos/royal-palace-of-madrid.jpg"
+   },
+   {
+    "name": "Almudena Cathedral",
+    "day": 1,
+    "geo": "Catedral de la Almudena",
+    "photo": "photos/almudena-cathedral.jpg"
+   },
+   {
+    "name": "Temple of Debod",
+    "day": 1,
+    "geo": "Templo de Debod",
+    "photo": "photos/temple-of-debod.jpg"
+   },
+   {
+    "name": "Gran Vía",
+    "day": 1,
+    "geo": "Gran Vía, Madrid",
+    "photo": null
+   },
+   {
+    "name": "Plaza Mayor",
+    "day": 2,
+    "geo": "Plaza Mayor, Madrid",
+    "photo": "photos/plaza-mayor-madrid.jpg"
+   },
+   {
+    "name": "Mercado de San Miguel",
+    "day": 2,
+    "geo": "Mercado de San Miguel, Madrid",
+    "photo": "photos/mercado-de-san-miguel.jpg"
+   },
+   {
+    "name": "Puerta del Sol",
+    "day": 2,
+    "geo": "Puerta del Sol, Madrid",
+    "photo": "photos/puerta-del-sol.jpg"
+   },
+   {
+    "name": "Prado Museum",
+    "day": 3,
+    "geo": "Museo del Prado, Madrid",
+    "photo": "photos/museo-del-prado.jpg"
+   },
+   {
+    "name": "Retiro Park",
+    "day": 3,
+    "geo": "Retiro Park, Madrid",
+    "photo": null
+   },
+   {
+    "name": "Puerta de Alcalá",
+    "day": 3,
+    "geo": "Puerta de Alcalá",
+    "photo": "photos/puerta-de-alcal.jpg"
+   },
+   {
+    "name": "Cibeles",
+    "day": 3,
+    "geo": "Plaza de Cibeles, Madrid",
+    "photo": "photos/plaza-de-cibeles.jpg"
+   }
+  ],
+  "inset": {
+   "box": [
+    20,
+    470,
+    230,
+    720
+   ],
+   "name": "Toledo",
+   "sub": "Day 4 · 35 min by train",
+   "photo": "photos/toledo-spain.jpg"
+  },
+  "tags_all": "#Madrid #Spain #VisitMadrid #Toledo #Europe #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "stockholm",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "ocean",
+  "flag": "🇸🇪",
+  "title": [
+   "Stockholm In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Islands, Palaces & Museums",
+  "hero": "photos/stockholm-city-hall.jpg",
+  "days": [
+   {
+    "t": "Gamla Stan",
+    "s": "Old Town · Royal Palace · Storkyrkan · Nobel Prize Museum"
+   },
+   {
+    "t": "Djurgården",
+    "s": "Vasa Museum · ABBA The Museum · Skansen"
+   },
+   {
+    "t": "City Hall & Art",
+    "s": "Stockholm City Hall · Moderna Museet · Fotografiska"
+   }
+  ],
+  "tips": [
+   "<b>Ferry:</b> hop on the Djurgården ferry from Slussen",
+   "<b>Cards:</b> Sweden is largely cashless, so carry a card",
+   "<b>City Hall:</b> visits are by guided tour, book ahead",
+   "<b>Fika:</b> pause for coffee and a cinnamon bun"
+  ],
+  "caption": "Stockholm in 3 days 🇸🇪 Tourist map of Sweden's capital on the water\n\nDay 1 – Gamla Stan: wander the old town lanes, the Royal Palace, Storkyrkan cathedral and the Nobel Prize Museum on Stortorget\nDay 2 – Djurgården: the Vasa warship, ABBA The Museum and the open-air museum Skansen\nDay 3 – City Hall & art: the tower of Stockholm City Hall, Moderna Museet on Skeppsholmen and Fotografiska on the Södermalm waterfront\n\nDid you know? The warship Vasa sank on her maiden voyage in 1628 and was raised in 1961. Skansen, opened in 1891, is one of the oldest open-air museums in the world, and the Nobel Prize banquet is held at Stockholm City Hall.\n\nTip: use the Djurgården ferry from Slussen – it's part of the public transport network.\n\nSave this map for your Stockholm trip 🇸🇪",
+  "tags": "#Stockholm #Sweden #VisitStockholm #GamlaStan #Europe",
+  "stops": [
+   {
+    "name": "Gamla Stan",
+    "day": 1,
+    "geo": "Gamla stan, Stockholm",
+    "photo": "photos/gamla-stan.jpg"
+   },
+   {
+    "name": "Royal Palace",
+    "day": 1,
+    "geo": "Kungliga slottet, Stockholm",
+    "photo": "photos/stockholm-palace.jpg"
+   },
+   {
+    "name": "Storkyrkan",
+    "day": 1,
+    "geo": "Storkyrkan, Stockholm",
+    "photo": "photos/storkyrkan.jpg"
+   },
+   {
+    "name": "Nobel Prize Museum",
+    "day": 1,
+    "geo": "Nobel Prize Museum, Stockholm",
+    "photo": "photos/nobel-prize-museum.jpg"
+   },
+   {
+    "name": "Vasa Museum",
+    "day": 2,
+    "geo": "Vasa Museum, Stockholm",
+    "photo": "photos/vasa-museum.jpg"
+   },
+   {
+    "name": "ABBA The Museum",
+    "day": 2,
+    "geo": "ABBA The Museum",
+    "photo": null
+   },
+   {
+    "name": "Skansen",
+    "day": 2,
+    "geo": "Skansen, Stockholm",
+    "photo": "photos/skansen.jpg"
+   },
+   {
+    "name": "City Hall",
+    "day": 3,
+    "geo": "Stockholms stadshus",
+    "photo": "photos/stockholm-city-hall.jpg"
+   },
+   {
+    "name": "Moderna Museet",
+    "day": 3,
+    "geo": "Moderna Museet, Stockholm",
+    "photo": "photos/moderna-museet.jpg"
+   },
+   {
+    "name": "Fotografiska",
+    "day": 3,
+    "geo": "Fotografiska, Stockholm",
+    "photo": null
+   }
+  ],
+  "tags_all": "#Stockholm #Sweden #VisitStockholm #GamlaStan #Europe #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "bath",
+  "region": "UK",
+  "kind": "city",
+  "theme": "classic",
+  "flag": "🇬🇧",
+  "title": [
+   "Bath In",
+   "2 Days"
+  ],
+  "ribbon": "Tourist Map · Roman Baths & Georgian Streets",
+  "hero": "photos/roman-baths-bath.jpg",
+  "days": [
+   {
+    "t": "Roman Bath",
+    "s": "Roman Baths · Bath Abbey · Thermae Spa · Pulteney Bridge · Holburne"
+   },
+   {
+    "t": "Georgian Bath",
+    "s": "Jane Austen Centre · The Circus · Assembly Rooms · Royal Crescent"
+   }
+  ],
+  "tips": [
+   "<b>Book ahead:</b> Roman Baths tickets are timed",
+   "<b>On foot:</b> the centre is compact and walkable",
+   "<b>Spa:</b> pack swimwear for the Thermae rooftop pool",
+   "<b>Day trip:</b> Stonehenge is about an hour away by road"
+  ],
+  "caption": "Bath in 2 days 🇬🇧 Tourist map of England's Georgian spa city\n\nDay 1 – Roman Bath: the Roman Baths, Bath Abbey, a soak at Thermae Bath Spa, Pulteney Bridge and the Holburne Museum\nDay 2 – Georgian Bath: the Jane Austen Centre, The Circus, the Assembly Rooms and the sweeping Royal Crescent\n\nDid you know? The whole City of Bath is a UNESCO World Heritage Site, and the Royal Crescent was built between 1767 and 1774. Pulteney Bridge is one of only a few bridges in the world lined with shops on both sides.\n\nTip: book a timed entry for the Roman Baths, especially at weekends.\n\nSave this map for your Bath trip 🇬🇧",
+  "tags": "#Bath #England #RomanBaths #VisitBath #UK",
+  "stops": [
+   {
+    "name": "Roman Baths",
+    "day": 1,
+    "geo": "Roman Baths, Bath (UK)",
+    "photo": "photos/roman-baths-bath.jpg"
+   },
+   {
+    "name": "Bath Abbey",
+    "day": 1,
+    "geo": "Bath Abbey",
+    "photo": "photos/bath-abbey.jpg"
+   },
+   {
+    "name": "Thermae Bath Spa",
+    "day": 1,
+    "geo": "Thermae Bath Spa",
+    "photo": "photos/thermae-bath-spa.jpg"
+   },
+   {
+    "name": "Pulteney Bridge",
+    "day": 1,
+    "geo": "Pulteney Bridge",
+    "photo": "photos/pulteney-bridge.jpg"
+   },
+   {
+    "name": "Holburne Museum",
+    "day": 1,
+    "geo": "Holburne Museum",
+    "photo": "photos/holburne-museum.jpg"
+   },
+   {
+    "name": "Jane Austen Centre",
+    "day": 2,
+    "geo": "Jane Austen Centre, Bath",
+    "photo": "photos/jane-austen-centre.jpg"
+   },
+   {
+    "name": "The Circus",
+    "day": 2,
+    "geo": "The Circus, Bath",
+    "photo": "photos/the-circus-bath.jpg"
+   },
+   {
+    "name": "Assembly Rooms",
+    "day": 2,
+    "geo": "Assembly Rooms, Bath",
+    "photo": null
+   },
+   {
+    "name": "Royal Crescent",
+    "day": 2,
+    "geo": "Royal Crescent, Bath",
+    "photo": "photos/royal-crescent.jpg"
+   }
+  ],
+  "tags_all": "#Bath #England #RomanBaths #VisitBath #UK #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  }
 ]

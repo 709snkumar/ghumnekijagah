@@ -19,10 +19,10 @@ def main(day, n=8):
         last[e['id']] = max(last.get(e['id'], ''), e['date']); lasttheme[e['id']] = e['theme']
     pool = sorted(lib, key=lambda P: (last.get(P['id'], ''), P['id']))
     picks, regions = [], []
-    for P in pool:                                      # avoid same region back-to-back
-        if len(picks) == n: break
-        if regions and regions[-1] == P['region'] and any(Q['region'] != P['region'] for Q in pool if Q not in picks and Q is not P):
-            continue
+    while len(picks) < n:                               # oldest first, avoid same region back-to-back
+        left = [P for P in pool if P not in picks]
+        if not left: break
+        P = next((Q for Q in left if not regions or Q['region'] != regions[-1]), left[0])
         picks.append(P); regions.append(P['region'])
     for P in pool:
         if len(picks) == n: break

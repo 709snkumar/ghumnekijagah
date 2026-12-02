@@ -2003,5 +2003,166 @@
 43.0514283,
 141.3073028,
 "円山公園, 札幌市, 石狩振興局, 北海道, 北海道地方, 日本"
+],
+"Royal Palace of Madrid": [
+40.4167403,
+-3.7136222,
+"Palacio Real de Madrid, Plaza de la Armería, Barrio de la Latina, Pala"
+],
+"Plaza Mayor, Madrid": [
+40.4153949,
+-3.7069974,
+"Plaza Mayor, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad de"
+],
+"Puerta del Sol, Madrid": [
+40.416863,
+-3.7038762,
+"Puerta del Sol, Barrio de los Austrias, Sol, Centro, Madrid, Comunidad"
+],
+"Museo del Prado, Madrid": [
+40.4137925,
+-3.6920407,
+"Museo del Prado, Paseo del Prado, Jerónimos, Retiro, Madrid, Comunidad"
+],
+"Retiro Park, Madrid": [
+40.414946,
+-3.6832845,
+"Parque del Retiro, Madrid, Comunidad de Madrid, España"
+],
+"Museo Reina Sofía, Madrid": [
+40.4080495,
+-3.6944216,
+"Museo Nacional Centro de Arte Reina Sofía, 52, Calle de Santa Isabel, "
+],
+"Plaza de Cibeles, Madrid": [
+40.4194128,
+-3.6925473,
+"Plaza de Cibeles, Jerónimos, Retiro, Madrid, Comunidad de Madrid, 2801"
+],
+"Gran Vía, Madrid": [
+40.4231233,
+-3.7104199,
+"Gran Vía, Palacio, Centro, Madrid, Comunidad de Madrid, 28105, España"
+],
+"Mercado de San Miguel, Madrid": [
+40.4153741,
+-3.7090151,
+"Mercado de San Miguel, Plaza de San Miguel, Barrio de la Latina, Palac"
+],
+"Vasa Museum, Stockholm": [
+59.3281453,
+18.0913682,
+"Vasamuseet, Djurgårdsstrand, Djurgårdsstaden, Djurgården, Norra inners"
+],
+"Skansen, Stockholm": [
+59.3266228,
+18.1052823,
+"Skansen, 49-51, Djurgårdsslätten, Djurgårdsstaden, Djurgården, Norra i"
+],
+"Gamla stan, Stockholm": [
+59.3233049,
+18.0670022,
+"Gamla stan, Centralbron, Gamla stan, Södermalms stadsdelsområde, Stock"
+],
+"ABBA The Museum": [
+59.3249254,
+18.0965825,
+"Abbamuseet, 68, Djurgårdsvägen, Djurgårdsstaden, Djurgården, Norra inn"
+],
+"Fotografiska, Stockholm": [
+59.3180039,
+18.0847007,
+"Fotografiska, 22, Stadsgårdshamnen, Södermalm, Södermalms stadsdelsomr"
+],
+"Moderna Museet, Stockholm": [
+59.3263494,
+18.0840004,
+"Moderna museet, Slupskjulsvägen, Skeppsholmen, Norra innerstadens stad"
+],
+"Nobel Prize Museum, Stockholm": [
+59.3252155,
+18.0708309,
+"Nobelprismuseet, Stortorget, Gamla stan, Södermalms stadsdelsområde, S"
+],
+"Drottningholm Palace": [
+59.3216277,
+17.8868915,
+"Drottningholms slott, Ekerövägen, Malmen, Ängsholm, Drottningholm, Eke"
+],
+"Bath Abbey": [
+51.3814544,
+-2.3588659,
+"Bath Abbey, Abbey Churchyard, Kingsmead, Bath, Bath and North East Som"
+],
+"Pulteney Bridge": [
+51.3830427,
+-2.3579221,
+"Pulteney Bridge, Walcot, Bath, Bath and North East Somerset, West of E"
+],
+"Royal Crescent, Bath": [
+51.3872717,
+-2.3682291,
+"Royal Crescent, Kingsmead, Bath, Bath and North East Somerset, West of"
+],
+"The Circus, Bath": [
+51.3862004,
+-2.3637578,
+"The Circus, Kingsmead, Bath, Bath and North East Somerset, West of Eng"
+],
+"Assembly Rooms, Bath": [
+51.3862376,
+-2.3628285,
+"Assembly Rooms and Fashion Museum, Bennett Street, Walcot, Bath, Bath "
+],
+"Jane Austen Centre, Bath": [
+51.3840715,
+-2.3631251,
+"Jane Austen Centre, 40, Gay Street, Kingsmead, Bath, Bath and North Ea"
+],
+"Thermae Bath Spa": [
+51.3805727,
+-2.3610283,
+"Thermae Bath Spa, Hot Bath Street, Kingsmead, Bath, Bath and North Eas"
+],
+"Holburne Museum": [
+51.3857511,
+-2.350823,
+"Holburne Museum, Great Pulteney Street, Bathwick, Bath, Bath and North"
+],
+"Catedral de la Almudena": [
+40.4157107,
+-3.7145886,
+"Catedral de la Almudena, Plaza de la Armería, Barrio de la Latina, Pal"
+],
+"Puerta de Alcalá": [
+40.4199864,
+-3.6887268,
+"Puerta de Alcalá, Plaza de la Independencia, Jerónimos, Retiro, Madrid"
+],
+"Templo de Debod": [
+40.4240689,
+-3.7176131,
+"Templo de Debod, Calle Profesor Martín Almagro Basch, Casa de Campo, M"
+],
+"Kungliga slottet, Stockholm": [
+59.3269277,
+18.0701645,
+"Stockholms slott, 1, Slottsbacken, Gamla stan, Södermalms stadsdelsomr"
+],
+"Storkyrkan, Stockholm": [
+59.3257603,
+18.07039,
+"Storkyrkan, Storkyrkobrinken, Gamla stan, Södermalms stadsdelsområde, "
+],
+"Stockholms stadshus": [
+59.3274942,
+18.0542148,
+"Stockholms stadshus, 1, Hantverkargatan, Kungsholmen, Kungsholmens sta"
+],
+"Roman Baths, Abbey Church Yard, Bath, England": null,
+"Roman Baths, Bath (UK)": [
+51.38112,
+-2.35966,
+"Roman Baths, Abbey Church Yard, Bath (set by hand)"
 ]
 }

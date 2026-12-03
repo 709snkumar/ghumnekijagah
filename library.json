@@ -4774,5 +4774,297 @@
    }
   ],
   "tags_all": "#Bath #England #RomanBaths #VisitBath #UK #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "salzburg",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "royal",
+  "flag": "🇦🇹",
+  "title": [
+   "Salzburg In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Mozart, Baroque & Fortress Views",
+  "hero": "photos/hohensalzburg-fortress.jpg",
+  "days": [
+   {
+    "t": "Old Town & Fortress",
+    "s": "Mozart's Birthplace · Cathedral · Residenzplatz · St Peter's · Hohensalzburg"
+   },
+   {
+    "t": "New Town",
+    "s": "Mirabell Palace & Gardens · Mozart Residence · Kapuzinerberg views"
+   },
+   {
+    "t": "Hellbrunn",
+    "s": "Hellbrunn Palace · trick fountains · palace park"
+   }
+  ],
+  "tips": [
+   "<b>Funicular:</b> ride the FestungsBahn up to the fortress",
+   "<b>Early:</b> see Getreidegasse before the crowds",
+   "<b>Hellbrunn:</b> trick fountains run in the warmer months",
+   "<b>City card:</b> a Salzburg Card bundles sights and buses"
+  ],
+  "caption": "Salzburg in 3 days 🇦🇹 Tourist map of Mozart's baroque city\n\nDay 1 – Old Town & fortress: Mozart's Birthplace on Getreidegasse, Salzburg Cathedral, Residenzplatz, St Peter's Abbey, then up to Hohensalzburg Fortress\nDay 2 – New Town: Mirabell Palace and Gardens, the Mozart Residence, and the view over the Old Town from the Kapuzinerberg\nDay 3 – Hellbrunn Palace and its famous trick fountains, a short bus ride south\n\nDid you know? Mozart was born at Getreidegasse 9 in 1756, and the Historic Centre of Salzburg has been a UNESCO World Heritage Site since 1996. Hohensalzburg Fortress was begun in 1077 and is one of the largest medieval castles in Europe.\n\nTip: Mirabell Gardens appear in The Sound of Music — go early for photos without crowds.\n\nSave this map for your Salzburg trip 🎶",
+  "tags": "#Salzburg #Austria #Mozart #VisitSalzburg #Europe",
+  "stops": [
+   {
+    "name": "Mozart's Birthplace",
+    "day": 1,
+    "geo": "Mozarts Geburtshaus",
+    "photo": "photos/mozart-s-birthplace.jpg"
+   },
+   {
+    "name": "Salzburg Cathedral",
+    "day": 1,
+    "geo": "Salzburg Cathedral",
+    "photo": "photos/salzburg-cathedral.jpg"
+   },
+   {
+    "name": "Residenzplatz",
+    "day": 1,
+    "geo": "Residenzplatz, Salzburg",
+    "photo": "photos/residenzplatz.jpg"
+   },
+   {
+    "name": "St Peter's Abbey",
+    "day": 1,
+    "geo": "St Peter's Abbey, Salzburg",
+    "photo": "photos/st-peter-s-abbey-salzburg.jpg"
+   },
+   {
+    "name": "Hohensalzburg Fortress",
+    "day": 1,
+    "geo": "Hohensalzburg Fortress",
+    "photo": "photos/hohensalzburg-fortress.jpg"
+   },
+   {
+    "name": "Mirabell Palace",
+    "day": 2,
+    "geo": "Mirabell Palace, Salzburg",
+    "photo": "photos/mirabell-palace.jpg"
+   },
+   {
+    "name": "Mozart Residence",
+    "day": 2,
+    "geo": "Mozart-Wohnhaus",
+    "photo": null
+   },
+   {
+    "name": "Kapuzinerberg",
+    "day": 2,
+    "geo": "Kapuzinerberg, Salzburg",
+    "photo": "photos/kapuzinerberg.jpg"
+   }
+  ],
+  "inset": {
+   "box": [
+    20,
+    470,
+    230,
+    720
+   ],
+   "name": "Hellbrunn Palace",
+   "sub": "Day 3 · about 20 min by bus",
+   "photo": "photos/hellbrunn-palace.jpg"
+  },
+  "tags_all": "#Salzburg #Austria #Mozart #VisitSalzburg #Europe #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "york",
+  "region": "UK",
+  "kind": "city",
+  "theme": "forest",
+  "flag": "🇬🇧",
+  "title": [
+   "York In",
+   "2 Days"
+  ],
+  "ribbon": "Tourist Map · Minster, Walls & Viking Streets",
+  "hero": "photos/york-minster.jpg",
+  "days": [
+   {
+    "t": "Minster & Walls",
+    "s": "York Minster · City walls at Bootham Bar · Museum Gardens · Railway Museum"
+   },
+   {
+    "t": "Medieval York",
+    "s": "The Shambles · Merchant Adventurers' Hall · Jorvik · Clifford's Tower · Castle Museum"
+   }
+  ],
+  "tips": [
+   "<b>Walls:</b> walk a stretch of the medieval city walls",
+   "<b>Minster:</b> climb the central tower for city views",
+   "<b>Early:</b> visit the Shambles before the crowds",
+   "<b>Book ahead:</b> Jorvik uses timed entry"
+  ],
+  "caption": "York in 2 days 🇬🇧 Tourist map of England's Roman, Viking and medieval city\n\nDay 1 – Minster & walls: York Minster, a walk on the city walls from Bootham Bar, Museum Gardens and the ruins of St Mary's Abbey, then the National Railway Museum\nDay 2 – Medieval York: the Shambles, the Merchant Adventurers' Hall, Jorvik Viking Centre, Clifford's Tower and York Castle Museum\n\nDid you know? The Romans founded York as Eboracum in AD 71, and the Vikings later called it Jorvik. York Minster, completed in 1472, is one of the largest Gothic cathedrals in northern Europe, and York keeps some of the best-preserved medieval city walls in England.\n\nTip: book a timed slot for Jorvik, especially in school holidays.\n\nSave this map for your York trip 🏰",
+  "tags": "#York #England #YorkMinster #VisitYork #UK",
+  "stops": [
+   {
+    "name": "York Minster",
+    "day": 1,
+    "geo": "York Minster",
+    "photo": "photos/york-minster.jpg"
+   },
+   {
+    "name": "Bootham Bar & Walls",
+    "day": 1,
+    "geo": "Bootham Bar, York",
+    "photo": "photos/bootham-bar.jpg"
+   },
+   {
+    "name": "Museum Gardens",
+    "day": 1,
+    "geo": "Museum Gardens, York",
+    "photo": "photos/museum-gardens.jpg"
+   },
+   {
+    "name": "National Railway Museum",
+    "day": 1,
+    "geo": "National Railway Museum, York",
+    "photo": null
+   },
+   {
+    "name": "The Shambles",
+    "day": 2,
+    "geo": "The Shambles, York",
+    "photo": "photos/the-shambles.jpg"
+   },
+   {
+    "name": "Merchant Adventurers' Hall",
+    "day": 2,
+    "geo": "Merchant Adventurers' Hall, York",
+    "photo": null
+   },
+   {
+    "name": "Jorvik Viking Centre",
+    "day": 2,
+    "geo": "Jorvik Viking Centre",
+    "photo": null
+   },
+   {
+    "name": "Clifford's Tower",
+    "day": 2,
+    "geo": "Clifford's Tower, York",
+    "photo": "photos/clifford-s-tower.jpg"
+   },
+   {
+    "name": "York Castle Museum",
+    "day": 2,
+    "geo": "York Castle Museum",
+    "photo": "photos/york-castle-museum.jpg"
+   }
+  ],
+  "tags_all": "#York #England #YorkMinster #VisitYork #UK #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "lasvegas",
+  "region": "USA",
+  "kind": "city",
+  "theme": "sunset",
+  "flag": "🇺🇸",
+  "title": [
+   "Las Vegas In",
+   "4 Days"
+  ],
+  "ribbon": "Tourist Map · The Strip, Downtown & Hoover Dam",
+  "hero": "photos/welcome-to-fabulous-las-vegas-sign.jpg",
+  "days": [
+   {
+    "t": "South & Centre Strip",
+    "s": "Welcome to Las Vegas sign · Bellagio fountains · Caesars Palace"
+   },
+   {
+    "t": "North Strip",
+    "s": "The Venetian · Sphere · High Roller"
+   },
+   {
+    "t": "Downtown",
+    "s": "Fremont Street Experience · Mob Museum · Neon Museum"
+   },
+   {
+    "t": "Day Trip: Hoover Dam",
+    "s": "Dam walk · Mike O'Callaghan–Pat Tillman bridge views"
+   }
+  ],
+  "tips": [
+   "<b>Heat:</b> carry water — summer days are very hot",
+   "<b>Fountains:</b> Bellagio shows run through the evening",
+   "<b>Neon Museum:</b> book a guided tour ahead",
+   "<b>Hoover Dam:</b> rent a car or join a tour"
+  ],
+  "caption": "Las Vegas in 4 days 🇺🇸 Tourist map of the Strip, Downtown & Hoover Dam\n\nDay 1 – South & Centre Strip: the Welcome to Fabulous Las Vegas sign, the Bellagio fountains and Caesars Palace\nDay 2 – North Strip: the canals of The Venetian, the Sphere and a ride on the High Roller\nDay 3 – Downtown: the Fremont Street Experience canopy, the Mob Museum and the old signs of the Neon Museum\nDay 4 – Day trip to Hoover Dam, about 45 minutes' drive away\n\nDid you know? The Welcome to Fabulous Las Vegas sign, designed by Betty Willis, has stood since 1959. Hoover Dam was dedicated in 1935, and the High Roller, opened in 2014, is one of the tallest observation wheels in the world.\n\nTip: the Strip is longer than it looks — use the monorail or rideshare between hotels.\n\nSave this map for your Las Vegas trip 🎰",
+  "tags": "#LasVegas #Nevada #USA #HooverDam #VisitLasVegas",
+  "stops": [
+   {
+    "name": "Welcome Sign",
+    "day": 1,
+    "geo": "Welcome to Fabulous Las Vegas sign",
+    "photo": "photos/welcome-to-fabulous-las-vegas-sign.jpg"
+   },
+   {
+    "name": "Bellagio Fountains",
+    "day": 1,
+    "geo": "Bellagio, Las Vegas",
+    "photo": null
+   },
+   {
+    "name": "Caesars Palace",
+    "day": 1,
+    "geo": "Caesars Palace, Las Vegas",
+    "photo": null
+   },
+   {
+    "name": "The Venetian",
+    "day": 2,
+    "geo": "The Venetian, Las Vegas",
+    "photo": "photos/the-venetian-las-vegas.jpg"
+   },
+   {
+    "name": "Sphere",
+    "day": 2,
+    "geo": "Sphere, Las Vegas",
+    "photo": "photos/sphere-venue.jpg"
+   },
+   {
+    "name": "High Roller",
+    "day": 2,
+    "geo": "High Roller, Las Vegas",
+    "photo": "photos/high-roller-ferris-wheel.jpg"
+   },
+   {
+    "name": "Fremont Street",
+    "day": 3,
+    "geo": "Fremont Street Experience",
+    "photo": "photos/fremont-street-experience.jpg"
+   },
+   {
+    "name": "Mob Museum",
+    "day": 3,
+    "geo": "The Mob Museum, Las Vegas",
+    "photo": "photos/mob-museum.jpg"
+   },
+   {
+    "name": "Neon Museum",
+    "day": 3,
+    "geo": "Neon Museum",
+    "photo": null
+   }
+  ],
+  "inset": {
+   "box": [
+    20,
+    470,
+    230,
+    720
+   ],
+   "name": "Hoover Dam",
+   "sub": "Day 4 · about 45 min drive",
+   "photo": "photos/hoover-dam.jpg"
+  },
+  "tags_all": "#LasVegas #Nevada #USA #HooverDam #VisitLasVegas #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  }
 ]

@@ -5066,5 +5066,234 @@
    "photo": "photos/hoover-dam.jpg"
   },
   "tags_all": "#LasVegas #Nevada #USA #HooverDam #VisitLasVegas #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "seville",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "royal",
+  "flag": "🇪🇸",
+  "title": [
+   "Seville In",
+   "2 Days"
+  ],
+  "ribbon": "Tourist Map · Cathedral, Alcázar & Plaza de España",
+  "hero": "photos/plaza-de-espa-a-seville.jpg",
+  "days": [
+   {
+    "t": "Old Seville",
+    "s": "Cathedral & Giralda · Real Alcázar · Archivo de Indias · Santa Cruz · Casa de Pilatos · Setas"
+   },
+   {
+    "t": "Park & River",
+    "s": "Plaza de España · María Luisa Park · Torre del Oro · Maestranza bullring · Triana Bridge"
+   }
+  ],
+  "tips": [
+   "<b>Book ahead:</b> reserve Alcázar and Cathedral time slots",
+   "<b>Early:</b> start in Santa Cruz before the crowds",
+   "<b>Sunset:</b> walk up the Setas for rooftop views",
+   "<b>Evening:</b> cross to Triana for tapas and flamenco"
+  ],
+  "caption": "Seville in 2 days 🇪🇸 Tourist map of Andalusia's grand old capital\n\nDay 1 – Old Seville: the Cathedral and Giralda tower, the Real Alcázar, the Archivo de Indias, the lanes of Barrio Santa Cruz, Casa de Pilatos and the Setas (Metropol Parasol)\nDay 2 – Park & river: Plaza de España and María Luisa Park, then along the Guadalquivir to the Torre del Oro, the Maestranza bullring and the Triana Bridge\n\nDid you know? The Cathedral, the Alcázar and the Archivo de Indias together form a UNESCO World Heritage Site, and the Giralda bell tower began life as the minaret of a 12th-century mosque. Plaza de España was built for the 1929 Ibero-American Exposition.\n\nTip: book timed tickets for the Alcázar and the Cathedral, and keep the hottest hours for indoor visits.\n\nSave this map for your Seville trip 🍊",
+  "tags": "#Seville #Sevilla #Spain #Andalusia #PlazaDeEspana",
+  "stops": [
+   {
+    "name": "Seville Cathedral & Giralda",
+    "day": 1,
+    "geo": "Seville Cathedral",
+    "photo": "photos/seville-cathedral.jpg"
+   },
+   {
+    "name": "Real Alcázar",
+    "day": 1,
+    "geo": "Real Alcázar of Seville",
+    "photo": "photos/alc-zar-of-seville.jpg"
+   },
+   {
+    "name": "Archivo de Indias",
+    "day": 1,
+    "geo": "Archivo de Indias, Seville",
+    "photo": "photos/general-archive-of-the-indies.jpg"
+   },
+   {
+    "name": "Casa de Pilatos",
+    "day": 1,
+    "geo": "Casa de Pilatos, Seville",
+    "photo": "photos/casa-de-pilatos.jpg"
+   },
+   {
+    "name": "Setas de Sevilla",
+    "day": 1,
+    "geo": "Setas de Sevilla",
+    "photo": "photos/metropol-parasol.jpg"
+   },
+   {
+    "name": "Plaza de España",
+    "day": 2,
+    "geo": "Plaza de España, Seville",
+    "photo": "photos/plaza-de-espa-a-seville.jpg"
+   },
+   {
+    "name": "Torre del Oro",
+    "day": 2,
+    "geo": "Torre del Oro, Seville",
+    "photo": "photos/torre-del-oro.jpg"
+   },
+   {
+    "name": "Maestranza Bullring",
+    "day": 2,
+    "geo": "Plaza de toros de Sevilla",
+    "photo": null
+   }
+  ],
+  "tags_all": "#Seville #Sevilla #Spain #Andalusia #PlazaDeEspana #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "bruges",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "ocean",
+  "flag": "🇧🇪",
+  "title": [
+   "Bruges In",
+   "2 Days"
+  ],
+  "ribbon": "Tourist Map · Canals, Belfry & Medieval Squares",
+  "hero": "photos/markt-bruges.jpg",
+  "days": [
+   {
+    "t": "Market & Burg",
+    "s": "Markt · Belfry · Burg · Basilica of the Holy Blood · Rozenhoedkaai canal view"
+   },
+   {
+    "t": "Canals & Quiet Corners",
+    "s": "Groeninge Museum · Church of Our Lady · Begijnhof · Minnewater · Sint-Janshuis windmill"
+   }
+  ],
+  "tips": [
+   "<b>Belfry:</b> climb early, visitor numbers are limited",
+   "<b>Canals:</b> take a short boat tour from the quays",
+   "<b>Evening:</b> stay overnight to see the town after day-trippers leave",
+   "<b>Walk:</b> the old centre is compact and car-light"
+  ],
+  "caption": "Bruges in 2 days 🇧🇪 Tourist map of Belgium's canal-lined medieval town\n\nDay 1 – Market & Burg: the Markt and its Belfry, the Burg square, the Basilica of the Holy Blood and the classic canal view from the Rozenhoedkaai\nDay 2 – Canals & quiet corners: the Groeninge Museum, the Church of Our Lady, the Begijnhof, the Minnewater lake and the Sint-Janshuis windmill on the old ramparts\n\nDid you know? The historic centre of Bruges is a UNESCO World Heritage Site, and the Church of Our Lady holds Michelangelo's Madonna and Child, one of the few Michelangelo sculptures to leave Italy in his lifetime.\n\nTip: climb the Belfry early in the day, as only a limited number of visitors are allowed up at once.\n\nSave this map for your Bruges trip 🚤",
+  "tags": "#Bruges #Brugge #Belgium #VisitBruges #Europe",
+  "stops": [
+   {
+    "name": "Markt",
+    "day": 1,
+    "geo": "Markt, Bruges",
+    "photo": "photos/markt-bruges.jpg"
+   },
+   {
+    "name": "Belfry of Bruges",
+    "day": 1,
+    "geo": "Belfort, Brugge",
+    "photo": "photos/belfry-of-bruges.jpg"
+   },
+   {
+    "name": "Basilica of the Holy Blood",
+    "day": 1,
+    "geo": "Basilica of the Holy Blood, Bruges",
+    "photo": "photos/basilica-of-the-holy-blood.jpg"
+   },
+   {
+    "name": "Church of Our Lady",
+    "day": 2,
+    "geo": "Church of Our Lady, Bruges",
+    "photo": null
+   },
+   {
+    "name": "Begijnhof",
+    "day": 2,
+    "geo": "Begijnhof, Bruges",
+    "photo": null
+   },
+   {
+    "name": "Sint-Janshuis Windmill",
+    "day": 2,
+    "geo": "Sint-Janshuismolen, Bruges",
+    "photo": null
+   }
+  ],
+  "tags_all": "#Bruges #Brugge #Belgium #VisitBruges #Europe #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "zadj": 1
+ },
+ {
+  "id": "kamakura",
+  "region": "Japan",
+  "kind": "city",
+  "theme": "sakura",
+  "flag": "🇯🇵",
+  "title": [
+   "Kamakura In",
+   "2 Days"
+  ],
+  "ribbon": "Tourist Map · Great Buddha, Zen Temples & Sea",
+  "hero": "photos/k-toku-in.jpg",
+  "days": [
+   {
+    "t": "Kita-Kamakura & Shrines",
+    "s": "Engaku-ji · Meigetsu-in · Kencho-ji · Tsurugaoka Hachimangu · Komachi-dori · Hokoku-ji"
+   },
+   {
+    "t": "Hase & the Coast",
+    "s": "Zeniarai Benzaiten · Great Buddha (Kotoku-in) · Hase-dera · Yuigahama Beach"
+   }
+  ],
+  "tips": [
+   "<b>Train:</b> about an hour from Tokyo on the JR Yokosuka Line",
+   "<b>Walk:</b> start at Kita-Kamakura and walk south",
+   "<b>Bamboo:</b> Hokoku-ji's grove is calmest in the morning",
+   "<b>Seasons:</b> Meigetsu-in is famous for June hydrangeas"
+  ],
+  "caption": "Kamakura in 2 days 🇯🇵 Tourist map of Japan's seaside samurai capital\n\nDay 1 – Kita-Kamakura & shrines: Engaku-ji, Meigetsu-in and Kencho-ji, then Tsurugaoka Hachimangu, Komachi-dori street and the bamboo grove of Hokoku-ji\nDay 2 – Hase & the coast: Zeniarai Benzaiten, the Great Buddha at Kotoku-in, Hase-dera temple and Yuigahama Beach\n\nDid you know? Kamakura was the seat of Japan's first shogunate from the late 12th century until 1333. The bronze Great Buddha, cast in the 13th century, has sat in the open air since its hall was washed away centuries ago.\n\nTip: it is an easy day trip from Tokyo, but staying two days lets you see the temples without rushing.\n\nSave this map for your Kamakura trip ⛩️",
+  "tags": "#Kamakura #Japan #GreatBuddha #Kanagawa #VisitJapan",
+  "stops": [
+   {
+    "name": "Engaku-ji",
+    "day": 1,
+    "geo": "Engaku-ji",
+    "photo": "photos/engaku-ji.jpg"
+   },
+   {
+    "name": "Meigetsu-in",
+    "day": 1,
+    "geo": "Meigetsu-in",
+    "photo": "photos/meigetsu-in.jpg"
+   },
+   {
+    "name": "Kencho-ji",
+    "day": 1,
+    "geo": "Kencho-ji",
+    "photo": "photos/kench-ji.jpg"
+   },
+   {
+    "name": "Hachimangu Shrine",
+    "day": 1,
+    "geo": "Tsurugaoka Hachiman-gu",
+    "photo": null
+   },
+   {
+    "name": "Hokoku-ji",
+    "day": 1,
+    "geo": "Hokoku-ji, Kamakura",
+    "photo": "photos/h-koku-ji.jpg"
+   },
+   {
+    "name": "Zeniarai Benten",
+    "day": 2,
+    "geo": "Zeniarai Benzaiten",
+    "photo": null
+   },
+   {
+    "name": "Great Buddha (Kotoku-in)",
+    "day": 2,
+    "geo": "Kotoku-in",
+    "photo": "photos/k-toku-in.jpg"
+   }
+  ],
+  "tags_all": "#Kamakura #Japan #GreatBuddha #Kanagawa #VisitJapan #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  }
 ]

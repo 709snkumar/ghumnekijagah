@@ -7,9 +7,44 @@ ROOT = os.path.dirname(os.path.abspath(__file__)) + '/'
 sys.path.insert(0, ROOT + 'tm')
 import make
 REPO_RAW = 'https://raw.githubusercontent.com/709snkumar/ghumnekijagah/travel-posters/'
-STYLES = ['itinerary', 'spokes', 'map']   # layouts, mixed through the day
+STYLES = ['itinerary', 'spokes', 'map', 'places', 'near']   # layouts, mixed through the day (places/near need blurbs / nearby data)
 THEMES = ['classic', 'sunset', 'ocean', 'sakura', 'royal', 'forest']
 SLOTS = ['00:00', '03:00', '06:00', '09:00', '12:00', '15:00', '18:00', '21:00']   # Asia/Kolkata
+
+import re
+
+
+def _plain(t): return re.sub(r'<[^>]+>', '', t)
+
+
+def alt_text(P):
+    import styles
+    c = styles.city_name(P); nd = styles.n_days(P)
+    return {'itinerary': f'Travel itinerary poster: {c} in {nd} days, with photos and the places to see each day',
+            'spokes': f'Travel poster: top sights in {c}, photo cards around the city with a {nd}-day itinerary and tips',
+            'map': f'Tourist map poster: {c} bucket list, {nd} days',
+            'places': f'Travel poster: top places to visit in {c}, numbered photo cards with a short note on each',
+            'near': f'Travel poster: places to visit near {c}, photo cards with approximate distances from the city'}[P['style']]
+
+
+def caption(P):
+    import styles
+    c = styles.city_name(P); fl = P.get('flag', '')
+    if P['style'] == 'places':
+        its = styles.blurb_stops(P); its = its[:8 if len(its) >= 8 else 6]
+        lines = '\n'.join(f'{i + 1}. {x["name"]} – {x["blurb"]}' for i, x in enumerate(its))
+        return (f'Top {len(its)} places to visit in {c} {fl}\n\n{lines}\n\nTip: {_plain(P["tips"][0])}\n\n'
+                f'Save this list for your {c} trip and tag who you would go with 📌\n\n{P["tags"]} #PlacesToVisit #TravelGuide #BucketList #Wanderlust #TravelInspiration')
+    if P['style'] == 'near':
+        its = sorted(styles.near_items(P)[:8], key=lambda x: x['km'])
+        its = its[:len(its) - len(its) % 2]
+        lines = '\n'.join(f'📍 {x["name"]} (≈ {x["km"]} km) – {x["blurb"]}' for x in its)
+        tips = P['nearby'].get('tips', P['tips'])
+        return (f'Places to visit near {c} {fl} Easy escapes from the city\n\n{lines}\n\n'
+                f'Distances are approximate, in a straight line from central {c}.\n\nTip: {_plain(tips[0])}\n\n'
+                f'Save this for your next trip and tag a travel buddy 📌\n\n{P["tags"]} #DayTrips #PlacesToVisit #TravelGuide #Wanderlust #TravelInspiration')
+    return P['caption'].strip() + '\n\n' + P['tags_all']
+
 
 def main(day, n=8):
     lib = json.load(open(ROOT + 'library.json'))
@@ -69,8 +104,7 @@ def main(day, n=8):
         im.save(ROOT + f'{out}/{name}', quality=88, optimize=True)
         posts.append(dict(slot=f'{day}T{SLOTS[i % len(SLOTS)]}:00+05:30', id=P['id'], theme=P.get('theme', 'classic'), style=P['style'],
                           image=f'{out}/{name}', url=REPO_RAW + f'{out}/{name}',
-                          alt=f'Tourist map poster: {P["title"][0]} {P["title"][1]}',
-                          text=P['caption'].strip() + '\n\n' + P['tags_all']))
+                          alt=alt_text(P), text=caption(P)))
         log.append(dict(date=day, slot=posts[-1]['slot'], id=P['id'], theme=posts[-1]['theme'], style=P['style']))
     json.dump(posts, open(ROOT + f'{out}/posts.json', 'w'), indent=1, ensure_ascii=False)
     json.dump(sorted(log, key=lambda e: e['slot']), open(ROOT + 'posted.json', 'w'), indent=1)

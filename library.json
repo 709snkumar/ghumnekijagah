@@ -2596,7 +2596,54 @@
    }
   ],
   "tags_all": "#Tokyo #Japan #JapanTravel #VisitJapan #TokyoItinerary #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
-  "region": "Japan"
+  "region": "Japan",
+  "nearby": {
+   "center": "Tokyo Station",
+   "items": [
+    {
+     "name": "Nikko",
+     "geo": "Nikkō Tōshō-gū",
+     "photo": "photos/nikko-tochigi.jpg",
+     "blurb": "Ornate Tōshō-gū shrine, part of a UNESCO World Heritage Site"
+    },
+    {
+     "name": "Kamakura",
+     "geo": "Kamakura Station",
+     "photo": "photos/k-toku-in.jpg",
+     "blurb": "The Great Buddha, a 13th-century bronze statue, plus seaside temples"
+    },
+    {
+     "name": "Yokohama",
+     "geo": "Yokohama Station",
+     "photo": "photos/minato-mirai-21.jpg",
+     "blurb": "Minato Mirai waterfront, Chinatown and harbour views"
+    },
+    {
+     "name": "Kawagoe",
+     "geo": "Kawagoe, Saitama",
+     "photo": "photos/kawagoe-saitama.jpg",
+     "blurb": "\"Little Edo\", with old clay-walled merchant houses"
+    },
+    {
+     "name": "Lake Kawaguchi",
+     "geo": "Lake Kawaguchi",
+     "photo": "photos/fujikawaguchiko-yamanashi.jpg",
+     "blurb": "One of the Fuji Five Lakes, known for its Mount Fuji views"
+    },
+    {
+     "name": "Hakone",
+     "geo": "Hakone-Yumoto Station",
+     "photo": "photos/hakone.jpg",
+     "blurb": "Hot springs, Lake Ashi cruises and views of Mount Fuji"
+    }
+   ],
+   "tips": [
+    "<b>Trains:</b> all six are reachable by train from central Tokyo",
+    "<b>Hakone:</b> the Hakone Free Pass covers local buses, boats and ropeways",
+    "<b>Fuji views:</b> clearest on cold, dry mornings",
+    "<b>Start early:</b> popular day trips get busy by late morning"
+   ]
+  }
  },
  {
   "theme": "sunset",
@@ -3688,7 +3735,66 @@
     "photo": null
    }
   ],
-  "tags_all": "#Munich #München #Germany #Bavaria #GermanyTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+  "tags_all": "#Munich #München #Germany #Bavaria #GermanyTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "nearby": {
+   "center": "Marienplatz, Munich",
+   "items": [
+    {
+     "name": "Neuschwanstein",
+     "geo": "Neuschwanstein Castle",
+     "photo": "photos/neuschwanstein-castle.jpg",
+     "blurb": "Fairy-tale castle built for King Ludwig II of Bavaria"
+    },
+    {
+     "name": "Salzburg",
+     "geo": "Salzburg Hauptbahnhof",
+     "photo": "photos/salzburg.jpg",
+     "blurb": "Mozart's birthplace, with a baroque old town listed by UNESCO"
+    },
+    {
+     "name": "Nuremberg",
+     "geo": "Nuremberg Castle",
+     "photo": "photos/nuremberg-castle.jpg",
+     "blurb": "Imperial castle above a walled medieval old town"
+    },
+    {
+     "name": "Zugspitze",
+     "geo": "Zugspitze",
+     "photo": "photos/zugspitze.jpg",
+     "blurb": "Germany's highest mountain at 2,962 m, reached by cable car"
+    },
+    {
+     "name": "Königssee",
+     "geo": "Königssee",
+     "photo": "photos/konigssee.jpg",
+     "blurb": "Emerald alpine lake with boats to St. Bartholomew's church"
+    },
+    {
+     "name": "Regensburg",
+     "geo": "Regensburg Cathedral",
+     "photo": "photos/regensburg.jpg",
+     "blurb": "Medieval old town and Stone Bridge, a UNESCO site"
+    },
+    {
+     "name": "Augsburg",
+     "geo": "Augsburg Rathaus",
+     "photo": "photos/augsburg-town-hall.jpg",
+     "blurb": "Renaissance town hall and the historic Fuggerei housing estate"
+    },
+    {
+     "name": "Linderhof Palace",
+     "geo": "Linderhof Palace",
+     "photo": "photos/linderhof-palace.jpg",
+     "blurb": "The smallest of Ludwig II's palaces, with formal gardens"
+    }
+   ],
+   "tips": [
+    "<b>Trains:</b> the Bayern-Ticket covers a day of regional trains",
+    "<b>Castles:</b> book Neuschwanstein tickets well ahead",
+    "<b>Zugspitze:</b> check the summit weather before going up",
+    "<b>Salzburg</b> is in Austria, so carry your passport or ID"
+   ]
+  }
  },
  {
   "id": "dublin",
@@ -3943,49 +4049,57 @@
     "name": "Tivoli Gardens",
     "day": 1,
     "geo": "Tivoli Gardens, Copenhagen",
-    "photo": "photos/tivoli-gardens.jpg"
+    "photo": "photos/tivoli-gardens.jpg",
+    "blurb": "Amusement park and gardens, open since 1843"
    },
    {
     "name": "Christiansborg Palace",
     "day": 1,
     "geo": "Christiansborg Palace",
-    "photo": "photos/christiansborg-palace.jpg"
+    "photo": "photos/christiansborg-palace.jpg",
+    "blurb": "Seat of the Danish Parliament, with royal reception rooms"
    },
    {
     "name": "Round Tower",
     "day": 1,
     "geo": "Round Tower, Copenhagen",
-    "photo": "photos/rundet-rn.jpg"
+    "photo": "photos/rundet-rn.jpg",
+    "blurb": "17th-century observatory reached by a spiral ramp, not stairs"
    },
    {
     "name": "Rosenborg Castle",
     "day": 1,
     "geo": "Rosenborg Castle",
-    "photo": "photos/rosenborg-castle.jpg"
+    "photo": "photos/rosenborg-castle.jpg",
+    "blurb": "Renaissance castle that houses the Danish crown jewels"
    },
    {
     "name": "Nyhavn",
     "day": 2,
     "geo": "Nyhavn, Copenhagen",
-    "photo": "photos/nyhavn.jpg"
+    "photo": "photos/nyhavn.jpg",
+    "blurb": "Colourful 17th-century harbour lined with cafés and old ships"
    },
    {
     "name": "Amalienborg",
     "day": 2,
     "geo": "Amalienborg",
-    "photo": "photos/amalienborg.jpg"
+    "photo": "photos/amalienborg.jpg",
+    "blurb": "Home of the Danish royal family, with a daily changing of the guard"
    },
    {
     "name": "The Little Mermaid",
     "day": 2,
     "geo": "The Little Mermaid, Copenhagen",
-    "photo": "photos/the-little-mermaid-statue.jpg"
+    "photo": "photos/the-little-mermaid-statue.jpg",
+    "blurb": "Bronze statue from 1913, inspired by Hans Christian Andersen"
    },
    {
     "name": "Church of Our Saviour",
     "day": 3,
     "geo": "Church of Our Saviour, Copenhagen",
-    "photo": "photos/church-of-our-saviour-copenhagen.jpg"
+    "photo": "photos/church-of-our-saviour-copenhagen.jpg",
+    "blurb": "Baroque church with a spiral staircase winding round its spire"
    },
    {
     "name": "Christiania",
@@ -5335,13 +5449,15 @@
     "name": "Clérigos Tower",
     "day": 1,
     "geo": "Torre dos Clérigos, Porto",
-    "photo": "photos/cl-rigos-church.jpg"
+    "photo": "photos/cl-rigos-church.jpg",
+    "blurb": "Baroque bell tower by Nicolau Nasoni with views over the whole city"
    },
    {
     "name": "Livraria Lello",
     "day": 1,
     "geo": "Livraria Lello, Porto",
-    "photo": "photos/livraria-lello.jpg"
+    "photo": "photos/livraria-lello.jpg",
+    "blurb": "Ornate bookshop famous for its curving red staircase"
    },
    {
     "name": "Carmo Church",
@@ -5353,19 +5469,22 @@
     "name": "São Bento Station",
     "day": 1,
     "geo": "São Bento railway station, Porto",
-    "photo": "photos/s-o-bento-railway-station.jpg"
+    "photo": "photos/s-o-bento-railway-station.jpg",
+    "blurb": "Entrance hall covered in about 20,000 blue-and-white azulejo tiles"
    },
    {
     "name": "Porto Cathedral",
     "day": 1,
     "geo": "Porto Cathedral",
-    "photo": "photos/porto-cathedral.jpg"
+    "photo": "photos/porto-cathedral.jpg",
+    "blurb": "Fortress-like Romanesque cathedral high above the old town"
    },
    {
     "name": "Palácio da Bolsa",
     "day": 2,
     "geo": "Palácio da Bolsa, Porto",
-    "photo": "photos/pal-cio-da-bolsa.jpg"
+    "photo": "photos/pal-cio-da-bolsa.jpg",
+    "blurb": "19th-century stock exchange palace with its lavish Arab Room"
    },
    {
     "name": "Ribeira",
@@ -5377,13 +5496,15 @@
     "name": "Dom Luís I Bridge",
     "day": 2,
     "geo": "Ponte Luís I",
-    "photo": "photos/dom-lu-s-i-bridge.jpg"
+    "photo": "photos/dom-lu-s-i-bridge.jpg",
+    "blurb": "Double-deck iron bridge over the Douro, opened in 1886"
    },
    {
     "name": "Serra do Pilar",
     "day": 2,
     "geo": "Mosteiro da Serra do Pilar",
-    "photo": "photos/monastery-of-serra-do-pilar.jpg"
+    "photo": "photos/monastery-of-serra-do-pilar.jpg",
+    "blurb": "Hilltop monastery with one of the best views of Porto"
    },
    {
     "name": "Port Cellars, Gaia",
@@ -5395,7 +5516,8 @@
     "name": "Serralves",
     "day": 3,
     "geo": "Serralves Foundation, Porto",
-    "photo": "photos/serralves.jpg"
+    "photo": "photos/serralves.jpg",
+    "blurb": "Contemporary art museum set in a large park and gardens"
    },
    {
     "name": "Foz do Douro",

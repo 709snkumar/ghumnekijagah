@@ -28,7 +28,13 @@ def photo_stops(P):
     return out
 
 
+def blurb_stops(P):
+    return [x for x in photo_stops(P) if x.get('blurb')]
+
+
 def can(P, style):
+    if style == 'places': return len(blurb_stops(P)) >= 6
+    if style == 'near': return len([x for x in (P.get('nearby') or {}).get('items', []) if os.path.exists(SP + x['photo'])]) >= 6
     if style == 'itinerary': return len(P['days']) <= 5
     if style == 'spokes': return len(photo_stops(P)) + (1 if P.get('inset') else 0) >= 6
     return True
@@ -247,8 +253,148 @@ def build_spokes(P):
     return pid
 
 
+# ---------------------------------------------------------------- discovery: top places in X
+def build_places(P):
+    pid = P['id']; city = city_name(P)
+    items = blurb_stops(P)
+    k = 8 if len(items) >= 8 else 6
+    items = items[:k]
+    rows = k // 2
+    body = ''
+    HERO_H = 360
+    if P.get('hero'):
+        body += f'<div class="a hero" style="height:{HERO_H}px"><img src="/{P["hero"]}"></div><div class="a hfade" style="height:{HERO_H}px"></div>'
+    if P.get('flag'): body += f'<div class="a flag" style="right:28px;top:24px">{P["flag"]}</div>'
+    body += f'<div class="a pk"><span>Top {k} Places to Visit in</span></div>'
+    fs = min(150, int(880 / max(len(city), 4) / .5))
+    body += f'<div class="a pcity" style="font-size:{fs}px;top:{248 - fs * .78:.0f}px">{E(city)}</div>'
+    top, bot = HERO_H - 30, 1118
+    gap = 14; ch = (bot - top - gap * (rows - 1)) / rows; cw = (1080 - 44 - 16) / 2
+    for i, it in enumerate(items):
+        c, r = i % 2, i // 2
+        x = 22 + c * (cw + 16); y = top + r * (ch + gap)
+        nfs = 26 if len(it['name']) <= 16 else 22
+        body += (f'<div class="a pc" style="left:{x:.0f}px;top:{y:.0f}px;width:{cw:.0f}px;height:{ch:.0f}px">'
+                 f'<div class="pph"><img src="/{it["photo"]}"></div>'
+                 f'<div class="ptx"><div class="pnm" style="font-size:{nfs}px">{E(it["name"])}</div><div class="pbl">{E(it["blurb"])}</div></div>'
+                 f'<div class="pno">{i + 1}</div></div>')
+    tips = ''.join(f'<div class="tip"><span class="ck">✓</span><div>{t}</div></div>' for t in P['tips'])
+    body += f'<div class="a tipbox" style="left:22px;top:1132px;width:1036px;height:200px"><div class="th">💡 Good to know</div><div class="tgrid">{tips}</div></div>'
+    css = '''
+.hfade{left:0;top:0;width:1080px;background:linear-gradient(180deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,0) 35%,rgba(255,255,255,.1) 60%,var(--bg) 100%)}
+.pk{left:0;top:26px;width:1080px;text-align:center}
+.pk span{display:inline-block;background:#fff;color:var(--t1);font:600 40px/1 Oswald,Impact,sans-serif;text-transform:uppercase;letter-spacing:.02em;padding:12px 30px 14px;border-radius:14px;box-shadow:0 6px 14px rgba(0,0,0,.3);border-bottom:6px solid var(--c1)}
+.pcity{left:0;width:1080px;text-align:center;font-family:'Lilita One',Impact,sans-serif;color:#fff;line-height:1.05;white-space:nowrap;-webkit-text-stroke:16px var(--c1);paint-order:stroke fill;filter:drop-shadow(0 8px 12px rgba(0,0,0,.35))}
+.pc{background:#fff;border-radius:22px;box-shadow:0 10px 22px rgba(20,40,80,.18);display:flex;overflow:visible;border:3px solid #fff;box-sizing:border-box}
+.pph{flex:none;width:44%;border-radius:19px 0 0 19px;overflow:hidden}
+.pph img{width:100%;height:100%;object-fit:cover}
+.ptx{flex:1;min-width:0;padding:14px 16px 12px 18px;display:flex;flex-direction:column;justify-content:center;gap:8px;border-left:6px solid var(--c1)}
+.pnm{font-family:Poppins;font-weight:800;color:var(--t1);line-height:1.1}
+.pbl{font:500 17px/1.32 Poppins,Arial;color:#3b4660}
+.pno{position:absolute;left:-8px;top:-10px;width:48px;height:48px;border-radius:50%;background:var(--c2);color:var(--c2t);font:400 28px/48px 'Lilita One',Impact;text-align:center;border:4px solid #fff;box-shadow:0 4px 8px rgba(0,0,0,.3)}
+.tipbox{background:#fff;border-radius:20px;border:3.5px solid var(--t1);box-sizing:border-box;padding:0 22px 10px;overflow:hidden}
+.tipbox .th{margin:0 -22px 12px;padding:12px 22px;background:var(--t1);color:var(--c2);font:600 28px/1 Oswald,Impact,sans-serif;text-transform:uppercase}
+.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:6px 26px}
+.tip{display:flex;gap:10px;align-items:flex-start;font:500 18px/1.3 Poppins,Arial;color:#24324d}
+.tip b{color:var(--t1);font-weight:700}
+.ck{flex:none;width:26px;height:26px;border-radius:7px;background:#2f9e44;color:#fff;font:800 17px/26px Poppins,Arial;text-align:center;margin-top:1px}
+'''
+    open(SP + f'tm/{pid}.html', 'w').write(page(P, 'places', body, css))
+    return pid
+
+
+def km_between(a, b):
+    la1, lo1, la2, lo2 = map(math.radians, (a[0], a[1], b[0], b[1]))
+    h = math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2
+    return 6371 * 2 * math.asin(math.sqrt(h))
+
+
+def near_items(P):
+    N = P['nearby']; c = make.GEO[N['center']][:2]
+    out = []
+    for it in N['items']:
+        if not os.path.exists(SP + it['photo']): continue
+        d = km_between(c, make.GEO[it['geo']][:2])
+        r = 5 if d < 100 else 10
+        out.append(dict(it, km=int(round(d / r) * r)))
+    return out
+
+
+# ---------------------------------------------------------------- discovery: places near X
+def build_near(P):
+    pid = P['id']; city = city_name(P); N = P['nearby']
+    items = near_items(P)
+    k = min(8, len(items)); k -= k % 2
+    items = sorted(items[:k], key=lambda x: x['km'])
+    rows = k // 2
+    TOP, BOT = 300, 1100
+    gap = 14; ch = (BOT - TOP - gap * (rows - 1)) / rows; CW = 340
+    cx, cy, R = 540, (TOP + BOT) / 2 - 20, 128
+    body = ''
+    if P.get('hero'):
+        body += f'<div class="a hero" style="height:420px"><img src="/{P["hero"]}"></div><div class="a hfade"></div>'
+    if P.get('flag'): body += f'<div class="a flag" style="right:28px;top:22px">{P["flag"]}</div>'
+    body += f'<div class="a kick"><span>Places to Visit Near</span></div>'
+    fs = min(150, int(860 / max(len(city), 4) / .52))
+    body += f'<div class="a big" style="font-size:{fs}px">{E(city)}</div>'
+    svg = ''
+    # left column gets the nearer half in order, right column the rest
+    for j, it in enumerate(items):
+        side = j % 2; r = j // 2
+        x = 22 if side == 0 else 1080 - 22 - CW
+        y = TOP + r * (ch + gap)
+        ex = x + CW if side == 0 else x; ey = y + ch / 2
+        ang = math.atan2(ey - cy, ex - cx)
+        sx, sy = cx + (R + 10) * math.cos(ang), cy + (R + 10) * math.sin(ang)
+        mx = (sx + ex) / 2
+        d = f'M{sx:.0f},{sy:.0f} C{mx:.0f},{sy:.0f} {mx:.0f},{ey:.0f} {ex:.0f},{ey:.0f}'
+        svg += (f'<path d="{d}" stroke="#4a4f5c" stroke-width="16" stroke-linecap="round" fill="none"/>'
+                f'<path d="{d}" stroke="#fff" stroke-width="2.5" stroke-dasharray="10 9" fill="none"/>')
+        nfs = 26 if len(it['name']) <= 12 else 22 if len(it['name']) <= 16 else 19
+        body += (f'<div class="a ncard" style="left:{x}px;top:{y:.0f}px;width:{CW}px;height:{ch:.0f}px">'
+                 f'<div class="nph"><img src="/{it["photo"]}"><div class="kmc" style="{'right' if side == 0 else 'left'}:10px">📍 ≈ {it["km"]} km</div></div>'
+                 f'<div class="nnm" style="font-size:{nfs}px">{E(it["name"])}</div>'
+                 f'<div class="nbl">{E(it["blurb"])}</div></div>')
+    body += f'<svg class="a" style="left:0;top:0" width="1080" height="1350">{svg}</svg>'
+    body += (f'<div class="a hub" style="left:{cx - R}px;top:{cy - R}px;width:{2 * R}px;height:{2 * R}px"><img src="/{P["hero"]}"></div>'
+             f'<div class="a hpin" style="left:{cx - 22}px;top:{cy - R - 50:.0f}px"><svg width="44" height="58" viewBox="-17 -48 34 50"><path d="M0 0 C-4 -10 -17 -17 -17 -30 A17 17 0 1 1 17 -30 C17 -17 4 -10 0 0Z" fill="#e63946" stroke="#fff" stroke-width="3"/><circle cx="0" cy="-30" r="6.5" fill="#fff"/></svg></div>'
+             f'<div class="a hlab" style="top:{cy + R - 34:.0f}px"><span>{E(city)}</span></div>')
+    tips = ''.join(f'<div class="tip"><span class="ck">✓</span><div>{t}</div></div>' for t in N.get('tips', P['tips']))
+    body += (f'<div class="a tipbox" style="left:22px;top:1114px;width:1036px;height:218px"><div class="th">🚆 Day-trip tips</div><div class="tgrid">{tips}</div>'
+             f'<div class="note">Distances are approximate, in a straight line from central {E(city)}.</div></div>')
+    css = '''
+#poster{background:linear-gradient(180deg,var(--bg) 0%,#e6f1fb 50%,var(--bg) 100%)}
+.hfade{left:0;top:0;width:1080px;height:420px;background:linear-gradient(180deg,rgba(255,255,255,.05) 0%,rgba(255,255,255,.25) 45%,var(--bg) 100%)}
+.kick{left:0;top:26px;width:1080px;text-align:center}
+.kick span{display:inline-block;background:var(--c1);color:#fff;font:400 50px/1 'Kaushan Script',cursive;padding:10px 44px 16px;border-radius:40px 10px 40px 10px;transform:rotate(-2deg);box-shadow:0 6px 12px rgba(0,0,0,.25)}
+.big{left:0;top:96px;width:1080px;text-align:center;font-family:'Lilita One',Impact,sans-serif;color:var(--c2);line-height:1.05;white-space:nowrap;-webkit-text-stroke:16px var(--t1);paint-order:stroke fill;filter:drop-shadow(0 8px 10px rgba(0,0,0,.3))}
+.ncard{background:#fffdf6;border-radius:22px;box-shadow:0 10px 22px rgba(20,40,80,.22);border:4px solid #fff;box-sizing:border-box;overflow:hidden;display:flex;flex-direction:column}
+.nph{flex:1;min-height:0;position:relative}
+.nph img{width:100%;height:100%;object-fit:cover}
+.nnm{margin:-24px auto 0;position:relative;background:var(--t1);color:#fff;font-family:Poppins;font-weight:800;line-height:1.1;padding:7px 16px 8px;border-radius:12px;width:fit-content;max-width:90%;text-align:center}
+.nbl{font:500 15.5px/1.28 Poppins,Arial;color:#2a2f45;text-align:center;padding:6px 12px 10px;min-height:40px}
+.kmc{position:absolute;top:10px;background:var(--c2);color:var(--c2t);font:700 18px/1 Poppins,Arial;padding:8px 12px 9px;border-radius:12px;border:3px solid #fff;box-shadow:0 3px 8px rgba(0,0,0,.25);white-space:nowrap}
+.hub{border-radius:50%;overflow:hidden;border:9px solid #fff;box-sizing:border-box;box-shadow:0 0 0 4px var(--t1),0 14px 30px rgba(0,0,0,.3)}
+.hub img{width:100%;height:100%;object-fit:cover}
+.hlab{left:0;width:1080px;text-align:center}
+.hlab span{display:inline-block;background:var(--t1);color:#fff;font:400 42px/1 'Lilita One',Impact;padding:10px 30px 12px;border-radius:14px;border:4px solid #fff;box-shadow:0 6px 14px rgba(0,0,0,.3)}
+.hpin{filter:drop-shadow(0 4px 4px rgba(0,0,0,.35))}
+.tipbox{background:#fff;border-radius:20px;border:3.5px solid var(--t1);box-sizing:border-box;padding:0 22px 10px;overflow:hidden}
+.tipbox .th{margin:0 -22px 12px;padding:12px 22px;background:var(--t1);color:var(--c2);font:600 28px/1 Oswald,Impact,sans-serif;text-transform:uppercase}
+.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:6px 26px}
+.tip{display:flex;gap:10px;align-items:flex-start;font:500 17.5px/1.3 Poppins,Arial;color:#24324d}
+.tip b{color:var(--t1);font-weight:700}
+.ck{flex:none;width:26px;height:26px;border-radius:7px;background:#2f9e44;color:#fff;font:800 17px/26px Poppins,Arial;text-align:center;margin-top:1px}
+.note{font:500 13px/1 Poppins,Arial;color:#6b7280;margin-top:10px}
+'''
+    open(SP + f'tm/{pid}.html', 'w').write(page(P, 'near', body, css))
+    return pid
+
+
 def build(P):
     st = P.get('style', 'map')
+    if st == 'places' and can(P, st): return build_places(P)
+    if st == 'near' and can(P, st): return build_near(P)
     if st == 'itinerary' and can(P, st): return build_itinerary(P)
     if st == 'spokes' and can(P, st): return build_spokes(P)
     P['style'] = 'map'

@@ -14,7 +14,10 @@ channel id `6b08606e8541f09ecbb21957`). 8 posts per day, every 3 hours, Asia/Kol
    Layouts (tm/styles.py), mixed through each day and changed when a destination repeats:
    `itinerary` (hero + script title, one row per day with photo + bullets; needs <= 5 day rows),
    `spokes` ("Top Sights in X" photo cards around a centre circle; needs >= 6 photos incl. inset),
-   `map` (street/country map with photo stickers, "X Tourist Map / Bucket List" header).
+   `map` (street/country map with photo stickers, "X Tourist Map / Bucket List" header),
+   `places` ("Top 8 Places to Visit in X": numbered photo cards with a one-line `blurb` each; needs >= 6 stops with photo + blurb),
+   `near` ("Places to Visit Near X": 6-8 nearby towns/sights around the city with straight-line km; needs a `nearby` block).
+   Discovery posters (`places`, `near`) get their own caption from run_day.py, not `caption`.
    Colour themes also vary within the day. posts.json and posted.json record `style` and `theme`.
 4. Look at all 8 posters (make one contact sheet with `tools/fetch_photo.py --sheet days/<date>/*.jpg`, Read it).
    Fix anything broken (clipped text, wrong photo, pins off the map) and re-run step 3.
@@ -24,6 +27,13 @@ channel id `6b08606e8541f09ecbb21957`). 8 posts per day, every 3 hours, Asia/Kol
    text = `text`, assets = [{image:{url, metadata:{altText: alt}}}], metadata.facebook.type = `post`.
    Before creating, `list_posts` (status scheduled) for that channel and skip slots that already have a post,
    so a re-run never double-posts. Never schedule a slot that is already in the past.
+
+## Discovery content (do this every day too)
+- Every new destination: add `blurb` to each stop that has a photo (one line, max ~70 characters, stable facts only).
+  For cities with good day trips also add `nearby`: `{"center": "<geo key of city centre>", "items": [6-8 x
+  {"name", "geo", "photo", "blurb"}], "tips": [4 x "<b>Label:</b> text"]}`. Geocode + check each item and LOOK at
+  each photo, same rules as stops. Pick places roughly 20-200 km away that are real day trips. km is computed.
+- Also backfill 2 existing destinations per day (blurbs and/or nearby), so more of the library can use these layouts.
 
 ## Adding a destination (library.json entry)
 Regions: USA, UK, Europe, Japan (rich-country travel only). Pick famous, well-photographed places not yet in

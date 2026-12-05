@@ -430,5 +430,53 @@
   "slot": "2026-12-05T21:00:00+05:30",
   "id": "scotland",
   "theme": "classic"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "2026-12-06T00:00:00+05:30",
+  "id": "miami",
+  "theme": "ocean"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "2026-12-06T03:00:00+05:30",
+  "id": "oxford",
+  "theme": "forest"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "2026-12-06T06:00:00+05:30",
+  "id": "porto",
+  "theme": "sunset"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "2026-12-06T09:00:00+05:30",
+  "id": "seattle",
+  "theme": "royal"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "2026-12-06T12:00:00+05:30",
+  "id": "amsterdam",
+  "theme": "forest"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "2026-12-06T15:00:00+05:30",
+  "id": "boston",
+  "theme": "classic"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "2026-12-06T18:00:00+05:30",
+  "id": "budapest",
+  "theme": "forest"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "2026-12-06T21:00:00+05:30",
+  "id": "edinburgh",
+  "theme": "classic"
  }
 ]

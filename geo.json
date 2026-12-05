@@ -2465,5 +2465,191 @@
 3.2247854,
 "Belfort, Hallen, Steenstraatkwartier, Brugge-Centrum, Brugge, West-Vla"
 ],
-"Jeruzalemkerk, Brugge": null
+"Jeruzalemkerk, Brugge": null,
+"Torre dos Clérigos, Porto": [
+41.1456547,
+-8.6146275,
+"Torre dos Clérigos, Rua da Assunção, Baixa do Porto, Conjunto Urbano d"
+],
+"Livraria Lello, Porto": [
+41.1468317,
+-8.6148485,
+"Livraria Lello & Irmão, Rua das Carmelitas, Baixa do Porto, Conjunto "
+],
+"Porto Cathedral": [
+41.1427992,
+-8.6112059,
+"Sé do Porto, Terreiro da Sé, Sé, Conjunto Urbano da Ribeira, Centro Hi"
+],
+"São Bento railway station, Porto": [
+41.1446881,
+-8.610785,
+"São Bento, Avenida Dom Afonso Henriques, Lóios, Conjunto Urbano da Rib"
+],
+"Palácio da Bolsa, Porto": [
+41.1413117,
+-8.6160004,
+"Palácio da Bolsa, Rua da Alegria, Baixa do Porto, Conjunto Urbano da R"
+],
+"Ribeira, Porto": [
+41.1407003,
+-8.612595,
+"Ribeira, Centro Histórico do Porto, Cedofeita, Santo Ildefonso, Sé, Mi"
+],
+"Cais de Gaia, Vila Nova de Gaia": [
+41.1378593,
+-8.6193008,
+"Cais de Gaia, Lugar do Castelo, Santa Marinha, Vila Nova de Gaia, Port"
+],
+"Serralves Foundation, Porto": [
+41.1590425,
+-8.6593536,
+"Fundação de Serralves, 210, Rua de Dom João de Castro, Serralves, Lord"
+],
+"Foz do Douro, Porto": [
+41.1514067,
+-8.6702023,
+"Foz do Douro, Aldoar, Foz do Douro e Nevogilde, Porto, Portugal"
+],
+"Igreja do Carmo, Porto": [
+41.147456,
+-8.6162547,
+"Igreja do Carmo, Rua do Carmo, Baixa do Porto, Conjunto Urbano da Ribe"
+],
+"Radcliffe Camera": [
+51.7534528,
+-1.2539906,
+"Radcliffe Camera, Radcliffe Square, City Centre, Oxford, Oxfordshire, "
+],
+"Bodleian Library": [
+51.7540615,
+-1.2546962,
+"Bodleian Library, Radcliffe Square, City Centre, Oxford, Oxfordshire, "
+],
+"Bridge of Sighs, Oxford": [
+51.7545023,
+-1.253781,
+"The Bridge of Sighs, New College Lane, City Centre, Oxford, Oxfordshir"
+],
+"Sheldonian Theatre": [
+51.7543209,
+-1.255022,
+"Sheldonian Theatre, Broad Street, City Centre, Oxford, Oxfordshire, En"
+],
+"Christ Church, Oxford": [
+51.7504263,
+-1.2554217,
+"Christ Church, Oriel Square, City Centre, Oxford, Oxfordshire, England"
+],
+"Ashmolean Museum": [
+51.7554961,
+-1.2602575,
+"Ashmolean Museum, Beaumont Street, City Centre, Oxford, Oxfordshire, E"
+],
+"Pitt Rivers Museum": [
+51.7587595,
+-1.2550636,
+"Pitt Rivers Museum, 3, Parks Road, City Centre, Oxford, Oxfordshire, E"
+],
+"Magdalen College, Oxford": [
+51.7545051,
+-1.2459521,
+"Magdalen College, St Cross Road, Holywell, City Centre, Oxford, Oxford"
+],
+"Carfax Tower": [
+51.7519511,
+-1.2581587,
+"Carfax Tower, Carfax, City Centre, Oxford, Oxfordshire, England, OX1 3"
+],
+"Oxford Botanic Garden": [
+51.75069,
+-1.2474817,
+"University of Oxford Botanic Garden, City Centre, Oxford, Oxfordshire,"
+],
+"Blenheim Palace": [
+51.8419448,
+-1.3626293,
+"Blenheim Palace, The Great Court, Blenheim, West Oxfordshire, Oxfordsh"
+],
+"Ocean Drive, Miami Beach": [
+25.7686067,
+-80.1332031,
+"Ocean Drive, Miami Beach, Miami-Dade County, Florida, 33139, United St"
+],
+"Lincoln Road, Miami Beach": [
+25.7906849,
+-80.1303514,
+"Lincoln Road, Española Way, Miami Beach, Miami-Dade County, Florida, 3"
+],
+"Wynwood Walls": [
+25.8011385,
+-80.1996583,
+"Wynwood Walls, 2520, Northwest 2nd Avenue, Wynwood, Miami, Miami-Dade "
+],
+"Little Havana, Miami": [
+25.7681503,
+-80.2334686,
+"Little Havana, Miami, Miami-Dade County, Florida, 33135, United States"
+],
+"Vizcaya Museum and Gardens": [
+25.7446992,
+-80.211577,
+"Vizcaya Museum and Gardens, Brickell Hammock, Miami, Miami-Dade County"
+],
+"Bayfront Park, Miami": [
+25.7753796,
+-80.1861658,
+"Bayfront Park, 301, Torch of Friendship, Miami, Miami-Dade County, Flo"
+],
+"Pérez Art Museum Miami": [
+25.7860327,
+-80.1863392,
+"Pérez Art Museum Miami, 1103, Biscayne Boulevard, HMS Bounty, Miami, M"
+],
+"Coral Gables, Florida": [
+25.7331105,
+-80.2585107,
+"Coral Gables, Miami-Dade County, Florida, United States"
+],
+"Venetian Pool, Coral Gables": [
+25.7457795,
+-80.2731602,
+"Venetian Pool, 2701, De Soto Boulevard, Coral Gables, Miami-Dade Count"
+],
+"Key Biscayne, Florida": [
+25.6968351,
+-80.1635261,
+"Key Biscayne, Miami-Dade County, Florida, 33149, United States"
+],
+"Everglades National Park": [
+25.3679443,
+-80.8783066,
+"Everglades National Park, Florida, 34138, United States"
+],
+"Ponte Luís I": [
+41.1401696,
+-8.6094576,
+"Ponte Luiz I (tabuleiro superior), Guindais, Conjunto Urbano da Ribeir"
+],
+"Mosteiro da Serra do Pilar": [
+41.1383454,
+-8.608065,
+"Mosteiro da Serra do Pilar, Largo de Aviz, Santa Marinha, Vila Nova de"
+],
+"St Mary the Virgin, High Street, Oxford": null,
+"Española Way, Miami Beach": [
+25.7868602,
+-80.1329696,
+"Española Way, Miami Beach, Miami-Dade County, Florida, 33139, United S"
+],
+"Lummus Park, Miami Beach": [
+25.7806133,
+-80.1298933,
+"Lummus Park, Miami Beach, Miami-Dade County, Florida, 33139, United St"
+],
+"Covered Market, Oxford": [
+51.7527294,
+-1.2567218,
+"Covered Market, City Centre, Oxford, Oxfordshire, England, United King"
+]
 }

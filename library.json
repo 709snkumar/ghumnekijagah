@@ -5295,5 +5295,310 @@
    }
   ],
   "tags_all": "#Kamakura #Japan #GreatBuddha #Kanagawa #VisitJapan #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "porto",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "sunset",
+  "flag": "🇵🇹",
+  "title": [
+   "Porto In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Ribeira, Bridges & Port Cellars",
+  "hero": "photos/dom-lu-s-i-bridge.jpg",
+  "days": [
+   {
+    "t": "Baixa & Sé",
+    "s": "Clérigos Tower · Livraria Lello · Carmo Church · São Bento Station · Cathedral"
+   },
+   {
+    "t": "River & Gaia",
+    "s": "Palácio da Bolsa · Ribeira · Dom Luís I Bridge · Serra do Pilar · Port cellars"
+   },
+   {
+    "t": "Gardens & Sea",
+    "s": "Serralves Museum & Park · Foz do Douro seafront"
+   }
+  ],
+  "tips": [
+   "<b>Book ahead:</b> Livraria Lello sells timed entry tickets",
+   "<b>Shoes:</b> the old town is steep and cobbled",
+   "<b>Sunset:</b> watch it from Serra do Pilar terrace",
+   "<b>Gaia:</b> book a port cellar tour and tasting"
+  ],
+  "caption": "Porto in 3 days 🇵🇹 Tourist map of Portugal's riverside port-wine city\n\nDay 1 – Baixa & Sé: Clérigos Tower, Livraria Lello, the tiled Carmo Church, the azulejo hall of São Bento Station and Porto Cathedral\nDay 2 – River & Gaia: Palácio da Bolsa, the Ribeira waterfront, across the Dom Luís I Bridge to the Serra do Pilar Monastery and the port wine cellars of Vila Nova de Gaia\nDay 3 – Gardens & sea: the Serralves Museum and Park, then the Atlantic seafront at Foz do Douro\n\nDid you know? The Historic Centre of Porto has been a UNESCO World Heritage Site since 1996. The double-deck Dom Luís I Bridge opened in 1886 and was designed by Théophile Seyrig, a former partner of Gustave Eiffel.\n\nTip: walk across the bridge's upper deck for the classic view over the Ribeira rooftops.\n\nSave this map for your Porto trip 🍷",
+  "tags": "#Porto #Portugal #VisitPorto #Ribeira #DouroRiver",
+  "stops": [
+   {
+    "name": "Clérigos Tower",
+    "day": 1,
+    "geo": "Torre dos Clérigos, Porto",
+    "photo": "photos/cl-rigos-church.jpg"
+   },
+   {
+    "name": "Livraria Lello",
+    "day": 1,
+    "geo": "Livraria Lello, Porto",
+    "photo": "photos/livraria-lello.jpg"
+   },
+   {
+    "name": "Carmo Church",
+    "day": 1,
+    "geo": "Igreja do Carmo, Porto",
+    "photo": null
+   },
+   {
+    "name": "São Bento Station",
+    "day": 1,
+    "geo": "São Bento railway station, Porto",
+    "photo": "photos/s-o-bento-railway-station.jpg"
+   },
+   {
+    "name": "Porto Cathedral",
+    "day": 1,
+    "geo": "Porto Cathedral",
+    "photo": "photos/porto-cathedral.jpg"
+   },
+   {
+    "name": "Palácio da Bolsa",
+    "day": 2,
+    "geo": "Palácio da Bolsa, Porto",
+    "photo": "photos/pal-cio-da-bolsa.jpg"
+   },
+   {
+    "name": "Ribeira",
+    "day": 2,
+    "geo": "Ribeira, Porto",
+    "photo": null
+   },
+   {
+    "name": "Dom Luís I Bridge",
+    "day": 2,
+    "geo": "Ponte Luís I",
+    "photo": "photos/dom-lu-s-i-bridge.jpg"
+   },
+   {
+    "name": "Serra do Pilar",
+    "day": 2,
+    "geo": "Mosteiro da Serra do Pilar",
+    "photo": "photos/monastery-of-serra-do-pilar.jpg"
+   },
+   {
+    "name": "Port Cellars, Gaia",
+    "day": 2,
+    "geo": "Cais de Gaia, Vila Nova de Gaia",
+    "photo": null
+   },
+   {
+    "name": "Serralves",
+    "day": 3,
+    "geo": "Serralves Foundation, Porto",
+    "photo": "photos/serralves.jpg"
+   },
+   {
+    "name": "Foz do Douro",
+    "day": 3,
+    "geo": "Foz do Douro, Porto",
+    "photo": null
+   }
+  ],
+  "tags_all": "#Porto #Portugal #VisitPorto #Ribeira #DouroRiver #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "oxford",
+  "region": "UK",
+  "kind": "city",
+  "theme": "forest",
+  "flag": "🇬🇧",
+  "title": [
+   "Oxford In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Colleges, Libraries & Museums",
+  "hero": "photos/radcliffe-camera.jpg",
+  "days": [
+   {
+    "t": "Dreaming Spires",
+    "s": "Christ Church · Covered Market · Radcliffe Camera · Bodleian · Sheldonian"
+   },
+   {
+    "t": "Museums & Meadows",
+    "s": "Ashmolean · Pitt Rivers Museum · Magdalen College · Botanic Garden"
+   },
+   {
+    "t": "Day Trip",
+    "s": "Blenheim Palace & park, about 8 miles north"
+   }
+  ],
+  "inset": {
+   "box": [
+    20,
+    470,
+    230,
+    720
+   ],
+   "name": "Blenheim Palace",
+   "sub": "Day 3 · about 8 miles north",
+   "photo": "photos/blenheim-palace.jpg"
+  },
+  "tips": [
+   "<b>Check first:</b> colleges set their own visiting hours",
+   "<b>Book ahead:</b> Bodleian guided tours fill up",
+   "<b>On foot:</b> the centre is compact and walkable",
+   "<b>River:</b> try punting from Magdalen Bridge"
+  ],
+  "caption": "Oxford in 3 days 🇬🇧 Tourist map of England's city of dreaming spires\n\nDay 1 – Dreaming spires: Christ Church, the Covered Market, the Radcliffe Camera, the Bodleian Library, the Bridge of Sighs and the Sheldonian Theatre\nDay 2 – Museums & meadows: the Ashmolean, the Pitt Rivers Museum, Magdalen College and the University Botanic Garden\nDay 3 – Day trip: Blenheim Palace and its parkland\n\nDid you know? The Sheldonian Theatre was designed by Christopher Wren and completed in 1669, and the Ashmolean, opened in 1683, is one of the oldest public museums in the world. Blenheim Palace, birthplace of Winston Churchill, is a UNESCO World Heritage Site.\n\nTip: colleges set their own opening times and some close during exams, so check before you go.\n\nSave this map for your Oxford trip 🎓",
+  "tags": "#Oxford #England #VisitOxford #DreamingSpires #UK",
+  "stops": [
+   {
+    "name": "Christ Church",
+    "day": 1,
+    "geo": "Christ Church, Oxford",
+    "photo": "photos/christ-church-oxford.jpg"
+   },
+   {
+    "name": "Covered Market",
+    "day": 1,
+    "geo": "Covered Market, Oxford",
+    "photo": "photos/covered-market-oxford.jpg"
+   },
+   {
+    "name": "Radcliffe Camera",
+    "day": 1,
+    "geo": "Radcliffe Camera",
+    "photo": "photos/radcliffe-camera.jpg"
+   },
+   {
+    "name": "Bodleian Library",
+    "day": 1,
+    "geo": "Bodleian Library",
+    "photo": "photos/bodleian-library.jpg"
+   },
+   {
+    "name": "Bridge of Sighs",
+    "day": 1,
+    "geo": "Bridge of Sighs, Oxford",
+    "photo": null
+   },
+   {
+    "name": "Sheldonian Theatre",
+    "day": 1,
+    "geo": "Sheldonian Theatre",
+    "photo": "photos/sheldonian-theatre.jpg"
+   },
+   {
+    "name": "Ashmolean Museum",
+    "day": 2,
+    "geo": "Ashmolean Museum",
+    "photo": "photos/ashmolean-museum.jpg"
+   },
+   {
+    "name": "Pitt Rivers Museum",
+    "day": 2,
+    "geo": "Pitt Rivers Museum",
+    "photo": "photos/pitt-rivers-museum.jpg"
+   },
+   {
+    "name": "Magdalen College",
+    "day": 2,
+    "geo": "Magdalen College, Oxford",
+    "photo": "photos/magdalen-college-oxford.jpg"
+   },
+   {
+    "name": "Botanic Garden",
+    "day": 2,
+    "geo": "Oxford Botanic Garden",
+    "photo": "photos/university-of-oxford-botanic-garden.jpg"
+   }
+  ],
+  "tags_all": "#Oxford #England #VisitOxford #DreamingSpires #UK #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "miami",
+  "region": "USA",
+  "kind": "city",
+  "theme": "ocean",
+  "flag": "🇺🇸",
+  "title": [
+   "Miami In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Art Deco, Beaches & Little Havana",
+  "hero": "photos/miami-beach-architectural-district.jpg",
+  "days": [
+   {
+    "t": "Miami Beach",
+    "s": "Art Deco District · Ocean Drive · Española Way · Lincoln Road"
+   },
+   {
+    "t": "Downtown",
+    "s": "Bayfront Park & Bayside · Pérez Art Museum Miami"
+   },
+   {
+    "t": "Little Havana & Gables",
+    "s": "Calle Ocho · Vizcaya Museum & Gardens · Venetian Pool"
+   }
+  ],
+  "tips": [
+   "<b>Early:</b> hit the beach before the midday sun",
+   "<b>Walk:</b> tour the Art Deco District on foot",
+   "<b>Book ahead:</b> Venetian Pool has limited daily entry",
+   "<b>Pack:</b> sunscreen and a light rain jacket"
+  ],
+  "caption": "Miami in 3 days 🇺🇸 Tourist map of Florida's sunny Art Deco city\n\nDay 1 – Miami Beach: the Art Deco District, Ocean Drive and its beach, Española Way and Lincoln Road\nDay 2 – Downtown: Bayfront Park and the Bayside marina, then the Pérez Art Museum Miami on Biscayne Bay\nDay 3 – Little Havana & Coral Gables: Cuban coffee on Calle Ocho, the Vizcaya Museum and Gardens and the Venetian Pool\n\nDid you know? The Miami Beach Architectural District, with its pastel Art Deco hotels, was listed on the US National Register of Historic Places in 1979. The Venetian Pool in Coral Gables was created in the 1920s from an old coral rock quarry.\n\nTip: start beach days early, and check Venetian Pool's seasonal opening before you go.\n\nSave this map for your Miami trip 🌴",
+  "tags": "#Miami #MiamiBeach #Florida #ArtDeco #USA",
+  "stops": [
+   {
+    "name": "Art Deco District",
+    "day": 1,
+    "geo": "Ocean Drive, Miami Beach",
+    "photo": "photos/miami-beach-architectural-district.jpg"
+   },
+   {
+    "name": "Española Way",
+    "day": 1,
+    "geo": "Española Way, Miami Beach",
+    "photo": null
+   },
+   {
+    "name": "Lincoln Road",
+    "day": 1,
+    "geo": "Lincoln Road, Miami Beach",
+    "photo": "photos/lincoln-road.jpg"
+   },
+   {
+    "name": "Bayfront Park",
+    "day": 2,
+    "geo": "Bayfront Park, Miami",
+    "photo": "photos/bayfront-park.jpg"
+   },
+   {
+    "name": "Pérez Art Museum",
+    "day": 2,
+    "geo": "Pérez Art Museum Miami",
+    "photo": "photos/p-rez-art-museum-miami.jpg"
+   },
+   {
+    "name": "Little Havana",
+    "day": 3,
+    "geo": "Little Havana, Miami",
+    "photo": "photos/little-havana.jpg"
+   },
+   {
+    "name": "Vizcaya",
+    "day": 3,
+    "geo": "Vizcaya Museum and Gardens",
+    "photo": null
+   },
+   {
+    "name": "Venetian Pool",
+    "day": 3,
+    "geo": "Venetian Pool, Coral Gables",
+    "photo": "photos/venetian-pool.jpg"
+   }
+  ],
+  "tags_all": "#Miami #MiamiBeach #Florida #ArtDeco #USA #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  }
 ]

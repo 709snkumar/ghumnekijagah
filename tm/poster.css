@@ -50,3 +50,10 @@ img{display:block}
 .dcol{flex:1;min-width:0}
 .dc.sm{min-width:58px;font-size:13.5px;padding:5px 6px 6px}
 .dt b.one{font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* map style: Tourist Map / Bucket List header */
+.s-map .herofade{background:linear-gradient(180deg,rgba(255,255,255,.55) 0%,rgba(255,255,255,.7) 45%,var(--bg) 92%)}
+.bt{left:0;top:20px;width:1080px;text-align:center;font-family:'DM Serif Display',Georgia,serif;color:var(--t1);line-height:1.05;white-space:nowrap;text-shadow:0 2px 0 #fff,0 0 18px rgba(255,255,255,.9)}
+.bl{left:280px;top:128px;width:520px;height:96px;transform:rotate(-2deg);filter:drop-shadow(0 6px 10px rgba(0,0,0,.25))}
+.bl svg{position:absolute;left:0;top:0}
+.bl span{position:absolute;left:0;top:0;width:520px;height:92px;display:flex;align-items:center;justify-content:center;font:400 50px/1 'Kaushan Script',cursive;color:#fff;white-space:nowrap}
+.s-map .flag{top:30px}

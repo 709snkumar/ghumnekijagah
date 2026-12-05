@@ -11,6 +11,11 @@ channel id `6b08606e8541f09ecbb21957`). 8 posts per day, every 3 hours, Asia/Kol
 2. Grow the library: add **3 new destinations** (see below) every day, so the page keeps getting fresh
    places. Never-posted destinations are picked first; older ones come back with a new colour theme.
 3. `python3 run_day.py <tomorrow YYYY-MM-DD>` → `days/<date>/01..08-*.jpg` + `posts.json`, updates `posted.json`.
+   Layouts (tm/styles.py), mixed through each day and changed when a destination repeats:
+   `itinerary` (hero + script title, one row per day with photo + bullets; needs <= 5 day rows),
+   `spokes` ("Top Sights in X" photo cards around a centre circle; needs >= 6 photos incl. inset),
+   `map` (street/country map with photo stickers, "X Tourist Map / Bucket List" header).
+   Colour themes also vary within the day. posts.json and posted.json record `style` and `theme`.
 4. Look at all 8 posters (make one contact sheet with `tools/fetch_photo.py --sheet days/<date>/*.jpg`, Read it).
    Fix anything broken (clipped text, wrong photo, pins off the map) and re-run step 3.
 5. `git add -A && git commit -m "Posters <date>" && git -c push.negotiate=true push origin travel-posters`

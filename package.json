@@ -1,3 +1,1 @@
-{ "name": "travel-posters", "private": true,
-  "dependencies": { "@fontsource/lilita-one": "5.1.0", "@fontsource/nunito": "5.1.0", "@fontsource/poppins": "5.1.0",
-    "@fontsource/dm-serif-display": "5.1.0", "world-atlas": "2.0.2", "us-atlas": "3.0.1", "topojson-client": "3.1.0" } }
+{"name":"travel-posters","private":true,"dependencies":{"@fontsource/dm-serif-display":"5.1.0","@fontsource/kaushan-script":"5.1.0","@fontsource/lilita-one":"5.1.0","@fontsource/lobster":"5.1.0","@fontsource/nunito":"5.1.0","@fontsource/oswald":"5.1.0","@fontsource/poppins":"5.1.0","topojson-client":"3.1.0","us-atlas":"3.0.1","world-atlas":"2.0.2"}}

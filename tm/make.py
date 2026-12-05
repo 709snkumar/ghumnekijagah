@@ -23,7 +23,9 @@ THEMES = {
 
 def fontcss():
     fams = [('Lilita One', 'lilita-one', [(400, 'normal')]), ('Nunito', 'nunito', [(700, 'normal'), (800, 'normal'), (900, 'normal')]),
-            ('Poppins', 'poppins', [(600, 'normal'), (700, 'normal'), (800, 'normal')]), ('DM Serif Display', 'dm-serif-display', [(400, 'normal')])]
+            ('Poppins', 'poppins', [(500, 'normal'), (600, 'normal'), (700, 'normal'), (800, 'normal')]), ('DM Serif Display', 'dm-serif-display', [(400, 'normal')]),
+            ('Lobster', 'lobster', [(400, 'normal')]), ('Oswald', 'oswald', [(500, 'normal'), (600, 'normal'), (700, 'normal')]),
+            ('Kaushan Script', 'kaushan-script', [(400, 'normal')])]
     out = ''
     for fam, d, ws in fams:
         for w, st in ws:
@@ -182,9 +184,19 @@ def build(P):
     head = ''
     if hero:
         head += f'<div class="a hero"><img src="/{hero}"></div><div class="a herofade"></div>'
-    head += f'<div class="a title" style="font-size:{P.get("tsize", 96)}px"><span class="t1">{E(t1)}</span> <span class="t2">{E(t2)}</span></div>'
-    head += f'<div class="a ribbon"><span>{E(P["ribbon"])}</span></div>'
-    if P.get('flag'): head += f'<div class="a flag">{P["flag"]}</div>'
+    if P.get('style') == 'map':      # "X Tourist Map / Bucket List" header
+        city = t1[:-3] if t1.endswith(' In') else t1
+        tt = f'{city} Tourist Map'
+        fs = min(92, int(840 / (len(tt) * .5)))
+        head += f'<div class="a bt" style="font-size:{fs}px">{E(tt)}</div>'
+        head += (f'<div class="a bl"><svg viewBox="0 0 520 96" width="520" height="96" preserveAspectRatio="none"><path d="M14 22 C120 6 330 4 506 14 C514 30 512 62 500 82 C350 92 160 94 22 86 C8 64 6 40 14 22Z" fill="var(--c1)"/>'
+                 f'<path d="M30 16 C180 4 360 6 470 10" stroke="var(--c1)" stroke-width="6" fill="none" opacity=".6"/></svg>'
+                 f'<span>Bucket List · {E(t2)}</span></div>')
+        if P.get('flag'): head += f'<div class="a flag">{P["flag"]}</div>'
+    else:
+        head += f'<div class="a title" style="font-size:{P.get("tsize", 96)}px"><span class="t1">{E(t1)}</span> <span class="t2">{E(t2)}</span></div>'
+        head += f'<div class="a ribbon"><span>{E(P["ribbon"])}</span></div>'
+        if P.get('flag'): head += f'<div class="a flag">{P["flag"]}</div>'
 
     # ---- bottom cards
     days = P['days']
@@ -205,7 +217,7 @@ def build(P):
     tvars = ';'.join(f'--{k}:{v}' for k, v in th.items())
     css = open(SP + 'tm/poster.css').read()
     page = f'''<!doctype html><html><head><meta charset="utf-8"><style>{fontcss()}{css}</style></head><body>
-<div id="poster" class="k-{kind}" style="{tvars}">{head}
+<div id="poster" class="k-{kind} s-{P.get('style', 'classic')}" style="{tvars}">{head}
 <div class="a mapwrap" style="left:{MX}px;top:{MY}px;width:{MW}px;height:{MH}px"><img class="base" src="/{mapfile}"><svg class="a" style="left:0;top:0" width="{MW}" height="{MH}">{svg}</svg>{over}</div>
 {cards}</div></body></html>'''
     open(SP + f'tm/{pid}.html', 'w').write(page)
@@ -272,6 +284,7 @@ def render(posters, outdir):
     os.chdir(SP); sys.path.insert(0, SP)
     global GEO
     GEO = json.load(open(SP + 'geo.json'))
-    ids = [build(json.loads(json.dumps(P))) for P in posters]
+    import styles
+    ids = [styles.build(json.loads(json.dumps(P))) for P in posters]
     asyncio.run(shoot(ids, outdir))
     return ids

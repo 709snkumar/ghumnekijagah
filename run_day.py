@@ -64,7 +64,7 @@ def main(day, n=8):
     make.render(picks, os.path.relpath(tmp, ROOT))
     posts = []
     for i, P in enumerate(picks):
-        name = f'{i + 1:02d}-{P["id"]}.jpg'
+        name = f'{i + 1:02d}-{P["id"]}-{P["style"]}.jpg'
         im = Image.open(f'{tmp}/{P["id"]}.png').convert('RGB').resize((1440, 1800), Image.LANCZOS)
         im.save(ROOT + f'{out}/{name}', quality=88, optimize=True)
         posts.append(dict(slot=f'{day}T{SLOTS[i % len(SLOTS)]}:00+05:30', id=P['id'], theme=P.get('theme', 'classic'), style=P['style'],

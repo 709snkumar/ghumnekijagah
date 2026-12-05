@@ -1,19 +1,11 @@
 [
  {
-  "slot": "2026-12-06T00:00:00+05:30",
-  "id": "miami",
-  "theme": "ocean",
-  "image": "days/2026-12-06/01-miami.jpg",
-  "url": "https://raw.githubusercontent.com/709snkumar/ghumnekijagah/travel-posters/days/2026-12-06/01-miami.jpg",
-  "alt": "Tourist map poster: Miami In 3 Days",
-  "text": "Miami in 3 days 🇺🇸 Tourist map of Florida's sunny Art Deco city\n\nDay 1 – Miami Beach: the Art Deco District, Ocean Drive and its beach, Española Way and Lincoln Road\nDay 2 – Downtown: Bayfront Park and the Bayside marina, then the Pérez Art Museum Miami on Biscayne Bay\nDay 3 – Little Havana & Coral Gables: Cuban coffee on Calle Ocho, the Vizcaya Museum and Gardens and the Venetian Pool\n\nDid you know? The Miami Beach Architectural District, with its pastel Art Deco hotels, was listed on the US National Register of Historic Places in 1979. The Venetian Pool in Coral Gables was created in the 1920s from an old coral rock quarry.\n\nTip: start beach days early, and check Venetian Pool's seasonal opening before you go.\n\nSave this map for your Miami trip 🌴\n\n#Miami #MiamiBeach #Florida #ArtDeco #USA #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
- },
- {
   "slot": "2026-12-06T03:00:00+05:30",
   "id": "oxford",
   "theme": "forest",
-  "image": "days/2026-12-06/02-oxford.jpg",
-  "url": "https://raw.githubusercontent.com/709snkumar/ghumnekijagah/travel-posters/days/2026-12-06/02-oxford.jpg",
+  "style": "itinerary",
+  "image": "days/2026-12-06/02-oxford-itinerary.jpg",
+  "url": "https://raw.githubusercontent.com/709snkumar/ghumnekijagah/travel-posters/days/2026-12-06/02-oxford-itinerary.jpg",
   "alt": "Tourist map poster: Oxford In 3 Days",
   "text": "Oxford in 3 days 🇬🇧 Tourist map of England's city of dreaming spires\n\nDay 1 – Dreaming spires: Christ Church, the Covered Market, the Radcliffe Camera, the Bodleian Library, the Bridge of Sighs and the Sheldonian Theatre\nDay 2 – Museums & meadows: the Ashmolean, the Pitt Rivers Museum, Magdalen College and the University Botanic Garden\nDay 3 – Day trip: Blenheim Palace and its parkland\n\nDid you know? The Sheldonian Theatre was designed by Christopher Wren and completed in 1669, and the Ashmolean, opened in 1683, is one of the oldest public museums in the world. Blenheim Palace, birthplace of Winston Churchill, is a UNESCO World Heritage Site.\n\nTip: colleges set their own opening times and some close during exams, so check before you go.\n\nSave this map for your Oxford trip 🎓\n\n#Oxford #England #VisitOxford #DreamingSpires #UK #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  },
@@ -21,8 +13,9 @@
   "slot": "2026-12-06T06:00:00+05:30",
   "id": "porto",
   "theme": "sunset",
-  "image": "days/2026-12-06/03-porto.jpg",
-  "url": "https://raw.githubusercontent.com/709snkumar/ghumnekijagah/travel-posters/days/2026-12-06/03-porto.jpg",
+  "style": "spokes",
+  "image": "days/2026-12-06/03-porto-spokes.jpg",
+  "url": "https://raw.githubusercontent.com/709snkumar/ghumnekijagah/travel-posters/days/2026-12-06/03-porto-spokes.jpg",
   "alt": "Tourist map poster: Porto In 3 Days",
   "text": "Porto in 3 days 🇵🇹 Tourist map of Portugal's riverside port-wine city\n\nDay 1 – Baixa & Sé: Clérigos Tower, Livraria Lello, the tiled Carmo Church, the azulejo hall of São Bento Station and Porto Cathedral\nDay 2 – River & Gaia: Palácio da Bolsa, the Ribeira waterfront, across the Dom Luís I Bridge to the Serra do Pilar Monastery and the port wine cellars of Vila Nova de Gaia\nDay 3 – Gardens & sea: the Serralves Museum and Park, then the Atlantic seafront at Foz do Douro\n\nDid you know? The Historic Centre of Porto has been a UNESCO World Heritage Site since 1996. The double-deck Dom Luís I Bridge opened in 1886 and was designed by Théophile Seyrig, a former partner of Gustave Eiffel.\n\nTip: walk across the bridge's upper deck for the classic view over the Ribeira rooftops.\n\nSave this map for your Porto trip 🍷\n\n#Porto #Portugal #VisitPorto #Ribeira #DouroRiver #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  },
@@ -30,26 +23,29 @@
   "slot": "2026-12-06T09:00:00+05:30",
   "id": "seattle",
   "theme": "royal",
-  "image": "days/2026-12-06/04-seattle.jpg",
-  "url": "https://raw.githubusercontent.com/709snkumar/ghumnekijagah/travel-posters/days/2026-12-06/04-seattle.jpg",
+  "style": "itinerary",
+  "image": "days/2026-12-06/04-seattle-itinerary.jpg",
+  "url": "https://raw.githubusercontent.com/709snkumar/ghumnekijagah/travel-posters/days/2026-12-06/04-seattle-itinerary.jpg",
   "alt": "Tourist map poster: Seattle In 4 Days",
   "text": "Seattle in 4 days 🇺🇸 Tourist map of markets, waterfront & mountains\n\nDay 1 – Market & Waterfront: Pike Place Market, Seattle Great Wheel, Pioneer Square\nDay 2 – Seattle Center: Space Needle, Chihuly Garden and Glass, Museum of Pop Culture, Kerry Park viewpoint\nDay 3 – Fremont & Ballard: Ballard Locks, the Fremont Troll, Gas Works Park\nDay 4 – Day trip to Mount Rainier National Park\n\nDid you know? The Space Needle was built for the 1962 World's Fair, and Pike Place Market has been running since 1907. Mount Rainier National Park, established in 1899, is one of the oldest national parks in the USA.\n\nTip: At the Ballard Locks, watch boats move between Lake Washington's waters and Puget Sound, and in summer look for salmon at the fish ladder.\n\nSave this map for your Seattle trip 🏔️\n\n#Seattle #SpaceNeedle #PikePlaceMarket #Washington #USATravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  },
  {
   "slot": "2026-12-06T12:00:00+05:30",
   "id": "amsterdam",
-  "theme": "forest",
-  "image": "days/2026-12-06/05-amsterdam.jpg",
-  "url": "https://raw.githubusercontent.com/709snkumar/ghumnekijagah/travel-posters/days/2026-12-06/05-amsterdam.jpg",
+  "theme": "classic",
+  "style": "map",
+  "image": "days/2026-12-06/05-amsterdam-map.jpg",
+  "url": "https://raw.githubusercontent.com/709snkumar/ghumnekijagah/travel-posters/days/2026-12-06/05-amsterdam-map.jpg",
   "alt": "Tourist map poster: Amsterdam In 4 Days",
   "text": "Amsterdam in 4 days 🇳🇱 Tourist map of canals & museums\n\nDay 1 – Museum Quarter: Rijksmuseum, Van Gogh Museum, Vondelpark\nDay 2 – Canals & History: Anne Frank House, Royal Palace, canal cruise, Jordaan\nDay 3 – Noord & East: A'DAM Lookout, NEMO Science Museum, Albert Cuyp Market\nDay 4 – Day trip: the windmills of Zaanse Schans\n\nDid you know? Amsterdam's 17th-century canal ring is a UNESCO World Heritage Site, and Rembrandt's \"The Night Watch\" hangs in the Rijksmuseum.\n\nTip: Free ferries behind Centraal Station take you across the IJ to the A'DAM Lookout in a few minutes.\n\nSave this map for your Amsterdam trip 🌷\n\n#Amsterdam #Netherlands #Holland #VisitAmsterdam #Canals #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  },
  {
   "slot": "2026-12-06T15:00:00+05:30",
   "id": "boston",
-  "theme": "classic",
-  "image": "days/2026-12-06/06-boston.jpg",
-  "url": "https://raw.githubusercontent.com/709snkumar/ghumnekijagah/travel-posters/days/2026-12-06/06-boston.jpg",
+  "theme": "sunset",
+  "style": "itinerary",
+  "image": "days/2026-12-06/06-boston-itinerary.jpg",
+  "url": "https://raw.githubusercontent.com/709snkumar/ghumnekijagah/travel-posters/days/2026-12-06/06-boston-itinerary.jpg",
   "alt": "Tourist map poster: Boston In 3 Days",
   "text": "Boston in 3 days 🇺🇸 Tourist map: the Freedom Trail & more\n\nDay 1 – The Freedom Trail: Boston Common, Massachusetts State House, Faneuil Hall, Old North Church, USS Constitution\nDay 2 – Back Bay & Fenway: Public Garden, Trinity Church, Copley Square, Fenway Park\nDay 3 – Cambridge & Seaport: Harvard Yard, MIT, the Seaport waterfront\n\nDid you know? Boston Common, set aside in 1634, is the oldest public park in the U.S. Fenway Park opened in 1912 and is the oldest ballpark in Major League Baseball. USS Constitution is the oldest commissioned warship still afloat in the world.\n\nTip: The 2.5-mile Freedom Trail is marked by a red line on the pavement, so you can follow it without a map.\n\nSave this map for your Boston trip 🦞\n\n#Boston #FreedomTrail #Massachusetts #USATravel #NewEngland #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  },
@@ -57,8 +53,9 @@
   "slot": "2026-12-06T18:00:00+05:30",
   "id": "budapest",
   "theme": "forest",
-  "image": "days/2026-12-06/07-budapest.jpg",
-  "url": "https://raw.githubusercontent.com/709snkumar/ghumnekijagah/travel-posters/days/2026-12-06/07-budapest.jpg",
+  "style": "map",
+  "image": "days/2026-12-06/07-budapest-map.jpg",
+  "url": "https://raw.githubusercontent.com/709snkumar/ghumnekijagah/travel-posters/days/2026-12-06/07-budapest-map.jpg",
   "alt": "Tourist map poster: Budapest In 3 Days",
   "text": "Budapest in 3 days 🇭🇺 Tourist map of the pearl of the Danube\n\nDay 1 – Buda & Castle Hill: cross the Chain Bridge, Buda Castle, Matthias Church, the views from Fisherman's Bastion, sunset on Gellért Hill\nDay 2 – Pest highlights: the Hungarian Parliament, St Stephen's Basilica, the Dohány Street Synagogue, the Great Market Hall\nDay 3 – Andrássy & the baths: walk Andrássy Avenue to Heroes' Square, then soak at the Széchenyi Thermal Bath\n\nDid you know? The Chain Bridge opened in 1849 as the first permanent bridge across the Danube in Budapest. The Banks of the Danube, the Buda Castle Quarter and Andrássy Avenue are a UNESCO World Heritage Site.\n\nTip: Take a night walk along the river — the Parliament and the bridges are lit up after dark.\n\nSave this map for your Budapest trip ♨️\n\n#Budapest #Hungary #Danube #VisitBudapest #EuropeTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  },
@@ -66,8 +63,9 @@
   "slot": "2026-12-06T21:00:00+05:30",
   "id": "edinburgh",
   "theme": "classic",
-  "image": "days/2026-12-06/08-edinburgh.jpg",
-  "url": "https://raw.githubusercontent.com/709snkumar/ghumnekijagah/travel-posters/days/2026-12-06/08-edinburgh.jpg",
+  "style": "spokes",
+  "image": "days/2026-12-06/08-edinburgh-spokes.jpg",
+  "url": "https://raw.githubusercontent.com/709snkumar/ghumnekijagah/travel-posters/days/2026-12-06/08-edinburgh-spokes.jpg",
   "alt": "Tourist map poster: Edinburgh In 3 Days",
   "text": "Edinburgh in 3 days 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Tourist map of castles & views\n\nDay 1 – Old Town: Edinburgh Castle, Royal Mile, St Giles' Cathedral, Victoria Street\nDay 2 – Holyrood & the Hills: Palace of Holyroodhouse, Arthur's Seat, sunset on Calton Hill\nDay 3 – New Town & Leith: Scott Monument, Dean Village, Royal Yacht Britannia\n\nDid you know? Edinburgh Castle sits on Castle Rock, the plug of an extinct volcano. The Old and New Towns are a UNESCO World Heritage Site, and the Scott Monument is one of the largest monuments to a writer anywhere in the world.\n\nTip: In August the city hosts the Fringe and other festivals, so book accommodation well ahead.\n\nSave this map for your Scotland trip 🏰\n\n#Edinburgh #Scotland #VisitScotland #UKTravel #EdinburghCastle #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  }

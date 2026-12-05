@@ -433,50 +433,51 @@
  },
  {
   "date": "2026-12-06",
-  "slot": "2026-12-06T00:00:00+05:30",
-  "id": "miami",
-  "theme": "ocean"
- },
- {
-  "date": "2026-12-06",
   "slot": "2026-12-06T03:00:00+05:30",
   "id": "oxford",
-  "theme": "forest"
+  "theme": "forest",
+  "style": "itinerary"
  },
  {
   "date": "2026-12-06",
   "slot": "2026-12-06T06:00:00+05:30",
   "id": "porto",
-  "theme": "sunset"
+  "theme": "sunset",
+  "style": "spokes"
  },
  {
   "date": "2026-12-06",
   "slot": "2026-12-06T09:00:00+05:30",
   "id": "seattle",
-  "theme": "royal"
+  "theme": "royal",
+  "style": "itinerary"
  },
  {
   "date": "2026-12-06",
   "slot": "2026-12-06T12:00:00+05:30",
   "id": "amsterdam",
-  "theme": "forest"
+  "theme": "classic",
+  "style": "map"
  },
  {
   "date": "2026-12-06",
   "slot": "2026-12-06T15:00:00+05:30",
   "id": "boston",
-  "theme": "classic"
+  "theme": "sunset",
+  "style": "itinerary"
  },
  {
   "date": "2026-12-06",
   "slot": "2026-12-06T18:00:00+05:30",
   "id": "budapest",
-  "theme": "forest"
+  "theme": "forest",
+  "style": "map"
  },
  {
   "date": "2026-12-06",
   "slot": "2026-12-06T21:00:00+05:30",
   "id": "edinburgh",
-  "theme": "classic"
+  "theme": "classic",
+  "style": "spokes"
  }
 ]

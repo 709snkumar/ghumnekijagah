@@ -1484,13 +1484,15 @@
     "name": "Edinburgh Castle",
     "day": 1,
     "geo": "Edinburgh Castle",
-    "photo": "photos/wp-edinburgh-castle.jpg"
+    "photo": "photos/wp-edinburgh-castle.jpg",
+    "blurb": "Historic fortress on Castle Rock, an extinct volcanic plug"
    },
    {
     "name": "St Giles' Cathedral",
     "day": 1,
     "geo": "St Giles' Cathedral, Edinburgh",
-    "photo": "photos/wp-st-giles-cathedral.jpg"
+    "photo": "photos/wp-st-giles-cathedral.jpg",
+    "blurb": "Medieval High Kirk on the Royal Mile with a crown spire"
    },
    {
     "name": "Victoria Street",
@@ -1508,37 +1510,43 @@
     "name": "Holyrood Palace",
     "day": 2,
     "geo": "Palace of Holyroodhouse",
-    "photo": "photos/wp-holyrood-palace.jpg"
+    "photo": "photos/wp-holyrood-palace.jpg",
+    "blurb": "The monarch's official residence in Scotland"
    },
    {
     "name": "Arthur's Seat",
     "day": 2,
     "geo": "Arthur's Seat, Edinburgh",
-    "photo": "photos/wp-arthur-s-seat.jpg"
+    "photo": "photos/wp-arthur-s-seat.jpg",
+    "blurb": "Ancient volcano in Holyrood Park with views over the city"
    },
    {
     "name": "Calton Hill",
     "day": 2,
     "geo": "Calton Hill, Edinburgh",
-    "photo": "photos/wp-calton-hill.jpg"
+    "photo": "photos/wp-calton-hill.jpg",
+    "blurb": "Hilltop monuments and the classic sunset view of the city"
    },
    {
     "name": "Scott Monument",
     "day": 3,
     "geo": "Scott Monument, Edinburgh",
-    "photo": "photos/wp-scott-monument.jpg"
+    "photo": "photos/wp-scott-monument.jpg",
+    "blurb": "Victorian Gothic tower honouring the writer Sir Walter Scott"
    },
    {
     "name": "Dean Village",
     "day": 3,
     "geo": "Dean Village, Edinburgh",
-    "photo": "photos/wp-dean-village.jpg"
+    "photo": "photos/wp-dean-village.jpg",
+    "blurb": "Former mill village on the Water of Leith, minutes from the centre"
    },
    {
     "name": "Royal Yacht Britannia",
     "day": 3,
     "geo": "Royal Yacht Britannia, Leith",
-    "photo": "photos/wp-hmy-britannia.jpg"
+    "photo": "photos/wp-hmy-britannia.jpg",
+    "blurb": "Former royal yacht, now moored as a museum at Leith"
    }
   ],
   "tags_all": "#Edinburgh #Scotland #VisitScotland #UKTravel #EdinburghCastle #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
@@ -2687,13 +2695,15 @@
     "name": "Fushimi Inari",
     "day": 1,
     "geo": "Fushimi Inari Taisha",
-    "photo": "photos/wp-fushimi-inari-taisha.jpg"
+    "photo": "photos/wp-fushimi-inari-taisha.jpg",
+    "blurb": "Shrine famous for its trails of thousands of red torii gates"
    },
    {
     "name": "Kiyomizu-dera",
     "day": 1,
     "geo": "Kiyomizu-dera",
-    "photo": "photos/wp-kiyomizu-dera.jpg"
+    "photo": "photos/wp-kiyomizu-dera.jpg",
+    "blurb": "Hillside temple with a wooden stage, a UNESCO site"
    },
    {
     "name": "Yasaka Pagoda",
@@ -2705,19 +2715,22 @@
     "name": "Gion",
     "day": 1,
     "geo": "Hanamikoji, Kyoto",
-    "photo": "photos/wp-gion.jpg"
+    "photo": "photos/wp-gion.jpg",
+    "blurb": "Historic geisha district of wooden teahouses"
    },
    {
     "name": "Kinkaku-ji",
     "day": 2,
     "geo": "Kinkaku-ji",
-    "photo": "photos/wp-kinkaku-ji.jpg"
+    "photo": "photos/wp-kinkaku-ji.jpg",
+    "blurb": "Golden Pavilion covered in gold leaf above a pond"
    },
    {
     "name": "Nijō Castle",
     "day": 2,
     "geo": "Nijo Castle, Kyoto",
-    "photo": "photos/wp-nij-castle.jpg"
+    "photo": "photos/wp-nij-castle.jpg",
+    "blurb": "Shogun's castle known for its 'nightingale' floors"
    },
    {
     "name": "Nishiki Market",
@@ -2741,7 +2754,8 @@
     "name": "Ginkaku-ji",
     "day": 4,
     "geo": "Ginkaku-ji",
-    "photo": "photos/wp-ginkaku-ji.jpg"
+    "photo": "photos/wp-ginkaku-ji.jpg",
+    "blurb": "Silver Pavilion with a raked sand garden, start of the Philosopher's Path"
    },
    {
     "name": "Heian Shrine",
@@ -5722,5 +5736,313 @@
    }
   ],
   "tags_all": "#Miami #MiamiBeach #Florida #ArtDeco #USA #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "krakow",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "royal",
+  "flag": "🇵🇱",
+  "title": [
+   "Kraków In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Old Town, Wawel & Salt Mine",
+  "hero": "photos/main-square-krak-w.jpg",
+  "days": [
+   {
+    "t": "Old Town",
+    "s": "Main Square · St Mary's Basilica · Cloth Hall · Collegium Maius · Barbican"
+   },
+   {
+    "t": "Wawel & Kazimierz",
+    "s": "Wawel Castle · Wawel Cathedral · Kazimierz · Schindler's Factory"
+   },
+   {
+    "t": "Salt Mine",
+    "s": "Day trip to the Wieliczka Salt Mine"
+   }
+  ],
+  "tips": [
+   "<b>Book ahead:</b> Wieliczka and Schindler's Factory sell timed tickets",
+   "<b>Listen:</b> the hejnał trumpet call sounds from St Mary's every hour",
+   "<b>Walk:</b> the Planty park ring circles the whole Old Town",
+   "<b>Evening:</b> Kazimierz is the liveliest area for food and cafés"
+  ],
+  "caption": "Kraków in 3 days 🇵🇱 Tourist map of Poland's royal old capital\n\nDay 1 – Old Town: the Main Market Square, St Mary's Basilica, the Cloth Hall, Collegium Maius, the Barbican and a walk around the Planty park\nDay 2 – Wawel & Kazimierz: Wawel Royal Castle and Cathedral, the historic Jewish quarter of Kazimierz and Oskar Schindler's Enamel Factory museum\nDay 3 – Salt Mine: a day trip to the underground chapels of the Wieliczka Salt Mine\n\nDid you know? Kraków's Historic Centre and the Wieliczka Salt Mine were both on the very first UNESCO World Heritage list in 1978. Every hour a trumpeter plays the hejnał from St Mary's tower, breaking off mid-melody.\n\nTip: book timed tickets for Wieliczka and Schindler's Factory ahead, especially in summer.\n\nSave this map for your Poland trip 🏰",
+  "tags": "#Krakow #Poland #VisitKrakow #Wawel #Europe",
+  "stops": [
+   {
+    "name": "Main Market Square",
+    "day": 1,
+    "geo": "Rynek Główny, Kraków",
+    "photo": "photos/main-square-krak-w.jpg",
+    "blurb": "Vast medieval square at the heart of the Old Town"
+   },
+   {
+    "name": "St Mary's Basilica",
+    "day": 1,
+    "geo": "St. Mary's Basilica, Kraków",
+    "photo": "photos/st-mary-s-basilica-krak-w.jpg",
+    "blurb": "Brick Gothic church with a carved wooden altarpiece by Veit Stoss"
+   },
+   {
+    "name": "Cloth Hall",
+    "day": 1,
+    "geo": "Sukiennice, Kraków",
+    "photo": "photos/krak-w-cloth-hall.jpg",
+    "blurb": "Renaissance trading hall in the middle of the Main Square"
+   },
+   {
+    "name": "Collegium Maius",
+    "day": 1,
+    "geo": "Collegium Maius, Kraków",
+    "photo": "photos/collegium-maius.jpg",
+    "blurb": "Oldest building of the Jagiellonian University, founded 1364"
+   },
+   {
+    "name": "Barbican",
+    "day": 1,
+    "geo": "Barbakan, Kraków",
+    "photo": "photos/krak-w-barbican.jpg",
+    "blurb": "Round brick gateway, part of the old city fortifications"
+   },
+   {
+    "name": "Planty Park",
+    "day": 1,
+    "geo": "Planty, Kraków",
+    "photo": "photos/planty-park.jpg",
+    "blurb": "Green ring of gardens where the medieval walls once stood"
+   },
+   {
+    "name": "Wawel Castle",
+    "day": 2,
+    "geo": "Wawel Castle, Kraków",
+    "photo": "photos/wawel-castle.jpg",
+    "blurb": "Royal castle of the Polish kings above the Vistula river"
+   },
+   {
+    "name": "Wawel Cathedral",
+    "day": 2,
+    "geo": "Wawel Cathedral",
+    "photo": "photos/wawel-cathedral.jpg",
+    "blurb": "Coronation and burial church of Polish monarchs"
+   },
+   {
+    "name": "Kazimierz",
+    "day": 2,
+    "geo": "Kazimierz, Kraków",
+    "photo": null
+   },
+   {
+    "name": "Schindler's Factory",
+    "day": 2,
+    "geo": "Schindler's Factory, Kraków",
+    "photo": "photos/oskar-schindler-s-enamel-factory.jpg",
+    "blurb": "Museum of Kraków under occupation in the Second World War"
+   },
+   {
+    "name": "Wieliczka Salt Mine",
+    "day": 3,
+    "geo": "Wieliczka Salt Mine",
+    "photo": "photos/wieliczka-salt-mine.jpg",
+    "blurb": "Centuries-old salt mine with chapels carved from rock salt"
+   }
+  ],
+  "tags_all": "#Krakow #Poland #VisitKrakow #Wawel #Europe #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "cambridge",
+  "region": "UK",
+  "kind": "city",
+  "theme": "classic",
+  "flag": "🇬🇧",
+  "title": [
+   "Cambridge In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Colleges, Punts & the River Cam",
+  "hero": "photos/the-backs.jpg",
+  "days": [
+   {
+    "t": "Colleges",
+    "s": "King's College Chapel · Trinity College · Bridge of Sighs · Kettle's Yard"
+   },
+   {
+    "t": "River & Museums",
+    "s": "Punting on the Backs · Mathematical Bridge · Fitzwilliam Museum"
+   },
+   {
+    "t": "Gardens & Meadows",
+    "s": "Botanic Garden · walk or punt to Grantchester"
+   }
+  ],
+  "tips": [
+   "<b>Punting:</b> take a chauffeured punt along the Backs, or hire your own",
+   "<b>Colleges:</b> many charge entry and close during exam term, check ahead",
+   "<b>Evensong:</b> hear the choir at King's College Chapel",
+   "<b>Bikes:</b> the city is flat and very bike-friendly"
+  ],
+  "caption": "Cambridge in 3 days 🇬🇧 Tourist map of England's historic university city\n\nDay 1 – Colleges: King's College Chapel, Trinity College, the Bridge of Sighs at St John's and the Kettle's Yard art house\nDay 2 – River & museums: punting along the Backs, the Mathematical Bridge at Queens' College and the Fitzwilliam Museum\nDay 3 – Gardens & meadows: the University Botanic Garden, then a riverside walk or punt to Grantchester\n\nDid you know? The University of Cambridge was founded in 1209. King's College Chapel was begun in 1446 under Henry VI, and its fan-vaulted ceiling is one of the largest of its kind in the world.\n\nTip: go punting early in the morning to have the river almost to yourself.\n\nSave this map for your England trip 🚣",
+  "tags": "#Cambridge #England #VisitCambridge #Punting #UKTravel",
+  "stops": [
+   {
+    "name": "King's College Chapel",
+    "day": 1,
+    "geo": "King's College Chapel, Cambridge",
+    "photo": "photos/king-s-college-chapel-cambridge.jpg",
+    "blurb": "Late Gothic chapel with a soaring fan-vaulted ceiling"
+   },
+   {
+    "name": "Trinity College",
+    "day": 1,
+    "geo": "Trinity College, Cambridge",
+    "photo": "photos/trinity-college-cambridge.jpg",
+    "blurb": "College founded by Henry VIII in 1546, with a huge Great Court"
+   },
+   {
+    "name": "Bridge of Sighs",
+    "day": 1,
+    "geo": "Bridge of Sighs, Cambridge",
+    "photo": "photos/bridge-of-sighs-cambridge.jpg",
+    "blurb": "Covered Gothic Revival bridge at St John's College, built 1831"
+   },
+   {
+    "name": "Kettle's Yard",
+    "day": 1,
+    "geo": "Kettle's Yard",
+    "photo": "photos/kettle-s-yard.jpg",
+    "blurb": "House and gallery of modern art created by Jim Ede"
+   },
+   {
+    "name": "The Backs",
+    "day": 2,
+    "geo": "The Backs, Cambridge",
+    "photo": "photos/the-backs.jpg",
+    "blurb": "Riverside lawns behind the colleges, best seen from a punt"
+   },
+   {
+    "name": "Mathematical Bridge",
+    "day": 2,
+    "geo": "Mathematical Bridge, Cambridge",
+    "photo": "photos/mathematical-bridge.jpg",
+    "blurb": "Wooden footbridge at Queens' College over the River Cam"
+   },
+   {
+    "name": "Fitzwilliam Museum",
+    "day": 2,
+    "geo": "Fitzwilliam Museum",
+    "photo": null
+   },
+   {
+    "name": "Botanic Garden",
+    "day": 3,
+    "geo": "Cambridge University Botanic Garden",
+    "photo": null
+   }
+  ],
+  "tags_all": "#Cambridge #England #VisitCambridge #Punting #UKTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "nice",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "ocean",
+  "flag": "🇫🇷",
+  "title": [
+   "Nice In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Old Town, Promenade & Riviera Art",
+  "hero": "photos/promenade-des-anglais.jpg",
+  "days": [
+   {
+    "t": "Old Town & Castle Hill",
+    "s": "Cours Saleya · Nice Cathedral · Castle Hill · Port Lympia"
+   },
+   {
+    "t": "Promenade & Centre",
+    "s": "Place Masséna · Promenade des Anglais · St Nicholas Cathedral"
+   },
+   {
+    "t": "Cimiez Art Hill",
+    "s": "Chagall Museum · Matisse Museum · Cimiez Monastery"
+   }
+  ],
+  "tips": [
+   "<b>Views:</b> climb Castle Hill for the view over the Baie des Anges",
+   "<b>Market:</b> visit Cours Saleya in the morning for flowers and produce",
+   "<b>Beach:</b> the beaches are pebbly, so pack water shoes",
+   "<b>Day trips:</b> trains run along the coast to Villefranche, Monaco and Menton"
+  ],
+  "caption": "Nice in 3 days 🇫🇷 Tourist map of the French Riviera's seaside capital\n\nDay 1 – Old Town & Castle Hill: the Cours Saleya market, Nice Cathedral in Vieux Nice, the climb up Castle Hill and Port Lympia\nDay 2 – Promenade & centre: Place Masséna, a long walk along the Promenade des Anglais and the onion domes of St Nicholas Orthodox Cathedral\nDay 3 – Cimiez: the Marc Chagall National Museum, the Matisse Museum and the gardens of Cimiez Monastery\n\nDid you know? Nice was added to the UNESCO World Heritage list in 2021 as the \"Winter Resort Town of the Riviera\". Henri Matisse spent much of his life in Nice and is buried in Cimiez.\n\nTip: go up Castle Hill late in the afternoon for golden light over the bay.\n\nSave this map for your French Riviera trip 🌊",
+  "tags": "#Nice #France #FrenchRiviera #CoteDAzur #VisitNice",
+  "stops": [
+   {
+    "name": "Cours Saleya",
+    "day": 1,
+    "geo": "Cours Saleya, Nice",
+    "photo": null
+   },
+   {
+    "name": "Nice Cathedral",
+    "day": 1,
+    "geo": "Cathédrale Sainte-Réparate, Nice",
+    "photo": "photos/nice-cathedral.jpg",
+    "blurb": "Baroque cathedral of Sainte-Réparate in the old town"
+   },
+   {
+    "name": "Castle Hill",
+    "day": 1,
+    "geo": "Colline du Château, Nice",
+    "photo": null
+   },
+   {
+    "name": "Port Lympia",
+    "day": 1,
+    "geo": "Port Lympia, Nice",
+    "photo": null
+   },
+   {
+    "name": "Place Masséna",
+    "day": 2,
+    "geo": "Place Masséna, Nice",
+    "photo": "photos/place-mass-na.jpg",
+    "blurb": "Grand red-ochre square linking the old town and the new"
+   },
+   {
+    "name": "Promenade des Anglais",
+    "day": 2,
+    "geo": "Promenade des Anglais, Nice",
+    "photo": "photos/promenade-des-anglais.jpg",
+    "blurb": "Famous seafront promenade curving along the Baie des Anges"
+   },
+   {
+    "name": "St Nicholas Cathedral",
+    "day": 2,
+    "geo": "Cathédrale Saint-Nicolas, Nice",
+    "photo": null
+   },
+   {
+    "name": "Chagall Museum",
+    "day": 3,
+    "geo": "Musée Marc Chagall, Nice",
+    "photo": null
+   },
+   {
+    "name": "Matisse Museum",
+    "day": 3,
+    "geo": "Matisse Museum, Nice",
+    "photo": "photos/mus-e-matisse-nice.jpg",
+    "blurb": "Works by Henri Matisse in a red Genoese-style villa"
+   },
+   {
+    "name": "Cimiez Monastery",
+    "day": 3,
+    "geo": "Monastère de Cimiez",
+    "photo": null
+   }
+  ],
+  "tags_all": "#Nice #France #FrenchRiviera #CoteDAzur #VisitNice #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  }
 ]

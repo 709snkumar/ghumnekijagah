@@ -14,19 +14,22 @@
     "name": "Colosseum",
     "geo": "Colosseum, Rome",
     "day": 1,
-    "photo": "photos/eu-rome-colosseum.jpg"
+    "photo": "photos/eu-rome-colosseum.jpg",
+    "blurb": "Flavian amphitheatre completed in 80 AD, ancient Rome's icon"
    },
    {
     "name": "Roman Forum",
     "geo": "Roman Forum, Rome",
     "day": 1,
-    "photo": "photos/eu-roman-forum.jpg"
+    "photo": "photos/eu-roman-forum.jpg",
+    "blurb": "Ruins of temples and halls at the centre of ancient Rome"
    },
    {
     "name": "St. Peter's Basilica",
     "geo": "St. Peter's Basilica, Vatican",
     "day": 2,
-    "photo": "photos/eu-vatican-st-peter.jpg"
+    "photo": "photos/eu-vatican-st-peter.jpg",
+    "blurb": "Vast Renaissance church with Michelangelo's dome"
    },
    {
     "name": "Vatican Museums",
@@ -39,31 +42,36 @@
     "name": "Castel Sant'Angelo",
     "geo": "Castel Sant'Angelo, Rome",
     "day": 2,
-    "photo": "photos/eu-castel-sant-angelo.jpg"
+    "photo": "photos/eu-castel-sant-angelo.jpg",
+    "blurb": "Hadrian's mausoleum, later a papal fortress on the Tiber"
    },
    {
     "name": "Pantheon",
     "geo": "Pantheon, Rome",
     "day": 3,
-    "photo": "photos/eu-pantheon-rome.jpg"
+    "photo": "photos/eu-pantheon-rome.jpg",
+    "blurb": "Roman temple with the famous open oculus in its dome"
    },
    {
     "name": "Piazza Navona",
     "geo": "Piazza Navona, Rome",
     "day": 3,
-    "photo": "photos/eu-navona-square.jpg"
+    "photo": "photos/eu-navona-square.jpg",
+    "blurb": "Baroque square with Bernini's Fountain of the Four Rivers"
    },
    {
     "name": "Trevi Fountain",
     "geo": "Trevi Fountain, Rome",
     "day": 3,
-    "photo": "photos/eu-trevi-fountain.jpg"
+    "photo": "photos/eu-trevi-fountain.jpg",
+    "blurb": "Baroque fountain where visitors toss a coin to return"
    },
    {
     "name": "Spanish Steps",
     "geo": "Spanish Steps, Rome",
     "day": 3,
-    "photo": "photos/eu-spanish-steps.jpg"
+    "photo": "photos/eu-spanish-steps.jpg",
+    "blurb": "135 steps climbing to the Trinità dei Monti church"
    },
    {
     "name": "Borghese Gallery",
@@ -76,7 +84,8 @@
     "name": "Trastevere",
     "geo": "Piazza di Santa Maria in Trastevere, Rome",
     "day": 4,
-    "photo": "photos/eu-trastevere.jpg"
+    "photo": "photos/eu-trastevere.jpg",
+    "blurb": "Cobbled lanes and trattorias across the Tiber"
    }
   ],
   "days": [
@@ -272,7 +281,8 @@
     "name": "Eiffel Tower",
     "geo": "Eiffel Tower, Paris",
     "day": 1,
-    "photo": "photos/eu-eiffel-tower.jpg"
+    "photo": "photos/eu-eiffel-tower.jpg",
+    "blurb": "Iron tower built for the 1889 World's Fair"
    },
    {
     "name": "Trocadéro",
@@ -285,13 +295,15 @@
     "name": "Arc de Triomphe",
     "geo": "Arc de Triomphe, Paris",
     "day": 1,
-    "photo": "photos/eu-arc-de-triomphe.jpg"
+    "photo": "photos/eu-arc-de-triomphe.jpg",
+    "blurb": "Napoleon's triumphal arch at the top of the Champs-Élysées"
    },
    {
     "name": "The Louvre",
     "geo": "Louvre Museum, Paris",
     "day": 2,
-    "photo": "photos/eu-louvre-museum.jpg"
+    "photo": "photos/eu-louvre-museum.jpg",
+    "blurb": "World-famous art museum, home of the Mona Lisa"
    },
    {
     "name": "Tuileries",
@@ -304,31 +316,36 @@
     "name": "Musée d'Orsay",
     "geo": "Musée d'Orsay, Paris",
     "day": 2,
-    "photo": "photos/eu-orsay-museum.jpg"
+    "photo": "photos/eu-orsay-museum.jpg",
+    "blurb": "Impressionist masterpieces in a former railway station"
    },
    {
     "name": "Notre-Dame",
     "geo": "Notre-Dame de Paris",
     "day": 3,
-    "photo": "photos/eu-notre-dame-paris.jpg"
+    "photo": "photos/eu-notre-dame-paris.jpg",
+    "blurb": "Gothic cathedral on the Île de la Cité, reopened in 2024"
    },
    {
     "name": "Sainte-Chapelle",
     "geo": "Sainte-Chapelle, Paris",
     "day": 3,
-    "photo": "photos/eu-sainte-chapelle.jpg"
+    "photo": "photos/eu-sainte-chapelle.jpg",
+    "blurb": "13th-century royal chapel with soaring stained glass"
    },
    {
     "name": "Luxembourg Gardens",
     "geo": "Jardin du Luxembourg, Paris",
     "day": 3,
-    "photo": "photos/eu-luxembourg-garden.jpg"
+    "photo": "photos/eu-luxembourg-garden.jpg",
+    "blurb": "Formal gardens and fountains by the Luxembourg Palace"
    },
    {
     "name": "Sacré-Cœur",
     "geo": "Sacré-Cœur, Paris",
     "day": 4,
-    "photo": "photos/eu-sacre-coeur.jpg"
+    "photo": "photos/eu-sacre-coeur.jpg",
+    "blurb": "White-domed basilica on top of the hill of Montmartre"
    },
    {
     "name": "Moulin Rouge",
@@ -341,7 +358,8 @@
     "name": "Opéra Garnier",
     "geo": "Palais Garnier, Paris",
     "day": 4,
-    "photo": "photos/eu-opera-garnier.jpg"
+    "photo": "photos/eu-opera-garnier.jpg",
+    "blurb": "Opulent 19th-century opera house of Napoleon III's Paris"
    }
   ],
   "days": [
@@ -6044,5 +6062,327 @@
    }
   ],
   "tags_all": "#Nice #France #FrenchRiviera #CoteDAzur #VisitNice #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "granada",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "sunset",
+  "flag": "🇪🇸",
+  "title": [
+   "Granada In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Alhambra, Albaicín & Sacromonte",
+  "hero": "photos/alhambra.jpg",
+  "days": [
+   {
+    "t": "Alhambra",
+    "s": "Alhambra · Nasrid Palaces · Palace of Charles V · Generalife"
+   },
+   {
+    "t": "City Centre",
+    "s": "Granada Cathedral · Royal Chapel · Corral del Carbón · La Cartuja"
+   },
+   {
+    "t": "Albaicín & Sacromonte",
+    "s": "El Bañuelo · Albaicín lanes · Mirador de San Nicolás · Sacromonte caves"
+   }
+  ],
+  "tips": [
+   "<b>Book ahead:</b> Alhambra tickets are timed and often sell out",
+   "<b>Sunset:</b> watch the Alhambra glow from Mirador de San Nicolás",
+   "<b>Walk:</b> the Albaicín is steep, so wear comfortable shoes",
+   "<b>Evening:</b> Sacromonte is known for flamenco in cave venues"
+  ],
+  "caption": "Granada in 3 days 🇪🇸 Tourist map of Andalusia's Moorish jewel\n\nDay 1 – Alhambra: the Nasrid Palaces, the Alcazaba fortress, the Renaissance Palace of Charles V and the Generalife gardens\nDay 2 – City Centre: Granada Cathedral, the Royal Chapel where Ferdinand and Isabella are buried, the old Corral del Carbón and the Cartuja monastery\nDay 3 – Albaicín & Sacromonte: the 11th-century El Bañuelo baths, the whitewashed lanes of the Albaicín, the Mirador de San Nicolás and the cave houses of Sacromonte\n\nDid you know? The Alhambra, the Generalife and the Albaicín are together a UNESCO World Heritage Site. Granada was the last Moorish kingdom in Spain, until 1492.\n\nTip: book your timed Alhambra ticket well ahead, especially in spring and summer.\n\nSave this map for your Spain trip 🏰",
+  "tags": "#Granada #Spain #Alhambra #Andalusia #Europe",
+  "stops": [
+   {
+    "name": "Alhambra",
+    "day": 1,
+    "geo": "Alhambra, Granada",
+    "photo": "photos/alhambra.jpg",
+    "blurb": "Moorish palace-fortress of the Nasrid sultans, a UNESCO site"
+   },
+   {
+    "name": "Palace of Charles V",
+    "day": 1,
+    "geo": "Palacio de Carlos V, Granada",
+    "photo": "photos/palace-of-charles-v.jpg",
+    "blurb": "Renaissance palace with a round courtyard inside the Alhambra"
+   },
+   {
+    "name": "Generalife",
+    "day": 1,
+    "geo": "Generalife, Granada",
+    "photo": "photos/generalife.jpg",
+    "blurb": "Summer palace of the sultans with water gardens"
+   },
+   {
+    "name": "Granada Cathedral",
+    "day": 2,
+    "geo": "Catedral de Granada",
+    "photo": "photos/granada-cathedral.jpg",
+    "blurb": "Grand Renaissance cathedral in the heart of the old city"
+   },
+   {
+    "name": "Royal Chapel",
+    "day": 2,
+    "geo": "Capilla Real, Granada",
+    "photo": "photos/royal-chapel-of-granada.jpg",
+    "blurb": "Gothic chapel where Ferdinand and Isabella are buried"
+   },
+   {
+    "name": "Corral del Carbón",
+    "day": 2,
+    "geo": "Corral del Carbón, Granada",
+    "photo": "photos/corral-del-carb-n.jpg",
+    "blurb": "14th-century Moorish inn for merchants, Granada's oldest"
+   },
+   {
+    "name": "La Cartuja",
+    "day": 2,
+    "geo": "Monasterio de la Cartuja, Granada",
+    "photo": null
+   },
+   {
+    "name": "El Bañuelo",
+    "day": 3,
+    "geo": "El Bañuelo, Granada",
+    "photo": "photos/el-ba-uelo.jpg",
+    "blurb": "11th-century Arab bathhouse with star-shaped skylights"
+   },
+   {
+    "name": "Albaicín",
+    "day": 3,
+    "geo": "Albaicín, Granada",
+    "photo": "photos/albaic-n.jpg",
+    "blurb": "Old Moorish quarter of white houses facing the Alhambra"
+   },
+   {
+    "name": "Mirador de San Nicolás",
+    "day": 3,
+    "geo": "Mirador de San Nicolás, Granada",
+    "photo": null
+   },
+   {
+    "name": "Sacromonte",
+    "day": 3,
+    "geo": "Sacromonte, Granada",
+    "photo": "photos/sacromonte.jpg",
+    "blurb": "Hillside of cave homes known for flamenco"
+   }
+  ],
+  "tags_all": "#Granada #Spain #Alhambra #Andalusia #Europe #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "nikko",
+  "region": "Japan",
+  "kind": "city",
+  "theme": "forest",
+  "flag": "🇯🇵",
+  "title": [
+   "Nikko In",
+   "2 Days"
+  ],
+  "ribbon": "Tourist Map · Shrines, Waterfalls & Lake Chuzenji",
+  "hero": "photos/nikk-t-sh-g.jpg",
+  "days": [
+   {
+    "t": "Shrines & Temples",
+    "s": "Shinkyo Bridge · Toshogu · Futarasan Shrine · Rinnoji · Kanmangafuchi Abyss"
+   },
+   {
+    "t": "Okunikko",
+    "s": "Kegon Falls · Lake Chuzenji · Ryuzu Falls · Senjogahara Marsh"
+   }
+  ],
+  "tips": [
+   "<b>Getting there:</b> Nikko is a day trip or overnight from Tokyo by train",
+   "<b>Go early:</b> Toshogu gets busy by mid-morning",
+   "<b>Autumn:</b> the leaves around Lake Chuzenji are famous in October",
+   "<b>Bus:</b> the Irohazaka road climbs to the lake with 48 hairpin bends"
+  ],
+  "caption": "Nikko in 2 days 🇯🇵 Tourist map of Japan's shrine town in the mountains\n\nDay 1 – Shrines & Temples: the red Shinkyo Bridge, the richly carved Nikko Toshogu, Futarasan Shrine, Rinnoji temple and the stone Jizo statues of Kanmangafuchi Abyss\nDay 2 – Okunikko: up the Irohazaka road to Kegon Falls, Lake Chuzenji, Ryuzu Falls and a walk across the Senjogahara marshland\n\nDid you know? The Shrines and Temples of Nikko are a UNESCO World Heritage Site. Toshogu is the mausoleum of Tokugawa Ieyasu, founder of the Tokugawa shogunate, and home of the famous 'see no evil, hear no evil, speak no evil' monkeys.\n\nTip: start at Toshogu early in the morning before the tour groups arrive.\n\nSave this map for your Japan trip ⛩️",
+  "tags": "#Nikko #Japan #VisitJapan #Toshogu #Tochigi",
+  "stops": [
+   {
+    "name": "Shinkyo Bridge",
+    "day": 1,
+    "geo": "Shinkyo Bridge, Nikko",
+    "photo": null
+   },
+   {
+    "name": "Nikko Toshogu",
+    "day": 1,
+    "geo": "日光東照宮",
+    "photo": "photos/nikk-t-sh-g.jpg",
+    "blurb": "Lavishly carved shrine and mausoleum of Tokugawa Ieyasu"
+   },
+   {
+    "name": "Futarasan Shrine",
+    "day": 1,
+    "geo": "Futarasan Shrine, Nikko",
+    "photo": "photos/futarasan-shrine.jpg",
+    "blurb": "Ancient shrine to the sacred mountains of Nikko"
+   },
+   {
+    "name": "Rinnoji",
+    "day": 1,
+    "geo": "日光山輪王寺",
+    "photo": "photos/rinn-ji.jpg",
+    "blurb": "Buddhist temple founded in the 8th century by the monk Shodo"
+   },
+   {
+    "name": "Kanmangafuchi Abyss",
+    "day": 1,
+    "geo": "Kanmangafuchi Abyss",
+    "photo": null
+   },
+   {
+    "name": "Kegon Falls",
+    "day": 2,
+    "geo": "Kegon Falls",
+    "photo": "photos/kegon-falls.jpg",
+    "blurb": "97 m waterfall fed by Lake Chuzenji"
+   },
+   {
+    "name": "Lake Chuzenji",
+    "day": 2,
+    "geo": "Lake Chuzenji",
+    "photo": "photos/lake-ch-zenji.jpg",
+    "blurb": "Mountain lake at the foot of the volcano Mount Nantai"
+   },
+   {
+    "name": "Ryuzu Falls",
+    "day": 2,
+    "geo": "Ryuzu Falls",
+    "photo": "photos/ry-zu-falls.jpg",
+    "blurb": "Cascade splitting around a rock like a dragon's head"
+   },
+   {
+    "name": "Senjogahara",
+    "day": 2,
+    "geo": "Senjogahara",
+    "photo": "photos/senj-gahara.jpg",
+    "blurb": "High marshland plateau with boardwalk trails"
+   }
+  ],
+  "tags_all": "#Nikko #Japan #VisitJapan #Toshogu #Tochigi #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "liverpool",
+  "region": "UK",
+  "kind": "city",
+  "theme": "ocean",
+  "flag": "🇬🇧",
+  "title": [
+   "Liverpool In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Waterfront, Beatles & Cathedrals",
+  "hero": "photos/royal-albert-dock-liverpool.jpg",
+  "days": [
+   {
+    "t": "Waterfront",
+    "s": "Royal Albert Dock · Beatles Story · Maritime Museum · Museum of Liverpool · Liver Building"
+   },
+   {
+    "t": "City Centre",
+    "s": "Cavern Club · St George's Hall · Walker Art Gallery · two cathedrals"
+   },
+   {
+    "t": "Football",
+    "s": "Stadium tour at Anfield"
+   }
+  ],
+  "tips": [
+   "<b>Walk:</b> the waterfront, the Cavern Quarter and the centre are close together",
+   "<b>Free:</b> many of the city's national museums have free entry",
+   "<b>Ferry:</b> take the Mersey Ferry for views of the Three Graces",
+   "<b>Book ahead:</b> Anfield stadium tours on non-match days"
+  ],
+  "caption": "Liverpool in 3 days 🇬🇧 Tourist map of the Beatles' home city\n\nDay 1 – Waterfront: the Royal Albert Dock, The Beatles Story, the Merseyside Maritime Museum, the Museum of Liverpool and the Royal Liver Building\nDay 2 – City Centre: the Cavern Club on Mathew Street, St George's Hall, the Walker Art Gallery, Liverpool Cathedral and the Metropolitan Cathedral\nDay 3 – Football: a stadium tour at Anfield\n\nDid you know? The Royal Albert Dock opened in 1846 and has the largest group of Grade I listed buildings in England. Liverpool Cathedral is one of the largest cathedrals in the world.\n\nTip: hop on the Mersey Ferry for the classic view of the waterfront.\n\nSave this map for your UK trip 🎸",
+  "tags": "#Liverpool #England #UK #TheBeatles #VisitLiverpool",
+  "stops": [
+   {
+    "name": "Royal Albert Dock",
+    "day": 1,
+    "geo": "Royal Albert Dock, Liverpool",
+    "photo": "photos/royal-albert-dock-liverpool.jpg",
+    "blurb": "Victorian dock warehouses, now museums, shops and cafés"
+   },
+   {
+    "name": "The Beatles Story",
+    "day": 1,
+    "geo": "The Beatles Story, Liverpool",
+    "photo": "photos/the-beatles-story.jpg",
+    "blurb": "Museum telling the story of the Beatles"
+   },
+   {
+    "name": "Maritime Museum",
+    "day": 1,
+    "geo": "Merseyside Maritime Museum",
+    "photo": "photos/merseyside-maritime-museum.jpg",
+    "blurb": "The story of Liverpool's port, ships and seafarers"
+   },
+   {
+    "name": "Museum of Liverpool",
+    "day": 1,
+    "geo": "Museum of Liverpool",
+    "photo": "photos/museum-of-liverpool.jpg",
+    "blurb": "Modern museum of the city's history at Mann Island"
+   },
+   {
+    "name": "Royal Liver Building",
+    "day": 1,
+    "geo": "Royal Liver Building",
+    "photo": "photos/royal-liver-building.jpg",
+    "blurb": "Clock tower topped by the city's famous Liver Birds"
+   },
+   {
+    "name": "Cavern Club",
+    "day": 2,
+    "geo": "Cavern Club, Liverpool",
+    "photo": null
+   },
+   {
+    "name": "St George's Hall",
+    "day": 2,
+    "geo": "St George's Hall, Liverpool",
+    "photo": "photos/st-george-s-hall-liverpool.jpg",
+    "blurb": "Neoclassical concert hall and law courts from 1854"
+   },
+   {
+    "name": "Walker Art Gallery",
+    "day": 2,
+    "geo": "Walker Art Gallery, Liverpool",
+    "photo": "photos/walker-art-gallery.jpg",
+    "blurb": "Art gallery with works from the Middle Ages to today"
+   },
+   {
+    "name": "Metropolitan Cathedral",
+    "day": 2,
+    "geo": "Liverpool Metropolitan Cathedral",
+    "photo": "photos/liverpool-metropolitan-cathedral.jpg",
+    "blurb": "Circular modern Catholic cathedral with a crown-like tower"
+   },
+   {
+    "name": "Liverpool Cathedral",
+    "day": 2,
+    "geo": "Liverpool Cathedral",
+    "photo": "photos/liverpool-cathedral.jpg",
+    "blurb": "Vast Anglican cathedral, the largest in Britain"
+   },
+   {
+    "name": "Anfield",
+    "day": 3,
+    "geo": "Anfield, Liverpool",
+    "photo": "photos/anfield.jpg",
+    "blurb": "Home stadium of Liverpool Football Club"
+   }
+  ],
+  "tags_all": "#Liverpool #England #UK #TheBeatles #VisitLiverpool #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  }
 ]

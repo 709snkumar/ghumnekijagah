@@ -535,5 +535,61 @@
   "id": "venice",
   "theme": "royal",
   "style": "spokes"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2026-12-08T00:00:00+05:30",
+  "id": "granada",
+  "theme": "sunset",
+  "style": "places"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2026-12-08T03:00:00+05:30",
+  "id": "liverpool",
+  "theme": "ocean",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2026-12-08T06:00:00+05:30",
+  "id": "nikko",
+  "theme": "forest",
+  "style": "map"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2026-12-08T09:00:00+05:30",
+  "id": "copenhagen",
+  "theme": "royal",
+  "style": "places"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2026-12-08T12:00:00+05:30",
+  "id": "japan",
+  "theme": "sakura",
+  "style": "map"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2026-12-08T15:00:00+05:30",
+  "id": "lisbon",
+  "theme": "classic",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2026-12-08T18:00:00+05:30",
+  "id": "kanazawa",
+  "theme": "royal",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "2026-12-08T21:00:00+05:30",
+  "id": "london",
+  "theme": "ocean",
+  "style": "spokes"
  }
 ]

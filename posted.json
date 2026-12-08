@@ -591,5 +591,61 @@
   "id": "london",
   "theme": "ocean",
   "style": "spokes"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "2026-12-09T00:00:00+05:30",
+  "id": "hakone",
+  "theme": "forest",
+  "style": "places"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "2026-12-09T03:00:00+05:30",
+  "id": "losangeles",
+  "theme": "sunset",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "2026-12-09T06:00:00+05:30",
+  "id": "milan",
+  "theme": "royal",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "2026-12-09T09:00:00+05:30",
+  "id": "philadelphia",
+  "theme": "ocean",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "2026-12-09T12:00:00+05:30",
+  "id": "munich",
+  "theme": "sunset",
+  "style": "near"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "2026-12-09T15:00:00+05:30",
+  "id": "california",
+  "theme": "ocean",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "2026-12-09T18:00:00+05:30",
+  "id": "prague",
+  "theme": "classic",
+  "style": "map"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "2026-12-09T21:00:00+05:30",
+  "id": "england",
+  "theme": "royal",
+  "style": "map"
  }
 ]

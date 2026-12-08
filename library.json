@@ -2000,13 +2000,15 @@
     "name": "Old Town Square",
     "day": 1,
     "geo": "Old Town Square, Prague",
-    "photo": "photos/wp-old-town-square.jpg"
+    "photo": "photos/wp-old-town-square.jpg",
+    "blurb": "Medieval square ringed by Gothic and baroque buildings"
    },
    {
     "name": "Astronomical Clock",
     "day": 1,
     "geo": "Prague astronomical clock",
-    "photo": "photos/wp-prague-astronomical-clock.jpg"
+    "photo": "photos/wp-prague-astronomical-clock.jpg",
+    "blurb": "Medieval clock from 1410 with hourly moving apostles"
    },
    {
     "name": "Wenceslas Square",
@@ -2018,19 +2020,22 @@
     "name": "Charles Bridge",
     "day": 2,
     "geo": "Charles Bridge, Prague",
-    "photo": "photos/wp-charles-bridge.jpg"
+    "photo": "photos/wp-charles-bridge.jpg",
+    "blurb": "14th-century stone bridge lined with baroque statues"
    },
    {
     "name": "Prague Castle",
     "day": 2,
     "geo": "Prague Castle",
-    "photo": "photos/wp-prague-castle.jpg"
+    "photo": "photos/wp-prague-castle.jpg",
+    "blurb": "Vast castle complex, seat of Czech kings and presidents"
    },
    {
     "name": "St. Vitus Cathedral",
     "day": 2,
     "geo": "St. Vitus Cathedral, Prague",
-    "photo": "photos/wp-st-vitus-cathedral.jpg"
+    "photo": "photos/wp-st-vitus-cathedral.jpg",
+    "blurb": "Gothic cathedral inside the Prague Castle grounds"
    },
    {
     "name": "Lennon Wall",
@@ -2042,19 +2047,22 @@
     "name": "Petřín Tower",
     "day": 3,
     "geo": "Petřín Lookout Tower",
-    "photo": "photos/wp-pet-n-lookout-tower.jpg"
+    "photo": "photos/wp-pet-n-lookout-tower.jpg",
+    "blurb": "Lookout tower from 1891 that resembles the Eiffel Tower"
    },
    {
     "name": "Dancing House",
     "day": 3,
     "geo": "Dancing House, Prague",
-    "photo": "photos/wp-dancing-house.jpg"
+    "photo": "photos/wp-dancing-house.jpg",
+    "blurb": "Curvy modern building by Frank Gehry and Vlado Milunić"
    },
    {
     "name": "Vyšehrad",
     "day": 3,
     "geo": "Vyšehrad, Prague",
-    "photo": "photos/wp-vy-ehrad.jpg"
+    "photo": "photos/wp-vy-ehrad.jpg",
+    "blurb": "Hilltop fortress with a basilica and famous cemetery"
    }
   ],
   "inset": {
@@ -2109,13 +2117,15 @@
     "name": "St. Stephen's Cathedral",
     "day": 1,
     "geo": "Stephansdom, Wien",
-    "photo": "photos/wp-st-stephen-s-cathedral-vienna.jpg"
+    "photo": "photos/wp-st-stephen-s-cathedral-vienna.jpg",
+    "blurb": "Gothic cathedral with a patterned tiled roof"
    },
    {
     "name": "Hofburg",
     "day": 1,
     "geo": "Hofburg, Wien",
-    "photo": "photos/wp-hofburg.jpg"
+    "photo": "photos/wp-hofburg.jpg",
+    "blurb": "Former imperial palace of the Habsburgs"
    },
    {
     "name": "State Opera",
@@ -2139,31 +2149,36 @@
     "name": "Karlskirche",
     "day": 2,
     "geo": "Karlskirche, Wien",
-    "photo": "photos/wp-karlskirche.jpg"
+    "photo": "photos/wp-karlskirche.jpg",
+    "blurb": "Baroque church with a great dome and two columns"
    },
    {
     "name": "Belvedere",
     "day": 2,
     "geo": "Oberes Belvedere, Wien",
-    "photo": "photos/wp-belvedere-vienna.jpg"
+    "photo": "photos/wp-belvedere-vienna.jpg",
+    "blurb": "Baroque palaces with gardens and Klimt's The Kiss"
    },
    {
     "name": "Schönbrunn Palace",
     "day": 3,
     "geo": "Schloss Schönbrunn, Wien",
-    "photo": "photos/wp-sch-nbrunn-palace.jpg"
+    "photo": "photos/wp-sch-nbrunn-palace.jpg",
+    "blurb": "Habsburg summer palace and gardens, a UNESCO site"
    },
    {
     "name": "Hundertwasserhaus",
     "day": 3,
     "geo": "Hundertwasserhaus, Wien",
-    "photo": "photos/wp-hundertwasserhaus.jpg"
+    "photo": "photos/wp-hundertwasserhaus.jpg",
+    "blurb": "Colourful, wavy apartment block by Hundertwasser"
    },
    {
     "name": "Prater Ferris Wheel",
     "day": 3,
     "geo": "Wiener Riesenrad",
-    "photo": "photos/wp-wiener-riesenrad.jpg"
+    "photo": "photos/wp-wiener-riesenrad.jpg",
+    "blurb": "Giant Ferris wheel in the Prater park, built in 1897"
    }
   ],
   "tags_all": "#Vienna #Wien #Austria #VisitVienna #EuropeTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
@@ -6384,5 +6399,345 @@
    }
   ],
   "tags_all": "#Liverpool #England #UK #TheBeatles #VisitLiverpool #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "milan",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "royal",
+  "flag": "🇮🇹",
+  "title": [
+   "Milan In",
+   "4 Days"
+  ],
+  "ribbon": "Tourist Map · Duomo, Da Vinci & the Navigli",
+  "hero": "photos/milan-cathedral.jpg",
+  "days": [
+   {
+    "t": "Duomo & Centre",
+    "s": "Duomo · Galleria Vittorio Emanuele II · La Scala · Pinacoteca di Brera"
+   },
+   {
+    "t": "Castle & Last Supper",
+    "s": "Sforza Castle · Arco della Pace · Santa Maria delle Grazie · Sant'Ambrogio"
+   },
+   {
+    "t": "Navigli & Modern Milan",
+    "s": "Columns of San Lorenzo · Navigli canals · Bosco Verticale"
+   },
+   {
+    "t": "Day Trip: Lake Como",
+    "s": "Lakeside towns and boat rides, about 1 h by train"
+   }
+  ],
+  "tips": [
+   "<b>Book ahead:</b> Last Supper tickets sell out weeks in advance",
+   "<b>Rooftop:</b> walk the Duomo's terraces for views over the spires",
+   "<b>Aperitivo:</b> evening drinks with snacks along the Navigli",
+   "<b>Metro:</b> the centre and most sights are linked by the M1–M3 lines"
+  ],
+  "caption": "Milan in 4 days 🇮🇹 Tourist map of Italy's city of art, fashion and design\n\nDay 1 – Duomo & Centre: the Gothic Duomo and its rooftop terraces, the glass-roofed Galleria Vittorio Emanuele II, the La Scala opera house and the Pinacoteca di Brera\nDay 2 – Castle & Last Supper: Sforza Castle, Sempione Park and the Arco della Pace, Leonardo da Vinci's Last Supper at Santa Maria delle Grazie, and the Basilica of Sant'Ambrogio\nDay 3 – Navigli & Modern Milan: the Roman Columns of San Lorenzo, an aperitivo by the Navigli canals, and the plant-covered Bosco Verticale towers\nDay 4 – Day trip to Lake Como, about an hour by train\n\nDid you know? Work on Milan Cathedral began in 1386 and took nearly six centuries to complete. The Last Supper and its church, Santa Maria delle Grazie, are a UNESCO World Heritage Site.\n\nTip: book Last Supper tickets as early as you can – visits are timed and limited.\n\nSave this map for your Italy trip 🍝",
+  "tags": "#Milan #Milano #Italy #VisitItaly #DuomoDiMilano",
+  "inset": {
+   "box": [
+    20,
+    470,
+    230,
+    720
+   ],
+   "name": "Lake Como",
+   "sub": "Day 4 · about 1 h by train",
+   "photo": "photos/lake-como.jpg"
+  },
+  "stops": [
+   {
+    "name": "Duomo di Milano",
+    "day": 1,
+    "geo": "Duomo di Milano",
+    "photo": "photos/milan-cathedral.jpg",
+    "blurb": "Gothic cathedral begun in 1386, with walkable rooftop terraces"
+   },
+   {
+    "name": "Galleria Vittorio Emanuele II",
+    "day": 1,
+    "geo": "Galleria Vittorio Emanuele II",
+    "photo": "photos/galleria-vittorio-emanuele-ii.jpg",
+    "blurb": "Glass-domed 19th-century shopping arcade beside the Duomo"
+   },
+   {
+    "name": "La Scala",
+    "day": 1,
+    "geo": "Teatro alla Scala",
+    "photo": null
+   },
+   {
+    "name": "Pinacoteca di Brera",
+    "day": 1,
+    "geo": "Pinacoteca di Brera",
+    "photo": "photos/pinacoteca-di-brera.jpg",
+    "blurb": "Major art gallery in the Brera palace and its arcaded courtyard"
+   },
+   {
+    "name": "Sforza Castle",
+    "day": 2,
+    "geo": "Castello Sforzesco",
+    "photo": null
+   },
+   {
+    "name": "Arco della Pace",
+    "day": 2,
+    "geo": "Arco della Pace, Milano",
+    "photo": null
+   },
+   {
+    "name": "The Last Supper",
+    "day": 2,
+    "geo": "Santa Maria delle Grazie, Milano",
+    "photo": "photos/santa-maria-delle-grazie-milan.jpg",
+    "blurb": "Church holding Leonardo da Vinci's Last Supper, a UNESCO site"
+   },
+   {
+    "name": "Sant'Ambrogio",
+    "day": 2,
+    "geo": "Basilica di Sant'Ambrogio, Milano",
+    "photo": "photos/basilica-of-sant-ambrogio.jpg",
+    "blurb": "Romanesque basilica founded by Saint Ambrose in the 4th century"
+   },
+   {
+    "name": "Columns of San Lorenzo",
+    "day": 3,
+    "geo": "Colonne di San Lorenzo, Milano",
+    "photo": "photos/columns-of-san-lorenzo.jpg",
+    "blurb": "Row of Roman columns in front of the Basilica of San Lorenzo"
+   },
+   {
+    "name": "Navigli",
+    "day": 3,
+    "geo": "Darsena, Milano",
+    "photo": "photos/navigli.jpg",
+    "blurb": "Historic canals lined with bars, cafés and evening aperitivo"
+   },
+   {
+    "name": "Bosco Verticale",
+    "day": 3,
+    "geo": "Bosco Verticale",
+    "photo": "photos/bosco-verticale.jpg",
+    "blurb": "Twin residential towers covered in trees and plants"
+   }
+  ],
+  "tags_all": "#Milan #Milano #Italy #VisitItaly #DuomoDiMilano #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "losangeles",
+  "region": "USA",
+  "kind": "city",
+  "theme": "sunset",
+  "flag": "🇺🇸",
+  "title": [
+   "Los Angeles In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Hollywood, Museums & Beaches",
+  "hero": "photos/griffith-observatory.jpg",
+  "days": [
+   {
+    "t": "Hollywood",
+    "s": "Walk of Fame · TCL Chinese Theatre · Hollywood Sign · Griffith Observatory"
+   },
+   {
+    "t": "Downtown & Museum Row",
+    "s": "Walt Disney Concert Hall · The Broad · Grand Central Market · LACMA · La Brea Tar Pits"
+   },
+   {
+    "t": "Westside & Beaches",
+    "s": "Getty Center · Santa Monica Pier · Venice Beach"
+   }
+  ],
+  "tips": [
+   "<b>Getting around:</b> sights are spread out, so plan a car or rideshare",
+   "<b>Traffic:</b> group sights by area and avoid rush hour",
+   "<b>Sunset:</b> Griffith Observatory has great views over the city",
+   "<b>Book ahead:</b> free timed tickets for The Broad go fast"
+  ],
+  "caption": "Los Angeles in 3 days 🇺🇸 Tourist map of the City of Angels\n\nDay 1 – Hollywood: the stars of the Hollywood Walk of Fame, the TCL Chinese Theatre, views of the Hollywood Sign, and sunset at Griffith Observatory\nDay 2 – Downtown & Museum Row: Frank Gehry's Walt Disney Concert Hall, The Broad, lunch at Grand Central Market, then LACMA and the La Brea Tar Pits\nDay 3 – Westside & Beaches: art and gardens at the Getty Center, then Santa Monica Pier and the boardwalk at Venice Beach\n\nDid you know? The Hollywood Sign went up in 1923 and first read 'Hollywoodland'. Ice Age fossils, including mammoths and sabre-toothed cats, are still dug up at the La Brea Tar Pits.\n\nTip: group your sights by neighbourhood – LA is big and traffic is slow.\n\nSave this map for your California trip 🌴",
+  "tags": "#LosAngeles #LA #California #USA #Hollywood",
+  "stops": [
+   {
+    "name": "Walk of Fame",
+    "day": 1,
+    "geo": "Hollywood Walk of Fame",
+    "photo": null
+   },
+   {
+    "name": "TCL Chinese Theatre",
+    "day": 1,
+    "geo": "TCL Chinese Theatre",
+    "photo": "photos/tcl-chinese-theatre.jpg",
+    "blurb": "1927 movie palace with stars' handprints in the forecourt"
+   },
+   {
+    "name": "Hollywood Sign",
+    "day": 1,
+    "geo": "Hollywood Sign",
+    "photo": "photos/hollywood-sign.jpg",
+    "blurb": "Famous hillside sign on Mount Lee, first put up in 1923"
+   },
+   {
+    "name": "Griffith Observatory",
+    "day": 1,
+    "geo": "Griffith Observatory",
+    "photo": "photos/griffith-observatory.jpg",
+    "blurb": "1935 observatory with views over LA and the Hollywood Sign"
+   },
+   {
+    "name": "Walt Disney Concert Hall",
+    "day": 2,
+    "geo": "Walt Disney Concert Hall",
+    "photo": "photos/walt-disney-concert-hall.jpg",
+    "blurb": "Frank Gehry's steel-clad home of the LA Philharmonic"
+   },
+   {
+    "name": "The Broad",
+    "day": 2,
+    "geo": "The Broad, Los Angeles",
+    "photo": "photos/the-broad.jpg",
+    "blurb": "Contemporary art museum with a honeycomb-like facade"
+   },
+   {
+    "name": "Grand Central Market",
+    "day": 2,
+    "geo": "Grand Central Market, Los Angeles",
+    "photo": null
+   },
+   {
+    "name": "LACMA",
+    "day": 2,
+    "geo": "Los Angeles County Museum of Art",
+    "photo": "photos/los-angeles-county-museum-of-art.jpg",
+    "blurb": "One of the largest art museums in the western US"
+   },
+   {
+    "name": "La Brea Tar Pits",
+    "day": 2,
+    "geo": "La Brea Tar Pits",
+    "photo": "photos/la-brea-tar-pits.jpg",
+    "blurb": "Natural asphalt pits rich in Ice Age fossils"
+   },
+   {
+    "name": "Getty Center",
+    "day": 3,
+    "geo": "Getty Center, Los Angeles",
+    "photo": "photos/getty-center.jpg",
+    "blurb": "Hilltop art museum and gardens designed by Richard Meier"
+   },
+   {
+    "name": "Santa Monica Pier",
+    "day": 3,
+    "geo": "Santa Monica Pier",
+    "photo": "photos/santa-monica-pier.jpg",
+    "blurb": "Historic pier with an amusement park over the Pacific"
+   },
+   {
+    "name": "Venice Beach",
+    "day": 3,
+    "geo": "Venice Beach, Los Angeles",
+    "photo": null
+   }
+  ],
+  "tags_all": "#LosAngeles #LA #California #USA #Hollywood #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "hakone",
+  "region": "Japan",
+  "kind": "city",
+  "theme": "forest",
+  "flag": "🇯🇵",
+  "title": [
+   "Hakone In",
+   "2 Days"
+  ],
+  "ribbon": "Tourist Map · Hot Springs, Art & Lake Ashi",
+  "hero": "photos/hakone-shrine.jpg",
+  "days": [
+   {
+    "t": "Hot Springs & Art",
+    "s": "Hakone-Yumoto · Hakone Open-Air Museum · Gora Park · Pola Museum of Art"
+   },
+   {
+    "t": "Owakudani & Lake Ashi",
+    "s": "Hakone Ropeway · Owakudani · Lake Ashi cruise · Hakone Shrine · Hakone Checkpoint"
+   }
+  ],
+  "tips": [
+   "<b>Getting there:</b> Hakone is an easy trip from Tokyo by train",
+   "<b>Pass:</b> a Hakone Freepass covers the trains, ropeway, boats and buses",
+   "<b>Mt Fuji:</b> views from Lake Ashi are best on clear mornings",
+   "<b>Onsen:</b> stay a night in a ryokan with a hot-spring bath"
+  ],
+  "caption": "Hakone in 2 days 🇯🇵 Tourist map of the hot-spring mountains near Tokyo\n\nDay 1 – Hot Springs & Art: arrive at Hakone-Yumoto, then the Hakone Open-Air Museum, Gora Park and the Pola Museum of Art\nDay 2 – Owakudani & Lake Ashi: ride the Hakone Ropeway over the volcanic valley of Owakudani, cruise across Lake Ashi, then visit Hakone Shrine and the Hakone Checkpoint on the old Tokaido road\n\nDid you know? Hakone is part of Fuji-Hakone-Izu National Park. At Owakudani, eggs boiled in the hot springs turn black from the sulphur – the famous kuro-tamago.\n\nTip: start early on day 2 for the best chance of seeing Mt Fuji over the lake.\n\nSave this map for your Japan trip ♨️",
+  "tags": "#Hakone #Japan #VisitJapan #LakeAshi #Onsen",
+  "stops": [
+   {
+    "name": "Hakone-Yumoto",
+    "day": 1,
+    "geo": "Hakone-Yumoto Station",
+    "photo": null
+   },
+   {
+    "name": "Open-Air Museum",
+    "day": 1,
+    "geo": "Hakone Open-Air Museum",
+    "photo": "photos/hakone-open-air-museum.jpg",
+    "blurb": "Sculpture park in the mountains, opened in 1969"
+   },
+   {
+    "name": "Gora Park",
+    "day": 1,
+    "geo": "Gora Park, Hakone",
+    "photo": "photos/gora-park.jpg",
+    "blurb": "French-style hillside garden with a fountain and greenhouses"
+   },
+   {
+    "name": "Pola Museum of Art",
+    "day": 1,
+    "geo": "Pola Museum of Art",
+    "photo": "photos/pola-museum-of-art.jpg",
+    "blurb": "Glass-and-steel art museum hidden in the forest"
+   },
+   {
+    "name": "Hakone Ropeway",
+    "day": 2,
+    "geo": "早雲山駅",
+    "photo": "photos/hakone-ropeway.jpg",
+    "blurb": "Cable car gliding over the steaming Owakudani valley"
+   },
+   {
+    "name": "Owakudani",
+    "day": 2,
+    "geo": "Owakudani",
+    "photo": "photos/wakudani.jpg",
+    "blurb": "Volcanic valley of sulphur vents, famous for black eggs"
+   },
+   {
+    "name": "Lake Ashi",
+    "day": 2,
+    "geo": "Lake Ashi",
+    "photo": null
+   },
+   {
+    "name": "Hakone Shrine",
+    "day": 2,
+    "geo": "Hakone Shrine",
+    "photo": "photos/hakone-shrine.jpg",
+    "blurb": "Forest shrine with a famous red torii gate in the lake"
+   },
+   {
+    "name": "Hakone Checkpoint",
+    "day": 2,
+    "geo": "Hakone Sekisho",
+    "photo": null
+   }
+  ],
+  "tags_all": "#Hakone #Japan #VisitJapan #LakeAshi #Onsen #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  }
 ]

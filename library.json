@@ -412,7 +412,8 @@
     "name": "Times Square",
     "geo": "Times Square, Manhattan",
     "day": 1,
-    "photo": "photos/us-169.jpg"
+    "photo": "photos/us-169.jpg",
+    "blurb": "Neon-lit crossroads of Broadway's theatre district"
    },
    {
     "name": "Top of the Rock",
@@ -432,31 +433,36 @@
     "name": "Empire State Building",
     "geo": "Empire State Building",
     "day": 1,
-    "photo": "photos/us-046.jpg"
+    "photo": "photos/us-046.jpg",
+    "blurb": "Art Deco skyscraper from 1931 with open-air decks"
    },
    {
     "name": "Statue of Liberty",
     "geo": "Statue of Liberty, New York",
     "day": 2,
-    "photo": "photos/us-192.jpg"
+    "photo": "photos/us-192.jpg",
+    "blurb": "Copper statue on Liberty Island, a gift from France in 1886"
    },
    {
     "name": "One World Trade Center",
     "geo": "One World Trade Center",
     "day": 2,
-    "photo": "photos/us-115.jpg"
+    "photo": "photos/us-115.jpg",
+    "blurb": "Tallest building in the Western Hemisphere, with an observatory"
    },
    {
     "name": "Brooklyn Bridge",
     "geo": "Brooklyn Bridge",
     "day": 2,
-    "photo": "photos/us-221.jpg"
+    "photo": "photos/us-221.jpg",
+    "blurb": "Stone-towered suspension bridge opened in 1883"
    },
    {
     "name": "Central Park",
     "geo": "Bethesda Terrace, Central Park",
     "day": 3,
-    "photo": "photos/us-central-park.jpg"
+    "photo": "photos/us-central-park.jpg",
+    "blurb": "843-acre park in the heart of Manhattan"
    },
    {
     "name": "The Met",
@@ -476,13 +482,15 @@
     "name": "Flatiron Building",
     "geo": "Flatiron Building",
     "day": 4,
-    "photo": "photos/us-160.jpg"
+    "photo": "photos/us-160.jpg",
+    "blurb": "Triangular 1902 skyscraper at Madison Square"
    },
    {
     "name": "Washington Square",
     "geo": "Washington Square Arch",
     "day": 4,
-    "photo": "photos/us-016.jpg"
+    "photo": "photos/us-016.jpg",
+    "blurb": "Greenwich Village park with a marble arch"
    }
   ],
   "days": [
@@ -1392,25 +1400,29 @@
     "name": "Big Ben",
     "day": 1,
     "geo": "Elizabeth Tower, London",
-    "photo": "photos/wp-big-ben.jpg"
+    "photo": "photos/wp-big-ben.jpg",
+    "blurb": "Clock tower of the Houses of Parliament, finished in 1859"
    },
    {
     "name": "Westminster Abbey",
     "day": 1,
     "geo": "Westminster Abbey",
-    "photo": "photos/wp-westminster-abbey.jpg"
+    "photo": "photos/wp-westminster-abbey.jpg",
+    "blurb": "Gothic abbey where English monarchs are crowned"
    },
    {
     "name": "London Eye",
     "day": 1,
     "geo": "London Eye",
-    "photo": "photos/wp-london-eye.jpg"
+    "photo": "photos/wp-london-eye.jpg",
+    "blurb": "135 m observation wheel on the South Bank of the Thames"
    },
    {
     "name": "Buckingham Palace",
     "day": 1,
     "geo": "Buckingham Palace",
-    "photo": "photos/wp-buckingham-palace.jpg"
+    "photo": "photos/wp-buckingham-palace.jpg",
+    "blurb": "The monarch's London home, with the Changing the Guard"
    },
    {
     "name": "Tower of London",
@@ -1422,19 +1434,22 @@
     "name": "Tower Bridge",
     "day": 2,
     "geo": "Tower Bridge, London",
-    "photo": "photos/wp-tower-bridge.jpg"
+    "photo": "photos/wp-tower-bridge.jpg",
+    "blurb": "Victorian bascule bridge opened in 1894"
    },
    {
     "name": "St Paul's Cathedral",
     "day": 2,
     "geo": "St Paul's Cathedral, London",
-    "photo": "photos/wp-st-paul-s-cathedral.jpg"
+    "photo": "photos/wp-st-paul-s-cathedral.jpg",
+    "blurb": "Christopher Wren's domed cathedral, completed in 1710"
    },
    {
     "name": "British Museum",
     "day": 3,
     "geo": "British Museum",
-    "photo": "photos/wp-british-museum.jpg"
+    "photo": "photos/wp-british-museum.jpg",
+    "blurb": "Free museum with the Rosetta Stone and Parthenon sculptures"
    },
    {
     "name": "Covent Garden",
@@ -6739,5 +6754,314 @@
    }
   ],
   "tags_all": "#Hakone #Japan #VisitJapan #LakeAshi #Onsen #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "valencia",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "sunset",
+  "flag": "🇪🇸",
+  "title": [
+   "Valencia In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Old Town, Turia & Futuristic Architecture",
+  "hero": "photos/valencia-cathedral.jpg",
+  "days": [
+   {
+    "t": "Old Town",
+    "s": "Valencia Cathedral · Plaça de la Mare de Déu · Llotja de la Seda · Mercat Central · Torres de Serranos"
+   },
+   {
+    "t": "Turia & Arts",
+    "s": "Walk the Turia Gardens · City of Arts and Sciences · Oceanogràfic"
+   },
+   {
+    "t": "Zoo, Beach & Lagoon",
+    "s": "Bioparc · Malvarrosa Beach · sunset at La Albufera"
+   }
+  ],
+  "tips": [
+   "<b>Walk or cycle:</b> the Turia Gardens link the old town to the City of Arts and Sciences",
+   "<b>Eat:</b> try paella, a dish from the Valencia region",
+   "<b>Book ahead:</b> Oceanogràfic tickets in busy months",
+   "<b>Day trip:</b> La Albufera is a short bus ride south of the city"
+  ],
+  "inset": {
+   "box": [
+    20,
+    470,
+    230,
+    720
+   ],
+   "name": "La Albufera",
+   "sub": "Day 3 · about 30 min by bus",
+   "photo": "photos/albufera.jpg"
+  },
+  "caption": "Valencia in 3 days 🇪🇸 Tourist map of Spain's sunny city of paella\n\nDay 1 – Old Town: Valencia Cathedral, the Plaça de la Mare de Déu, the Llotja de la Seda (Silk Exchange), the Mercat Central and the Torres de Serranos gate\nDay 2 – Turia & Arts: walk the Turia Gardens to the City of Arts and Sciences and the Oceanogràfic aquarium\nDay 3 – Zoo, Beach & Lagoon: Bioparc, Malvarrosa Beach and sunset over La Albufera lagoon\n\nDid you know? The Llotja de la Seda, a Gothic silk exchange from the late 15th century, is a UNESCO World Heritage Site. The Turia Gardens run for about 9 km along the old bed of the Turia river, which was diverted after a flood in 1957.\n\nTip: rent a bike – the Turia Gardens are a car-free route across the city.\n\nSave this map for your Spain trip 🥘",
+  "tags": "#Valencia #Spain #VisitValencia #Paella #CityOfArtsAndSciences",
+  "stops": [
+   {
+    "name": "Valencia Cathedral",
+    "day": 1,
+    "geo": "Catedral de Valencia",
+    "photo": "photos/valencia-cathedral.jpg",
+    "blurb": "Gothic cathedral that keeps a chalice revered as the Holy Grail"
+   },
+   {
+    "name": "Plaça de la Mare de Déu",
+    "day": 1,
+    "geo": "Plaça de la Mare de Déu, Valencia",
+    "photo": null
+   },
+   {
+    "name": "Llotja de la Seda",
+    "day": 1,
+    "geo": "Llotja de la Seda",
+    "photo": "photos/llotja-de-la-seda.jpg",
+    "blurb": "Late-Gothic silk exchange, a UNESCO World Heritage Site"
+   },
+   {
+    "name": "Mercat Central",
+    "day": 1,
+    "geo": "Mercat Central, Valencia",
+    "photo": null
+   },
+   {
+    "name": "Torres de Serranos",
+    "day": 1,
+    "geo": "Torres de Serranos",
+    "photo": "photos/torres-de-serranos.jpg",
+    "blurb": "14th-century twin-towered gate of the old city walls"
+   },
+   {
+    "name": "Turia Gardens",
+    "day": 2,
+    "geo": "Jardí del Túria",
+    "photo": null
+   },
+   {
+    "name": "City of Arts & Sciences",
+    "day": 2,
+    "geo": "Ciutat de les Arts i les Ciències",
+    "photo": null
+   },
+   {
+    "name": "Oceanogràfic",
+    "day": 2,
+    "geo": "Oceanogràfic",
+    "photo": "photos/l-oceanogr-fic.jpg",
+    "blurb": "One of the largest aquariums in Europe"
+   },
+   {
+    "name": "Bioparc",
+    "day": 3,
+    "geo": "Bioparc València",
+    "photo": "photos/bioparc-valencia.jpg",
+    "blurb": "Zoo with open African habitats and few visible fences"
+   },
+   {
+    "name": "Malvarrosa Beach",
+    "day": 3,
+    "geo": "Platja de la Malvarrosa",
+    "photo": null
+   }
+  ],
+  "tags_all": "#Valencia #Spain #VisitValencia #Paella #CityOfArtsAndSciences #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "nashville",
+  "region": "USA",
+  "kind": "city",
+  "theme": "royal",
+  "flag": "🇺🇸",
+  "title": [
+   "Nashville In",
+   "2 Days"
+  ],
+  "ribbon": "Tourist Map · Music City, Honky-Tonks & the Parthenon",
+  "hero": "photos/lower-broadway.jpg",
+  "days": [
+   {
+    "t": "Music City",
+    "s": "Ryman Auditorium · Lower Broadway honky-tonks · Country Music Hall of Fame · Johnny Cash Museum · Bridgestone Arena"
+   },
+   {
+    "t": "Capitol & Parthenon",
+    "s": "Tennessee State Capitol · Frist Art Museum · the Parthenon in Centennial Park"
+   }
+  ],
+  "tips": [
+   "<b>Live music:</b> many Lower Broadway bars have live bands from midday",
+   "<b>Book ahead:</b> Ryman and Grand Ole Opry shows sell out",
+   "<b>Walk:</b> the downtown music sights are a few blocks apart",
+   "<b>Extra day:</b> see a show at the Grand Ole Opry House, east of downtown"
+  ],
+  "caption": "Nashville in 2 days 🇺🇸 Tourist map of Music City\n\nDay 1 – Music City: the Ryman Auditorium, the honky-tonks of Lower Broadway, the Country Music Hall of Fame and Museum, the Johnny Cash Museum and Bridgestone Arena\nDay 2 – Capitol & Parthenon: the Tennessee State Capitol, the Frist Art Museum and the Parthenon in Centennial Park\n\nDid you know? The Ryman Auditorium opened in 1892 and was home to the Grand Ole Opry radio show from 1943 to 1974. Nashville's Parthenon is a full-scale replica of the Athens original, first built for the Tennessee Centennial Exposition of 1897.\n\nTip: book a show at the Ryman or the Grand Ole Opry before you go.\n\nSave this map for your USA trip 🎸",
+  "tags": "#Nashville #Tennessee #USA #MusicCity #CountryMusic",
+  "stops": [
+   {
+    "name": "Ryman Auditorium",
+    "day": 1,
+    "geo": "Ryman Auditorium",
+    "photo": "photos/ryman-auditorium.jpg",
+    "blurb": "Historic concert hall known as the Mother Church of Country Music"
+   },
+   {
+    "name": "Lower Broadway",
+    "day": 1,
+    "geo": "Broadway, Nashville",
+    "photo": "photos/lower-broadway.jpg",
+    "blurb": "Neon-lit strip of honky-tonks with live music"
+   },
+   {
+    "name": "Country Music Hall of Fame",
+    "day": 1,
+    "geo": "Country Music Hall of Fame and Museum",
+    "photo": null
+   },
+   {
+    "name": "Johnny Cash Museum",
+    "day": 1,
+    "geo": "Johnny Cash Museum, Nashville",
+    "photo": null
+   },
+   {
+    "name": "Bridgestone Arena",
+    "day": 1,
+    "geo": "Bridgestone Arena",
+    "photo": "photos/bridgestone-arena.jpg",
+    "blurb": "Downtown arena, home of the Nashville Predators"
+   },
+   {
+    "name": "Tennessee State Capitol",
+    "day": 2,
+    "geo": "Tennessee State Capitol",
+    "photo": "photos/tennessee-state-capitol.jpg",
+    "blurb": "Greek Revival capitol completed in 1859"
+   },
+   {
+    "name": "Frist Art Museum",
+    "day": 2,
+    "geo": "Frist Art Museum",
+    "photo": null
+   },
+   {
+    "name": "The Parthenon",
+    "day": 2,
+    "geo": "Parthenon, Nashville",
+    "photo": "photos/the-parthenon-nashville.jpg",
+    "blurb": "Full-scale Parthenon replica with a giant Athena statue"
+   }
+  ],
+  "tags_all": "#Nashville #Tennessee #USA #MusicCity #CountryMusic #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "nagasaki",
+  "region": "Japan",
+  "kind": "city",
+  "theme": "ocean",
+  "flag": "🇯🇵",
+  "title": [
+   "Nagasaki In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Peace Park, Churches & Harbour Views",
+  "hero": "photos/mount-inasa.jpg",
+  "days": [
+   {
+    "t": "Peace & Urakami",
+    "s": "Nagasaki Peace Park · Atomic Bomb Museum · Urakami Cathedral"
+   },
+   {
+    "t": "Minamiyamate & Dejima",
+    "s": "Glover Garden · Ōura Church · Dejima · Shinchi Chinatown"
+   },
+   {
+    "t": "Islands & Night View",
+    "s": "Gunkanjima boat tour · Meganebashi · Mount Inasa night view"
+   }
+  ],
+  "tips": [
+   "<b>Tram:</b> Nagasaki's trams reach most of the sights on this map",
+   "<b>Book ahead:</b> Gunkanjima tours can be cancelled in rough seas",
+   "<b>Night view:</b> ride the ropeway up Mount Inasa after dark",
+   "<b>Eat:</b> try champon noodles and castella sponge cake"
+  ],
+  "inset": {
+   "box": [
+    20,
+    470,
+    230,
+    720
+   ],
+   "name": "Gunkanjima",
+   "sub": "Day 3 · boat tours from Nagasaki port",
+   "photo": "photos/hashima-island.jpg"
+  },
+  "caption": "Nagasaki in 3 days 🇯🇵 Tourist map of Japan's historic harbour city\n\nDay 1 – Peace & Urakami: Nagasaki Peace Park, the Atomic Bomb Museum and Urakami Cathedral\nDay 2 – Minamiyamate & Dejima: Glover Garden, Ōura Church, the old Dutch trading post of Dejima and Shinchi Chinatown\nDay 3 – Islands & Night View: a boat tour to Gunkanjima (Hashima Island), the Meganebashi stone bridge and the night view from Mount Inasa\n\nDid you know? Ōura Church, built in 1864, is a National Treasure of Japan and part of a UNESCO World Heritage Site. Dejima was the Dutch trading post in Japan for more than 200 years.\n\nTip: Gunkanjima tours depend on the weather, so keep a spare day if you can.\n\nSave this map for your Japan trip 🕊️",
+  "tags": "#Nagasaki #Japan #VisitJapan #Kyushu #Gunkanjima",
+  "stops": [
+   {
+    "name": "Nagasaki Peace Park",
+    "day": 1,
+    "geo": "Nagasaki Peace Park",
+    "photo": "photos/nagasaki-peace-park.jpg",
+    "blurb": "Park with the Peace Statue, near the 1945 hypocentre"
+   },
+   {
+    "name": "Atomic Bomb Museum",
+    "day": 1,
+    "geo": "Nagasaki Atomic Bomb Museum",
+    "photo": null
+   },
+   {
+    "name": "Urakami Cathedral",
+    "day": 1,
+    "geo": "Urakami Cathedral",
+    "photo": "photos/urakami-cathedral.jpg",
+    "blurb": "Red-brick cathedral rebuilt in 1959 after the bombing"
+   },
+   {
+    "name": "Glover Garden",
+    "day": 2,
+    "geo": "Glover Garden",
+    "photo": null
+   },
+   {
+    "name": "Ōura Church",
+    "day": 2,
+    "geo": "Oura Church",
+    "photo": "photos/ura-church.jpg",
+    "blurb": "Church from 1864, a National Treasure of Japan"
+   },
+   {
+    "name": "Dejima",
+    "day": 2,
+    "geo": "Dejima, Nagasaki",
+    "photo": null
+   },
+   {
+    "name": "Shinchi Chinatown",
+    "day": 2,
+    "geo": "長崎新地中華街",
+    "photo": "photos/nagasaki-shinchi-chinatown.jpg",
+    "blurb": "One of Japan's three main Chinatowns"
+   },
+   {
+    "name": "Meganebashi",
+    "day": 3,
+    "geo": "眼鏡橋, 長崎市",
+    "photo": null
+   },
+   {
+    "name": "Mount Inasa",
+    "day": 3,
+    "geo": "稲佐山",
+    "photo": "photos/mount-inasa.jpg",
+    "blurb": "333 m peak with a ropeway and famous night views"
+   }
+  ],
+  "tags_all": "#Nagasaki #Japan #VisitJapan #Kyushu #Gunkanjima #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  }
 ]

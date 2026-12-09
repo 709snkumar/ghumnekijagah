@@ -647,5 +647,61 @@
   "id": "england",
   "theme": "royal",
   "style": "map"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "2026-12-10T00:00:00+05:30",
+  "id": "nagasaki",
+  "theme": "ocean",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "2026-12-10T03:00:00+05:30",
+  "id": "nashville",
+  "theme": "royal",
+  "style": "map"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "2026-12-10T06:00:00+05:30",
+  "id": "valencia",
+  "theme": "sunset",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "2026-12-10T09:00:00+05:30",
+  "id": "newyork",
+  "theme": "forest",
+  "style": "places"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "2026-12-10T12:00:00+05:30",
+  "id": "barcelona",
+  "theme": "classic",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "2026-12-10T15:00:00+05:30",
+  "id": "sandiego",
+  "theme": "ocean",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "2026-12-10T18:00:00+05:30",
+  "id": "berlin",
+  "theme": "forest",
+  "style": "map"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "2026-12-10T21:00:00+05:30",
+  "id": "sapporo",
+  "theme": "royal",
+  "style": "map"
  }
 ]

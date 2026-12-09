@@ -25,4 +25,4 @@ for t in sys.argv[1:]:
         im = Image.open(io.BytesIO(get(src))).convert('RGB'); im.thumbnail((1280, 1280)); im.save(out, quality=86)
         print('ok', out, im.size)
     except Exception as e: print('FAIL', t, str(e)[:60])
-    time.sleep(2.5)
+    time.sleep(float(os.environ.get("FP_SLEEP","2.5")))

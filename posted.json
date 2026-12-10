@@ -703,5 +703,61 @@
   "id": "sapporo",
   "theme": "royal",
   "style": "map"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "2026-12-11T00:00:00+05:30",
+  "id": "dubrovnik",
+  "theme": "sunset",
+  "style": "places"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "2026-12-11T03:00:00+05:30",
+  "id": "fukuoka",
+  "theme": "sakura",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "2026-12-11T06:00:00+05:30",
+  "id": "sanantonio",
+  "theme": "classic",
+  "style": "map"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "2026-12-11T09:00:00+05:30",
+  "id": "switzerland",
+  "theme": "ocean",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "2026-12-11T12:00:00+05:30",
+  "id": "bath",
+  "theme": "royal",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "2026-12-11T15:00:00+05:30",
+  "id": "dublin",
+  "theme": "classic",
+  "style": "map"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "2026-12-11T18:00:00+05:30",
+  "id": "hiroshima",
+  "theme": "forest",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "2026-12-11T21:00:00+05:30",
+  "id": "madrid",
+  "theme": "ocean",
+  "style": "spokes"
  }
 ]

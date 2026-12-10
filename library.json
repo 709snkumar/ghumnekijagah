@@ -145,13 +145,15 @@
     "name": "Sagrada Família",
     "geo": "Sagrada Família, Barcelona",
     "day": 1,
-    "photo": "photos/eu-sagrada-familia.jpg"
+    "photo": "photos/eu-sagrada-familia.jpg",
+    "blurb": "Gaudí's basilica, under construction since 1882"
    },
    {
     "name": "Casa Batlló",
     "geo": "Casa Batlló, Barcelona",
     "day": 1,
-    "photo": "photos/eu-casa-batllo.jpg"
+    "photo": "photos/eu-casa-batllo.jpg",
+    "blurb": "Gaudí's remodelled house with a dragon-like roof"
    },
    {
     "name": "Casa Milà",
@@ -164,7 +166,8 @@
     "name": "Park Güell",
     "geo": "Park Güell, Barcelona",
     "day": 2,
-    "photo": "photos/eu-park-guell.jpg"
+    "photo": "photos/eu-park-guell.jpg",
+    "blurb": "Gaudí's hillside park with mosaic terraces"
    },
    {
     "name": "Bunkers del Carmel",
@@ -177,13 +180,15 @@
     "name": "Gothic Quarter",
     "geo": "Barcelona Cathedral",
     "day": 3,
-    "photo": "photos/eu-gothic-quarter.jpg"
+    "photo": "photos/eu-gothic-quarter.jpg",
+    "blurb": "Medieval lanes around Barcelona Cathedral"
    },
    {
     "name": "La Rambla & Boqueria",
     "geo": "La Boqueria, Barcelona",
     "day": 3,
-    "photo": "photos/eu-las-ramblas.jpg"
+    "photo": "photos/eu-las-ramblas.jpg",
+    "blurb": "Tree-lined boulevard with the Boqueria food market"
    },
    {
     "name": "Picasso Museum",
@@ -1901,7 +1906,8 @@
     "name": "Rijksmuseum",
     "day": 1,
     "geo": "Rijksmuseum, Amsterdam",
-    "photo": "photos/wp-rijksmuseum.jpg"
+    "photo": "photos/wp-rijksmuseum.jpg",
+    "blurb": "Dutch national museum, home of Rembrandt's Night Watch"
    },
    {
     "name": "Van Gogh Museum",
@@ -1925,7 +1931,8 @@
     "name": "Royal Palace",
     "day": 2,
     "geo": "Royal Palace of Amsterdam",
-    "photo": "photos/wp-royal-palace-of-amsterdam.jpg"
+    "photo": "photos/wp-royal-palace-of-amsterdam.jpg",
+    "blurb": "17th-century former city hall on Dam Square"
    },
    {
     "name": "Canal Ring",
@@ -1949,7 +1956,8 @@
     "name": "NEMO Science Museum",
     "day": 3,
     "geo": "NEMO Science Museum, Amsterdam",
-    "photo": "photos/wp-nemo-museum.jpg"
+    "photo": "photos/wp-nemo-museum.jpg",
+    "blurb": "Hands-on science museum in a ship-shaped building"
    },
    {
     "name": "Albert Cuyp Market",
@@ -7063,5 +7071,327 @@
    }
   ],
   "tags_all": "#Nagasaki #Japan #VisitJapan #Kyushu #Gunkanjima #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "dubrovnik",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "sunset",
+  "flag": "🇭🇷",
+  "title": [
+   "Dubrovnik In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Old Town, City Walls & Lokrum Island",
+  "hero": "photos/dubrovnik.jpg",
+  "days": [
+   {
+    "t": "Old Town",
+    "s": "Pile Gate · Stradun · Sponza Palace · Rector's Palace · Cathedral"
+   },
+   {
+    "t": "Walls & Views",
+    "s": "City walls & Minčeta Tower · Fort Lovrijenac · Cable car to Mount Srđ"
+   },
+   {
+    "t": "Island & Beach",
+    "s": "Boat to Lokrum island · Banje Beach at sunset"
+   }
+  ],
+  "tips": [
+   "<b>Walls:</b> walk them early in the morning, before the heat and crowds",
+   "<b>Lokrum:</b> boats leave from the Old Port, check the last return time",
+   "<b>Shoes:</b> the polished limestone streets can be slippery",
+   "<b>Quiet time:</b> the Old Town is calmer in the early evening"
+  ],
+  "caption": "Dubrovnik in 3 days 🇭🇷 Tourist map of Croatia's walled city on the Adriatic\n\nDay 1 – Old Town: walk in through the Pile Gate, down the Stradun to Sponza Palace, the Rector's Palace and the Cathedral\nDay 2 – Walls & Views: walk the city walls past Minčeta Tower, visit Fort Lovrijenac and ride the cable car up Mount Srđ\nDay 3 – Island & Beach: take a boat to Lokrum island, then end the day at Banje Beach\n\nDid you know? The Old City of Dubrovnik has been a UNESCO World Heritage Site since 1979. Its city walls run for almost 2 km around the old town.\n\nTip: walk the walls early in the morning, when it is cooler and quieter.\n\nSave this map for your Croatia trip 🌊",
+  "tags": "#Dubrovnik #Croatia #VisitCroatia #Adriatic #OldTown",
+  "stops": [
+   {
+    "name": "Pile Gate",
+    "day": 1,
+    "geo": "Pile Gate, Dubrovnik",
+    "photo": null
+   },
+   {
+    "name": "Franciscan Monastery",
+    "day": 1,
+    "geo": "Franciscan Monastery, Dubrovnik",
+    "photo": null
+   },
+   {
+    "name": "Stradun",
+    "day": 1,
+    "geo": "Stradun, Dubrovnik",
+    "photo": "photos/stradun-street.jpg",
+    "blurb": "The Old Town's limestone main street"
+   },
+   {
+    "name": "Sponza Palace",
+    "day": 1,
+    "geo": "Sponza Palace",
+    "photo": "photos/sponza-palace.jpg",
+    "blurb": "16th-century Gothic-Renaissance palace"
+   },
+   {
+    "name": "Rector's Palace",
+    "day": 1,
+    "geo": "Rector's Palace, Dubrovnik",
+    "photo": "photos/rector-s-palace-dubrovnik.jpg",
+    "blurb": "Seat of the old Republic of Ragusa's rector"
+   },
+   {
+    "name": "Dubrovnik Cathedral",
+    "day": 1,
+    "geo": "Dubrovnik Cathedral",
+    "photo": "photos/dubrovnik-cathedral.jpg",
+    "blurb": "Baroque cathedral of the Assumption"
+   },
+   {
+    "name": "Minčeta Tower",
+    "day": 2,
+    "geo": "Minčeta Tower",
+    "photo": "photos/walls-of-dubrovnik.jpg",
+    "blurb": "Round tower at the high point of the city walls"
+   },
+   {
+    "name": "Fort Lovrijenac",
+    "day": 2,
+    "geo": "Fort Lovrijenac",
+    "photo": "photos/lovrijenac.jpg",
+    "blurb": "Fortress on a sea cliff outside the walls"
+   },
+   {
+    "name": "Cable Car to Mount Srđ",
+    "day": 2,
+    "geo": "Dubrovnik Cable Car",
+    "photo": null
+   },
+   {
+    "name": "Banje Beach",
+    "day": 3,
+    "geo": "Banje Beach",
+    "photo": null
+   },
+   {
+    "name": "Lokrum",
+    "day": 3,
+    "geo": "Lokrum",
+    "photo": "photos/lokrum.jpg",
+    "blurb": "Wooded island a short boat ride from the Old Port"
+   }
+  ],
+  "tags_all": "#Dubrovnik #Croatia #VisitCroatia #Adriatic #OldTown #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "sanantonio",
+  "region": "USA",
+  "kind": "city",
+  "theme": "classic",
+  "flag": "🇺🇸",
+  "title": [
+   "San Antonio In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · The Alamo, River Walk & Spanish Missions",
+  "hero": "photos/alamo-mission-in-san-antonio.jpg",
+  "days": [
+   {
+    "t": "Alamo & River Walk",
+    "s": "The Alamo · River Walk · La Villita · Tower of the Americas"
+   },
+   {
+    "t": "Historic Downtown",
+    "s": "San Fernando Cathedral · Spanish Governor's Palace · Market Square"
+   },
+   {
+    "t": "Missions & Pearl",
+    "s": "Mission Concepción · Mission San José · Pearl · Japanese Tea Garden"
+   }
+  ],
+  "tips": [
+   "<b>Alamo:</b> reserve a free timed entry ahead on busy days",
+   "<b>River Walk:</b> a river barge tour is an easy way to see it",
+   "<b>Missions:</b> the Mission Reach trail links them by bike",
+   "<b>Eat:</b> try Tex-Mex at Market Square"
+  ],
+  "caption": "San Antonio in 3 days 🇺🇸 Tourist map of Texas's historic mission city\n\nDay 1 – Alamo & River Walk: The Alamo, a stroll on the River Walk, La Villita and the view from the Tower of the Americas\nDay 2 – Historic Downtown: San Fernando Cathedral, the Spanish Governor's Palace and Market Square\nDay 3 – Missions & Pearl: Mission Concepción and Mission San José, then the Pearl district and the Japanese Tea Garden\n\nDid you know? The Alamo began as Mission San Antonio de Valero in 1718. The San Antonio Missions, including the Alamo, became a UNESCO World Heritage Site in 2015.\n\nTip: the missions are spread out south of downtown, so plan a car, bike or bus for Day 3.\n\nSave this map for your Texas trip 🤠",
+  "tags": "#SanAntonio #Texas #TheAlamo #RiverWalk #USATravel",
+  "stops": [
+   {
+    "name": "The Alamo",
+    "day": 1,
+    "geo": "The Alamo, San Antonio",
+    "photo": "photos/alamo-mission-in-san-antonio.jpg",
+    "blurb": "18th-century mission and Texas's most famous landmark"
+   },
+   {
+    "name": "River Walk",
+    "day": 1,
+    "geo": "San Antonio River Walk, Downtown",
+    "photo": "photos/san-antonio-river-walk.jpg",
+    "blurb": "Tree-lined riverside paths below street level"
+   },
+   {
+    "name": "La Villita",
+    "day": 1,
+    "geo": "La Villita, San Antonio",
+    "photo": "photos/la-villita.jpg",
+    "blurb": "Historic arts village by the river"
+   },
+   {
+    "name": "Tower of the Americas",
+    "day": 1,
+    "geo": "Tower of the Americas",
+    "photo": "photos/tower-of-the-americas.jpg",
+    "blurb": "Observation tower built for HemisFair '68"
+   },
+   {
+    "name": "San Fernando Cathedral",
+    "day": 2,
+    "geo": "San Fernando Cathedral, San Antonio",
+    "photo": null
+   },
+   {
+    "name": "Spanish Governor's Palace",
+    "day": 2,
+    "geo": "Spanish Governor's Palace",
+    "photo": null
+   },
+   {
+    "name": "Market Square",
+    "day": 2,
+    "geo": "Market Square, San Antonio",
+    "photo": null
+   },
+   {
+    "name": "Mission Concepción",
+    "day": 3,
+    "geo": "Mission Concepción",
+    "photo": "photos/mission-concepci-n.jpg",
+    "blurb": "Stone mission church dedicated in 1755"
+   },
+   {
+    "name": "Mission San José",
+    "day": 3,
+    "geo": "Mission San José, San Antonio",
+    "photo": null
+   },
+   {
+    "name": "Pearl",
+    "day": 3,
+    "geo": "Pearl Brewery, San Antonio",
+    "photo": null
+   },
+   {
+    "name": "Japanese Tea Garden",
+    "day": 3,
+    "geo": "Japanese Tea Garden, San Antonio",
+    "photo": null
+   }
+  ],
+  "tags_all": "#SanAntonio #Texas #TheAlamo #RiverWalk #USATravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "fukuoka",
+  "region": "Japan",
+  "kind": "city",
+  "theme": "sakura",
+  "flag": "🇯🇵",
+  "title": [
+   "Fukuoka In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Hakata Shrines, Castle Ruins & Seaside",
+  "hero": "photos/fukuoka.jpg",
+  "days": [
+   {
+    "t": "Hakata",
+    "s": "Kushida Shrine · Canal City Hakata · Nakasu yatai stalls"
+   },
+   {
+    "t": "Castle & Seaside",
+    "s": "Fukuoka Castle ruins · Ohori Park · Fukuoka Tower · Momochi beach"
+   },
+   {
+    "t": "Dazaifu Day Trip",
+    "s": "Dazaifu Tenmangū · back for Tōchō-ji temple"
+   }
+  ],
+  "tips": [
+   "<b>Subway:</b> lines link Hakata, Tenjin and the airport",
+   "<b>Yatai:</b> the riverside food stalls open in the evening",
+   "<b>Dazaifu:</b> an easy train trip from Tenjin",
+   "<b>Eat:</b> try Hakata tonkotsu ramen and mentaiko"
+  ],
+  "inset": {
+   "box": [
+    20,
+    470,
+    230,
+    720
+   ],
+   "name": "Dazaifu Tenmangū",
+   "sub": "Day 3 · train trip from Fukuoka",
+   "photo": "photos/dazaifu-tenmang.jpg"
+  },
+  "caption": "Fukuoka in 3 days 🇯🇵 Tourist map of Kyushu's food-loving harbour city\n\nDay 1 – Hakata: Kushida Shrine, Canal City Hakata and dinner at the Nakasu yatai food stalls\nDay 2 – Castle & Seaside: the ruins of Fukuoka Castle, Ohori Park, Fukuoka Tower and Momochi Seaside Park\nDay 3 – Dazaifu Day Trip: Dazaifu Tenmangū shrine, then Tōchō-ji temple back in Hakata\n\nDid you know? Dazaifu Tenmangū honours Sugawara no Michizane, revered as the god of learning. Fukuoka Tower is 234 m tall.\n\nTip: yatai stalls are small, so go early or be ready to wait for a seat.\n\nSave this map for your Japan trip 🍜",
+  "tags": "#Fukuoka #Japan #VisitJapan #Kyushu #Hakata",
+  "stops": [
+   {
+    "name": "Kushida Shrine",
+    "day": 1,
+    "geo": "Kushida Shrine",
+    "photo": null
+   },
+   {
+    "name": "Canal City Hakata",
+    "day": 1,
+    "geo": "Canal City Hakata",
+    "photo": null
+   },
+   {
+    "name": "Nakasu",
+    "day": 1,
+    "geo": "Nakasu, Fukuoka",
+    "photo": null
+   },
+   {
+    "name": "Fukuoka Castle Ruins",
+    "day": 2,
+    "geo": "Fukuoka Castle",
+    "photo": "photos/fukuoka-castle.jpg",
+    "blurb": "Stone walls and turrets of a castle begun in 1601"
+   },
+   {
+    "name": "Ohori Park",
+    "day": 2,
+    "geo": "Ohori Park",
+    "photo": "photos/hori-park.jpg",
+    "blurb": "Large park around a lake on the old castle moat"
+   },
+   {
+    "name": "Fukuoka Tower",
+    "day": 2,
+    "geo": "Fukuoka Tower",
+    "photo": "photos/fukuoka-tower.jpg",
+    "blurb": "234 m seaside tower with an observation deck"
+   },
+   {
+    "name": "Momochi Seaside Park",
+    "day": 2,
+    "geo": "Momochi Seaside Park",
+    "photo": "photos/fukuoka.jpg",
+    "blurb": "Sandy city beach beside Fukuoka Tower"
+   },
+   {
+    "name": "Tōchō-ji",
+    "day": 3,
+    "geo": "東長寺, 福岡市",
+    "photo": "photos/t-ch-ji.jpg",
+    "blurb": "Temple with a large wooden seated Buddha"
+   }
+  ],
+  "tags_all": "#Fukuoka #Japan #VisitJapan #Kyushu #Hakata #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  }
 ]

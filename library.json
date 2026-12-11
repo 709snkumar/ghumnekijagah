@@ -3224,13 +3224,15 @@
     "name": "Pike Place Market",
     "day": 1,
     "geo": "Pike Place Market, Seattle",
-    "photo": "photos/pike-place-market.jpg"
+    "photo": "photos/pike-place-market.jpg",
+    "blurb": "Public market overlooking Elliott Bay, opened in 1907"
    },
    {
     "name": "Seattle Great Wheel",
     "day": 1,
     "geo": "Seattle Great Wheel",
-    "photo": "photos/seattle-great-wheel.jpg"
+    "photo": "photos/seattle-great-wheel.jpg",
+    "blurb": "Waterfront Ferris wheel on Pier 57"
    },
    {
     "name": "Pioneer Square",
@@ -3242,43 +3244,50 @@
     "name": "Space Needle",
     "day": 2,
     "geo": "Space Needle, Seattle",
-    "photo": "photos/space-needle.jpg"
+    "photo": "photos/space-needle.jpg",
+    "blurb": "184 m tower built for the 1962 World's Fair"
    },
    {
     "name": "Chihuly Garden and Glass",
     "day": 2,
     "geo": "Chihuly Garden and Glass, Seattle",
-    "photo": null
+    "photo": null,
+    "blurb": "Glass-art exhibition beside the Space Needle"
    },
    {
     "name": "MoPOP",
     "day": 2,
     "geo": "Museum of Pop Culture, Seattle",
-    "photo": null
+    "photo": null,
+    "blurb": "Museum of pop culture in a Frank Gehry building"
    },
    {
     "name": "Kerry Park",
     "day": 2,
     "geo": "Kerry Park, Seattle",
-    "photo": null
+    "photo": null,
+    "blurb": "Viewpoint over the skyline and the Space Needle"
    },
    {
     "name": "Ballard Locks",
     "day": 3,
     "geo": "Hiram M. Chittenden Locks, Seattle",
-    "photo": null
+    "photo": "photos/hiram-m-chittenden-locks.jpg",
+    "blurb": "Locks with a fish ladder for migrating salmon"
    },
    {
     "name": "Fremont Troll",
     "day": 3,
     "geo": "Fremont Troll, Seattle",
-    "photo": "photos/fremont-troll.jpg"
+    "photo": "photos/fremont-troll.jpg",
+    "blurb": "Giant concrete troll sculpture under a bridge"
    },
    {
     "name": "Gas Works Park",
     "day": 3,
     "geo": "Gas Works Park, Seattle",
-    "photo": null
+    "photo": "photos/gas-works-park.jpg",
+    "blurb": "Lakeside park around an old gasification plant"
    }
   ],
   "tags_all": "#Seattle #SpaceNeedle #PikePlaceMarket #Washington #USATravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
@@ -3443,25 +3452,29 @@
     "name": "St Mark's Basilica",
     "day": 1,
     "geo": "Basilica di San Marco, Venezia",
-    "photo": "photos/st-mark-s-basilica.jpg"
+    "photo": "photos/st-mark-s-basilica.jpg",
+    "blurb": "Byzantine-style basilica famous for its gold mosaics"
    },
    {
     "name": "Doge's Palace",
     "day": 1,
     "geo": "Palazzo Ducale, Venezia",
-    "photo": "photos/doge-s-palace.jpg"
+    "photo": "photos/doge-s-palace.jpg",
+    "blurb": "Gothic palace that was the seat of Venice's rulers"
    },
    {
     "name": "Teatro La Fenice",
     "day": 1,
     "geo": "Teatro La Fenice, Venezia",
-    "photo": null
+    "photo": "photos/la-fenice.jpg",
+    "blurb": "Famous opera house, rebuilt after a fire in 1996"
    },
    {
     "name": "Rialto Bridge",
     "day": 2,
     "geo": "Ponte di Rialto, Venezia",
-    "photo": "photos/rialto-bridge.jpg"
+    "photo": "photos/rialto-bridge.jpg",
+    "blurb": "Stone bridge over the Grand Canal, finished in 1591"
    },
    {
     "name": "Rialto Market",
@@ -3473,31 +3486,36 @@
     "name": "Ca' d'Oro",
     "day": 2,
     "geo": "Ca' d'Oro, Venezia",
-    "photo": "photos/ca-d-oro.jpg"
+    "photo": "photos/ca-d-oro.jpg",
+    "blurb": "Gothic palace on the Grand Canal, now an art gallery"
    },
    {
     "name": "Accademia",
     "day": 3,
     "geo": "Gallerie dell'Accademia, Venezia",
-    "photo": null
+    "photo": "photos/gallerie-dell-accademia.jpg",
+    "blurb": "Gallery of Venetian paintings from the 14th–18th centuries"
    },
    {
     "name": "Peggy Guggenheim",
     "day": 3,
     "geo": "Peggy Guggenheim Collection, Venezia",
-    "photo": null
+    "photo": null,
+    "blurb": "Modern art collection in a canal-side palazzo"
    },
    {
     "name": "Santa Maria della Salute",
     "day": 3,
     "geo": "Santa Maria della Salute, Venezia",
-    "photo": "photos/santa-maria-della-salute.jpg"
+    "photo": "photos/santa-maria-della-salute.jpg",
+    "blurb": "Domed baroque church at the mouth of the Grand Canal"
    },
    {
     "name": "Ca' Rezzonico",
     "day": 3,
     "geo": "Ca' Rezzonico, Venezia",
-    "photo": null
+    "photo": "photos/ca-rezzonico.jpg",
+    "blurb": "Museum of 18th-century Venice in a Grand Canal palace"
    }
   ],
   "tags_all": "#Venice #Venezia #Italy #GrandCanal #EuropeTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
@@ -7393,5 +7411,381 @@
    }
   ],
   "tags_all": "#Fukuoka #Japan #VisitJapan #Kyushu #Hakata #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "brussels",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "royal",
+  "flag": "🇧🇪",
+  "title": [
+   "Brussels In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Grand-Place, Royal Quarter & the Atomium",
+  "hero": "photos/grand-place.jpg",
+  "days": [
+   {
+    "t": "Old Town",
+    "s": "Grand-Place · Manneken Pis · Galeries Royales Saint-Hubert · St. Michael and St. Gudula Cathedral"
+   },
+   {
+    "t": "Royal Quarter",
+    "s": "Mont des Arts · Magritte Museum · Royal Palace · Parc du Cinquantenaire"
+   },
+   {
+    "t": "Heysel",
+    "s": "Atomium · Mini-Europe"
+   }
+  ],
+  "tips": [
+   "<b>Metro:</b> runs out to Heysel for the Atomium",
+   "<b>Eat:</b> try waffles, fries and Belgian chocolate",
+   "<b>Comics:</b> look for comic-strip murals around the centre",
+   "<b>Day trips:</b> Bruges, Ghent and Antwerp are easy by train"
+  ],
+  "caption": "Brussels in 3 days 🇧🇪 Tourist map of Belgium's capital\n\nDay 1 – Old Town: the Grand-Place, Manneken Pis, the Galeries Royales Saint-Hubert and St. Michael and St. Gudula Cathedral\nDay 2 – Royal Quarter: Mont des Arts, the Magritte Museum, the Royal Palace and Parc du Cinquantenaire\nDay 3 – Heysel: the Atomium and Mini-Europe\n\nDid you know? The Grand-Place is a UNESCO World Heritage Site. The Atomium was built for the 1958 World's Fair, Expo 58.\n\nTip: come back to the Grand-Place after dark, when the guildhalls are lit up.\n\nSave this map for your Belgium trip 🧇",
+  "tags": "#Brussels #Belgium #VisitBrussels #VisitBelgium #Europe",
+  "stops": [
+   {
+    "name": "Grand-Place",
+    "day": 1,
+    "geo": "Grand-Place, Brussels",
+    "photo": "photos/grand-place.jpg",
+    "blurb": "UNESCO-listed square ringed by ornate guildhalls"
+   },
+   {
+    "name": "Manneken Pis",
+    "day": 1,
+    "geo": "Manneken Pis, Brussels",
+    "photo": "photos/manneken-pis.jpg",
+    "blurb": "Small bronze fountain statue, a symbol of the city"
+   },
+   {
+    "name": "Galeries Royales Saint-Hubert",
+    "day": 1,
+    "geo": "Galeries Royales Saint-Hubert",
+    "photo": "photos/galeries-royales-saint-hubert.jpg",
+    "blurb": "Glass-roofed shopping arcades opened in 1847"
+   },
+   {
+    "name": "St. Michael and St. Gudula",
+    "day": 1,
+    "geo": "Cathédrale Saints-Michel-et-Gudule",
+    "photo": "photos/cathedral-of-st-michael-and-st-gudula.jpg",
+    "blurb": "Gothic cathedral with twin towers above the city"
+   },
+   {
+    "name": "Mont des Arts",
+    "day": 2,
+    "geo": "Mont des Arts, Brussels",
+    "photo": "photos/mont-des-arts.jpg",
+    "blurb": "Terraced garden with views over the lower town"
+   },
+   {
+    "name": "Magritte Museum",
+    "day": 2,
+    "geo": "Musée Magritte Museum",
+    "photo": "photos/magritte-museum.jpg",
+    "blurb": "Large collection of René Magritte's surrealist art"
+   },
+   {
+    "name": "Royal Palace",
+    "day": 2,
+    "geo": "Palais Royal, Brussels",
+    "photo": "photos/royal-palace-of-brussels.jpg",
+    "blurb": "Official palace of the King of the Belgians"
+   },
+   {
+    "name": "Parc du Cinquantenaire",
+    "day": 2,
+    "geo": "Parc du Cinquantenaire, Brussels",
+    "photo": "photos/parc-du-cinquantenaire.jpg",
+    "blurb": "Park with a triumphal arch built for Belgium's jubilee"
+   },
+   {
+    "name": "Atomium",
+    "day": 3,
+    "geo": "Atomium",
+    "photo": "photos/atomium.jpg",
+    "blurb": "102 m steel model of an iron crystal, built for Expo 58"
+   },
+   {
+    "name": "Mini-Europe",
+    "day": 3,
+    "geo": "Mini-Europe",
+    "photo": null,
+    "blurb": "Miniature park of famous European landmarks"
+   }
+  ],
+  "nearby": {
+   "center": "Grand-Place, Brussels",
+   "items": [
+    {
+     "name": "Bruges",
+     "geo": "Bruges Markt",
+     "photo": "photos/bruges.jpg",
+     "blurb": "Canal-lined medieval centre, a UNESCO World Heritage Site"
+    },
+    {
+     "name": "Ghent",
+     "geo": "Gravensteen, Ghent",
+     "photo": "photos/ghent.jpg",
+     "blurb": "Medieval Gravensteen castle and canal-side guildhalls"
+    },
+    {
+     "name": "Antwerp",
+     "geo": "Antwerpen-Centraal",
+     "photo": "photos/antwerp.jpg",
+     "blurb": "Port city with a grand station and Rubens's house"
+    },
+    {
+     "name": "Leuven",
+     "geo": "Grote Markt, Leuven",
+     "photo": "photos/leuven.jpg",
+     "blurb": "University town with an ornate Gothic town hall"
+    },
+    {
+     "name": "Mechelen",
+     "geo": "Sint-Romboutskathedraal, Mechelen",
+     "photo": "photos/mechelen.jpg",
+     "blurb": "St. Rumbold's Cathedral tower over a compact old town"
+    },
+    {
+     "name": "Waterloo",
+     "geo": "Butte du Lion",
+     "photo": "photos/lion-s-mound.jpg",
+     "blurb": "Lion's Mound overlooking the 1815 battlefield"
+    },
+    {
+     "name": "Dinant",
+     "geo": "Collégiale Notre-Dame de Dinant",
+     "photo": "photos/dinant.jpg",
+     "blurb": "Riverside town below a cliff-top citadel on the Meuse"
+    },
+    {
+     "name": "Namur",
+     "geo": "Citadelle de Namur",
+     "photo": "photos/citadel-of-namur.jpg",
+     "blurb": "Hilltop citadel where the Sambre meets the Meuse"
+    }
+   ],
+   "tips": [
+    "<b>Trains:</b> Bruges, Ghent and Antwerp have frequent direct trains",
+    "<b>Bruges:</b> arrive early to see the canals before the crowds",
+    "<b>Waterloo:</b> climb the Lion's Mound for a view of the battlefield",
+    "<b>Meuse valley:</b> pair Dinant and Namur on one day"
+   ]
+  },
+  "tags_all": "#Brussels #Belgium #VisitBrussels #VisitBelgium #Europe #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "charleston",
+  "region": "USA",
+  "kind": "city",
+  "theme": "sunset",
+  "flag": "🇺🇸",
+  "title": [
+   "Charleston In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Historic Streets, Fort Sumter & the Lowcountry",
+  "hero": "photos/charleston-south-carolina.jpg",
+  "days": [
+   {
+    "t": "Historic Downtown",
+    "s": "City Market · St. Michael's Church · Waterfront Park · Rainbow Row · The Battery"
+   },
+   {
+    "t": "Harbour",
+    "s": "Fort Sumter by boat · USS Yorktown at Patriots Point · Ravenel Bridge"
+   },
+   {
+    "t": "Lowcountry",
+    "s": "Angel Oak · Folly Beach"
+   }
+  ],
+  "tips": [
+   "<b>Walk:</b> the historic peninsula is compact and best on foot",
+   "<b>Fort Sumter:</b> reached only by tour boat, so book ahead",
+   "<b>Heat:</b> summers are hot and humid, so start early",
+   "<b>Eat:</b> try shrimp and grits and Lowcountry boil"
+  ],
+  "caption": "Charleston in 3 days 🇺🇸 Tourist map of South Carolina's historic harbour city\n\nDay 1 – Historic Downtown: the City Market, St. Michael's Church, Waterfront Park, Rainbow Row and The Battery\nDay 2 – Harbour: a boat to Fort Sumter, the USS Yorktown at Patriots Point and a walk on the Ravenel Bridge\nDay 3 – Lowcountry: the Angel Oak tree and Folly Beach\n\nDid you know? The first shots of the American Civil War were fired at Fort Sumter in April 1861. The USS Yorktown served in World War II and is now a museum ship.\n\nTip: walk the Ravenel Bridge path early in the morning for cooler air and harbour views.\n\nSave this map for your South Carolina trip 🌴",
+  "tags": "#Charleston #SouthCarolina #VisitCharleston #USA #Lowcountry",
+  "stops": [
+   {
+    "name": "City Market",
+    "day": 1,
+    "geo": "Charleston City Market",
+    "photo": null,
+    "blurb": "Historic market halls full of local crafts and food"
+   },
+   {
+    "name": "St. Michael's Church",
+    "day": 1,
+    "geo": "St. Michael's Church, Charleston",
+    "photo": "photos/st-michael-s-episcopal-church-charleston-south-carolina.jpg",
+    "blurb": "Church completed in 1761, with a tall white steeple"
+   },
+   {
+    "name": "Waterfront Park",
+    "day": 1,
+    "geo": "Waterfront Park, Charleston",
+    "photo": "photos/waterfront-park-charleston.jpg",
+    "blurb": "Harbour-side park with the Pineapple Fountain"
+   },
+   {
+    "name": "Rainbow Row",
+    "day": 1,
+    "geo": "Rainbow Row, Charleston",
+    "photo": null,
+    "blurb": "Row of pastel-painted Georgian houses on East Bay Street"
+   },
+   {
+    "name": "The Battery",
+    "day": 1,
+    "geo": "White Point Garden, Charleston",
+    "photo": "photos/charleston-south-carolina.jpg",
+    "blurb": "Seawall promenade lined with grand historic homes"
+   },
+   {
+    "name": "Fort Sumter",
+    "day": 2,
+    "geo": "Fort Sumter",
+    "photo": "photos/fort-sumter.jpg",
+    "blurb": "Island fort where the American Civil War began in 1861"
+   },
+   {
+    "name": "USS Yorktown",
+    "day": 2,
+    "geo": "USS Yorktown, Mount Pleasant",
+    "photo": "photos/uss-yorktown-cv-10.jpg",
+    "blurb": "World War II aircraft carrier, now a museum ship"
+   },
+   {
+    "name": "Ravenel Bridge",
+    "day": 2,
+    "geo": "Arthur Ravenel Jr. Bridge",
+    "photo": "photos/arthur-ravenel-jr-bridge.jpg",
+    "blurb": "Cable-stayed bridge with a walking and cycling path"
+   },
+   {
+    "name": "Angel Oak",
+    "day": 3,
+    "geo": "Angel Oak, Johns Island",
+    "photo": "photos/angel-oak.jpg",
+    "blurb": "Huge, sprawling live oak estimated to be centuries old"
+   },
+   {
+    "name": "Folly Beach",
+    "day": 3,
+    "geo": "Folly Beach Pier",
+    "photo": "photos/folly-beach-south-carolina.jpg",
+    "blurb": "Laid-back beach town with a long fishing pier"
+   }
+  ],
+  "tags_all": "#Charleston #SouthCarolina #VisitCharleston #USA #Lowcountry #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "kobe",
+  "region": "Japan",
+  "kind": "city",
+  "theme": "ocean",
+  "flag": "🇯🇵",
+  "title": [
+   "Kobe In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Harbour, Chinatown, Mountains & Hot Springs",
+  "hero": "photos/meriken-park.jpg",
+  "days": [
+   {
+    "t": "Kitano & Sannomiya",
+    "s": "Nunobiki Falls · Kitano-chō old foreign houses · Ikuta Shrine · Nankinmachi"
+   },
+   {
+    "t": "Waterfront",
+    "s": "Meriken Park · Kobe Port Tower · Harborland at night"
+   },
+   {
+    "t": "Rokkō & Arima",
+    "s": "Mount Rokkō views · Arima Onsen hot springs"
+   }
+  ],
+  "tips": [
+   "<b>Trains:</b> JR, Hankyu and Hanshin lines link Kobe and Osaka",
+   "<b>Eat:</b> try Kobe beef at least once",
+   "<b>Night view:</b> go up Mount Rokkō around sunset",
+   "<b>Arima:</b> buses and trains run from central Kobe"
+  ],
+  "caption": "Kobe in 3 days 🇯🇵 Tourist map of Japan's harbour city between the mountains and the sea\n\nDay 1 – Kitano & Sannomiya: Nunobiki Falls, the old foreign houses of Kitano-chō, Ikuta Shrine and Nankinmachi Chinatown\nDay 2 – Waterfront: Meriken Park, Kobe Port Tower and Harborland at night\nDay 3 – Rokkō & Arima: views from Mount Rokkō, then the hot springs of Arima Onsen\n\nDid you know? Arima Onsen is one of Japan's oldest hot-spring towns. Kobe Port Tower is 108 m tall.\n\nTip: Nunobiki Falls is a short walk uphill from Shin-Kobe Station.\n\nSave this map for your Japan trip ♨️",
+  "tags": "#Kobe #Japan #VisitJapan #Kansai #Hyogo",
+  "stops": [
+   {
+    "name": "Nunobiki Falls",
+    "day": 1,
+    "geo": "Nunobiki Falls",
+    "photo": "photos/nunobiki-falls.jpg",
+    "blurb": "Waterfalls a short walk from Shin-Kobe Station"
+   },
+   {
+    "name": "Kitano-chō",
+    "day": 1,
+    "geo": "Kitano, Chuo-ku, Kobe",
+    "photo": "photos/kitano-ch.jpg",
+    "blurb": "Hillside district of Western-style houses from the Meiji era"
+   },
+   {
+    "name": "Ikuta Shrine",
+    "day": 1,
+    "geo": "Ikuta Shrine",
+    "photo": "photos/ikuta-shrine.jpg",
+    "blurb": "One of Japan's oldest Shinto shrines, in central Kobe"
+   },
+   {
+    "name": "Nankinmachi",
+    "day": 1,
+    "geo": "Nankinmachi, Kobe",
+    "photo": "photos/nankinmachi.jpg",
+    "blurb": "Compact Chinatown packed with street-food stalls"
+   },
+   {
+    "name": "Meriken Park",
+    "day": 2,
+    "geo": "Meriken Park",
+    "photo": "photos/meriken-park.jpg",
+    "blurb": "Waterfront park with an earthquake memorial"
+   },
+   {
+    "name": "Kobe Port Tower",
+    "day": 2,
+    "geo": "神戸ポートタワー",
+    "photo": null,
+    "blurb": "108 m red lattice tower on the harbour, opened in 1963"
+   },
+   {
+    "name": "Harborland",
+    "day": 2,
+    "geo": "Kobe Harborland",
+    "photo": null,
+    "blurb": "Shopping and dining area on the harbour"
+   },
+   {
+    "name": "Mount Rokkō",
+    "day": 3,
+    "geo": "Rokko Garden Terrace",
+    "photo": null,
+    "blurb": "Mountain with wide views over Kobe and Osaka Bay"
+   },
+   {
+    "name": "Arima Onsen",
+    "day": 3,
+    "geo": "Arima Onsen",
+    "photo": "photos/arima-onsen.jpg",
+    "blurb": "One of Japan's oldest hot-spring towns"
+   }
+  ],
+  "tags_all": "#Kobe #Japan #VisitJapan #Kansai #Hyogo #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  }
 ]

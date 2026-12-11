@@ -759,5 +759,61 @@
   "id": "madrid",
   "theme": "ocean",
   "style": "spokes"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "2026-12-12T00:00:00+05:30",
+  "id": "brussels",
+  "theme": "royal",
+  "style": "near"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "2026-12-12T03:00:00+05:30",
+  "id": "charleston",
+  "theme": "sunset",
+  "style": "places"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "2026-12-12T06:00:00+05:30",
+  "id": "kobe",
+  "theme": "ocean",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "2026-12-12T09:00:00+05:30",
+  "id": "oahu",
+  "theme": "forest",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "2026-12-12T12:00:00+05:30",
+  "id": "kyoto",
+  "theme": "sakura",
+  "style": "map"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "2026-12-12T15:00:00+05:30",
+  "id": "rome",
+  "theme": "sunset",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "2026-12-12T18:00:00+05:30",
+  "id": "chicago",
+  "theme": "classic",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "2026-12-12T21:00:00+05:30",
+  "id": "stockholm",
+  "theme": "royal",
+  "style": "map"
  }
 ]

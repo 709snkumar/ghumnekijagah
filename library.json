@@ -3104,67 +3104,78 @@
     "name": "Florence Cathedral",
     "day": 1,
     "geo": "Cattedrale di Santa Maria del Fiore, Firenze",
-    "photo": "photos/eu-florence-duomo.jpg"
+    "photo": "photos/eu-florence-duomo.jpg",
+    "blurb": "Cathedral crowned by Brunelleschi's 15th-century dome"
    },
    {
     "name": "Piazza della Signoria",
     "day": 1,
     "geo": "Piazza della Signoria, Firenze",
-    "photo": "photos/piazza-della-signoria.jpg"
+    "photo": "photos/piazza-della-signoria.jpg",
+    "blurb": "Historic square with the Palazzo Vecchio and statues"
    },
    {
     "name": "Uffizi Gallery",
     "day": 1,
     "geo": "Galleria degli Uffizi, Firenze",
-    "photo": "photos/uffizi.jpg"
+    "photo": "photos/uffizi.jpg",
+    "blurb": "Renaissance art museum with works by Botticelli"
    },
    {
     "name": "Ponte Vecchio",
     "day": 1,
     "geo": "Ponte Vecchio, Firenze",
-    "photo": "photos/ponte-vecchio.jpg"
+    "photo": "photos/ponte-vecchio.jpg",
+    "blurb": "Medieval bridge lined with jewellers' shops"
    },
    {
     "name": "Accademia (David)",
     "day": 2,
     "geo": "Galleria dell'Accademia, Firenze",
-    "photo": null
+    "photo": null,
+    "blurb": "Gallery that holds Michelangelo's statue of David"
    },
    {
     "name": "Medici Chapels",
     "day": 2,
     "geo": "Cappelle Medicee, Firenze",
-    "photo": null
+    "photo": null,
+    "blurb": "Medici family tombs with sculptures by Michelangelo"
    },
    {
     "name": "Mercato Centrale",
     "day": 2,
     "geo": "Mercato Centrale, Firenze",
-    "photo": null
+    "photo": null,
+    "blurb": "19th-century market hall with an upstairs food court"
    },
    {
     "name": "Santa Croce",
     "day": 2,
     "geo": "Basilica di Santa Croce, Firenze",
-    "photo": "photos/basilica-of-santa-croce-florence.jpg"
+    "photo": "photos/basilica-of-santa-croce-florence.jpg",
+    "blurb": "Gothic basilica with the tombs of Michelangelo and Galileo"
    },
    {
     "name": "Pitti Palace",
     "day": 3,
     "geo": "Palazzo Pitti, Firenze",
-    "photo": null
+    "photo": null,
+    "blurb": "Vast Medici palace housing several museums"
    },
    {
     "name": "Boboli Gardens",
     "day": 3,
     "geo": "Giardino di Boboli, Firenze",
-    "photo": null
+    "photo": null,
+    "blurb": "Formal Italian gardens behind the Pitti Palace"
    },
    {
     "name": "Piazzale Michelangelo",
     "day": 3,
     "geo": "Piazzale Michelangelo, Firenze",
-    "photo": null
+    "photo": null,
+    "blurb": "Hilltop square with a classic view over the city"
    }
   ],
   "tags_all": "#Florence #Firenze #Italy #Tuscany #EuropeTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
@@ -3923,61 +3934,71 @@
     "name": "Trinity College",
     "day": 1,
     "geo": "Trinity College Dublin",
-    "photo": null
+    "photo": null,
+    "blurb": "Historic university, home of the Book of Kells"
    },
    {
     "name": "National Museum",
     "day": 1,
     "geo": "National Museum of Ireland - Archaeology",
-    "photo": null
+    "photo": null,
+    "blurb": "Archaeology museum with Celtic gold and bog bodies"
    },
    {
     "name": "St Stephen's Green",
     "day": 1,
     "geo": "St Stephen's Green",
-    "photo": null
+    "photo": null,
+    "blurb": "Victorian park in the heart of the city"
    },
    {
     "name": "Dublin Castle",
     "day": 1,
     "geo": "Dublin Castle",
-    "photo": "photos/dublin-castle.jpg"
+    "photo": "photos/dublin-castle.jpg",
+    "blurb": "Former seat of British rule in Ireland, now open to visit"
    },
    {
     "name": "Ha'penny Bridge",
     "day": 2,
     "geo": "Ha'penny Bridge",
-    "photo": "photos/ha-penny-bridge.jpg"
+    "photo": "photos/ha-penny-bridge.jpg",
+    "blurb": "Cast-iron footbridge over the Liffey from 1816"
    },
    {
     "name": "Temple Bar",
     "day": 2,
     "geo": "Temple Bar, Dublin",
-    "photo": null
+    "photo": null,
+    "blurb": "Cobbled lanes known for pubs and live music"
    },
    {
     "name": "Christ Church Cathedral",
     "day": 2,
     "geo": "Christ Church Cathedral, Dublin",
-    "photo": "photos/christ-church-cathedral-dublin.jpg"
+    "photo": "photos/christ-church-cathedral-dublin.jpg",
+    "blurb": "Medieval cathedral with a large crypt"
    },
    {
     "name": "St Patrick's Cathedral",
     "day": 2,
     "geo": "St Patrick's Cathedral, Dublin",
-    "photo": null
+    "photo": null,
+    "blurb": "Ireland's largest cathedral, where Jonathan Swift was dean"
    },
    {
     "name": "Guinness Storehouse",
     "day": 3,
     "geo": "Guinness Storehouse",
-    "photo": null
+    "photo": null,
+    "blurb": "Brewery visitor centre with a rooftop bar view"
    },
    {
     "name": "Kilmainham Gaol",
     "day": 3,
     "geo": "Kilmainham Gaol",
-    "photo": "photos/kilmainham-gaol.jpg"
+    "photo": "photos/kilmainham-gaol.jpg",
+    "blurb": "Former prison central to Ireland's independence story"
    }
   ],
   "tags_all": "#Dublin #Ireland #VisitDublin #TrinityCollege #IrelandTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
@@ -7787,5 +7808,344 @@
    }
   ],
   "tags_all": "#Kobe #Japan #VisitJapan #Kansai #Hyogo #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "savannah",
+  "region": "USA",
+  "kind": "city",
+  "theme": "forest",
+  "flag": "🇺🇸",
+  "title": [
+   "Savannah In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Historic Squares, River Street & Tybee Island",
+  "hero": "photos/forsyth-park.jpg",
+  "days": [
+   {
+    "t": "Historic Squares",
+    "s": "Forsyth Park · Cathedral of St. John the Baptist · Lafayette Square · Chippewa Square · Owens-Thomas House"
+   },
+   {
+    "t": "River & Live Oaks",
+    "s": "City Market · River Street · Bonaventure Cemetery · Wormsloe"
+   },
+   {
+    "t": "Day Trip: Tybee Island",
+    "s": "Fort Pulaski · Tybee Island Lighthouse · Beach"
+   }
+  ],
+  "inset": {
+   "box": [
+    20,
+    470,
+    230,
+    720
+   ],
+   "name": "Fort Pulaski & Tybee",
+   "sub": "Day 3 · about 30 min by car",
+   "photo": "photos/fort-pulaski-national-monument.jpg"
+  },
+  "inset_sub": "Day 3 · about 30 min by car",
+  "tips": [
+   "<b>Walk:</b> the historic district's squares are best explored on foot",
+   "<b>Trolleys:</b> hop-on hop-off tours link the main sights",
+   "<b>Heat:</b> summers are hot and humid, so start early",
+   "<b>Wormsloe:</b> go early for the oak avenue without crowds"
+  ],
+  "caption": "Savannah in 3 days 🇺🇸 Tourist map of Georgia's oak-shaded historic city\n\nDay 1 – Historic Squares: Forsyth Park, the Cathedral of St. John the Baptist, Lafayette Square, Chippewa Square and the Owens-Thomas House\nDay 2 – River & Live Oaks: City Market, River Street, Bonaventure Cemetery and the oak avenue at Wormsloe\nDay 3 – Day trip: Fort Pulaski and Tybee Island's lighthouse and beach\n\nDid you know? Savannah was founded in 1733 and laid out around a grid of public squares, many of which still survive. The fountain in Forsyth Park dates from 1858.\n\nTip: walk from square to square in the morning, then head to River Street for the evening.\n\nSave this map for your Georgia trip 🌳",
+  "tags": "#Savannah #Georgia #VisitSavannah #USA #SouthernTravel",
+  "stops": [
+   {
+    "name": "Forsyth Park",
+    "day": 1,
+    "geo": "Forsyth Park, Savannah",
+    "photo": "photos/forsyth-park.jpg",
+    "blurb": "Large park famous for its white fountain from 1858"
+   },
+   {
+    "name": "Cathedral of St. John",
+    "day": 1,
+    "geo": "Cathedral of Saint John the Baptist, Savannah",
+    "photo": "photos/cathedral-of-st-john-the-baptist-savannah-georgia.jpg",
+    "blurb": "French Gothic-style cathedral with twin white spires"
+   },
+   {
+    "name": "Lafayette Square",
+    "day": 1,
+    "geo": "Lafayette Square, Savannah",
+    "photo": null,
+    "blurb": "Shady square with a fountain beside the cathedral"
+   },
+   {
+    "name": "Chippewa Square",
+    "day": 1,
+    "geo": "Chippewa Square, Savannah",
+    "photo": "photos/chippewa-square.jpg",
+    "blurb": "Square where the Forrest Gump bench scene was filmed"
+   },
+   {
+    "name": "Owens-Thomas House",
+    "day": 1,
+    "geo": "Owens-Thomas House, Savannah",
+    "photo": "photos/owens-thomas-house.jpg",
+    "blurb": "Regency-style house museum completed in 1819"
+   },
+   {
+    "name": "City Market",
+    "day": 2,
+    "geo": "Savannah City Market",
+    "photo": null,
+    "blurb": "Restored market blocks with shops, galleries and cafés"
+   },
+   {
+    "name": "River Street",
+    "day": 2,
+    "geo": "River Street, Savannah",
+    "photo": "photos/river-street-savannah-georgia.jpg",
+    "blurb": "Cobblestone waterfront lined with old cotton warehouses"
+   },
+   {
+    "name": "Bonaventure Cemetery",
+    "day": 2,
+    "geo": "Bonaventure Cemetery, Savannah",
+    "photo": "photos/bonaventure-cemetery.jpg",
+    "blurb": "Riverside cemetery shaded by moss-draped live oaks"
+   },
+   {
+    "name": "Wormsloe",
+    "day": 2,
+    "geo": "Wormsloe Historic Site",
+    "photo": null,
+    "blurb": "Colonial estate with a long avenue of live oaks"
+   }
+  ],
+  "tags_all": "#Savannah #Georgia #VisitSavannah #USA #SouthernTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "lucerne",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "ocean",
+  "flag": "🇨🇭",
+  "title": [
+   "Lucerne In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Covered Bridges, Old Town & Mount Pilatus",
+  "hero": "photos/kapellbr-cke.jpg",
+  "days": [
+   {
+    "t": "Old Town & Bridges",
+    "s": "Chapel Bridge · Kornmarkt · Jesuit Church · Spreuer Bridge · Musegg Wall"
+   },
+   {
+    "t": "Monuments & Lakefront",
+    "s": "Lion Monument · Bourbaki Panorama · Hofkirche · KKL · Swiss Museum of Transport"
+   },
+   {
+    "t": "Day Trip: Mount Pilatus",
+    "s": "Lake boat · Cogwheel railway · Summit views"
+   }
+  ],
+  "inset": {
+   "box": [
+    20,
+    470,
+    230,
+    720
+   ],
+   "name": "Mount Pilatus",
+   "sub": "Day 3 · boat or train, then cogwheel railway",
+   "photo": "photos/mount-pilatus.jpg"
+  },
+  "inset_sub": "Day 3 · boat or train, then cogwheel railway",
+  "tips": [
+   "<b>Walk:</b> the old town and both bridges are close together",
+   "<b>Pilatus:</b> the cogwheel railway runs in the warmer months only",
+   "<b>Lake:</b> boats link Lucerne with villages around the lake",
+   "<b>Weather:</b> check the summit forecast before going up"
+  ],
+  "caption": "Lucerne in 3 days 🇨🇭 Tourist map of Switzerland's lakeside old town\n\nDay 1 – Old Town & Bridges: Chapel Bridge, the Kornmarkt, the Jesuit Church, Spreuer Bridge and the Musegg Wall\nDay 2 – Monuments & Lakefront: the Lion Monument, Bourbaki Panorama, the Hofkirche, the KKL and the Swiss Museum of Transport\nDay 3 – Day trip: Mount Pilatus by lake boat and cogwheel railway\n\nDid you know? The Chapel Bridge dates from the 14th century and is one of the oldest covered wooden bridges in Europe. The Lion Monument was carved into a sandstone cliff in 1820–21.\n\nTip: walk the Musegg Wall for views over the old town and the lake.\n\nSave this map for your Switzerland trip 🏔️",
+  "tags": "#Lucerne #Luzern #Switzerland #VisitSwitzerland #Pilatus",
+  "stops": [
+   {
+    "name": "Chapel Bridge",
+    "day": 1,
+    "geo": "Kapellbrücke, Luzern",
+    "photo": "photos/chapel-bridge.jpg",
+    "blurb": "14th-century covered wooden bridge with its Water Tower"
+   },
+   {
+    "name": "Kornmarkt",
+    "day": 1,
+    "geo": "Kornmarkt, Luzern",
+    "photo": null,
+    "blurb": "Old town square with painted façades"
+   },
+   {
+    "name": "Jesuit Church",
+    "day": 1,
+    "geo": "Jesuitenkirche, Luzern",
+    "photo": "photos/jesuit-church-lucerne.jpg",
+    "blurb": "17th-century Baroque church on the River Reuss"
+   },
+   {
+    "name": "Spreuer Bridge",
+    "day": 1,
+    "geo": "Spreuerbrücke, Luzern",
+    "photo": "photos/spreuer-bridge.jpg",
+    "blurb": "Covered bridge with Dance of Death panel paintings"
+   },
+   {
+    "name": "Musegg Wall",
+    "day": 1,
+    "geo": "Museggmauer, Luzern",
+    "photo": null,
+    "blurb": "Medieval town wall with nine towers above the old town"
+   },
+   {
+    "name": "Lion Monument",
+    "day": 2,
+    "geo": "Löwendenkmal, Luzern",
+    "photo": "photos/lion-monument.jpg",
+    "blurb": "Dying lion carved in rock for Swiss Guards killed in 1792"
+   },
+   {
+    "name": "Bourbaki Panorama",
+    "day": 2,
+    "geo": "Bourbaki Panorama, Luzern",
+    "photo": null,
+    "blurb": "Giant circular painting of a French army's retreat in 1871"
+   },
+   {
+    "name": "Hofkirche",
+    "day": 2,
+    "geo": "Hofkirche St. Leodegar, Luzern",
+    "photo": "photos/hofkirche-lucerne.jpg",
+    "blurb": "Church of St. Leodegar with twin pointed towers"
+   },
+   {
+    "name": "KKL Luzern",
+    "day": 2,
+    "geo": "KKL Luzern",
+    "photo": null,
+    "blurb": "Lakeside culture and concert centre by Jean Nouvel"
+   },
+   {
+    "name": "Museum of Transport",
+    "day": 2,
+    "geo": "Verkehrshaus der Schweiz",
+    "photo": null,
+    "blurb": "Big museum of Swiss trains, planes, cars and boats"
+   }
+  ],
+  "tags_all": "#Lucerne #Luzern #Switzerland #VisitSwitzerland #Pilatus #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "takayama",
+  "region": "Japan",
+  "kind": "city",
+  "theme": "sakura",
+  "flag": "🇯🇵",
+  "title": [
+   "Takayama In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Old Town, Festival Floats & Shirakawa-go",
+  "hero": "photos/takayama-gifu.jpg",
+  "days": [
+   {
+    "t": "Old Town",
+    "s": "Miyagawa Morning Market · Takayama Jinya · Sanmachi Suji · Hida Kokubun-ji"
+   },
+   {
+    "t": "Festival & Folk Houses",
+    "s": "Sakurayama Hachiman Shrine · Festival Floats Hall · Kusakabe Folk Museum · Hida Folk Village"
+   },
+   {
+    "t": "Day Trip: Shirakawa-go",
+    "s": "Gassho-zukuri farmhouses · Ogimachi village viewpoint"
+   }
+  ],
+  "inset": {
+   "box": [
+    20,
+    470,
+    230,
+    720
+   ],
+   "name": "Shirakawa-go",
+   "sub": "Day 3 · about 50 min by bus",
+   "photo": "photos/shirakawa-g.jpg"
+  },
+  "inset_sub": "Day 3 · about 50 min by bus",
+  "tips": [
+   "<b>Morning:</b> the Miyagawa market is busiest early in the day",
+   "<b>Walk:</b> the old town is compact and flat",
+   "<b>Shirakawa-go:</b> book bus seats ahead in busy seasons",
+   "<b>Eat:</b> try Hida beef and local sake"
+  ],
+  "caption": "Takayama in 3 days 🇯🇵 Tourist map of the Japanese Alps' old merchant town\n\nDay 1 – Old Town: the Miyagawa Morning Market, Takayama Jinya, the Sanmachi Suji streets and Hida Kokubun-ji temple\nDay 2 – Festival & Folk Houses: Sakurayama Hachiman Shrine, the Festival Floats Exhibition Hall, Kusakabe Folk Museum and Hida Folk Village\nDay 3 – Day trip: the thatched farmhouses of Shirakawa-go\n\nDid you know? Takayama Jinya is a former Edo-period government office, now open as a museum. Shirakawa-go is a UNESCO World Heritage Site, listed in 1995.\n\nTip: stay overnight in the old town so you can see the morning market.\n\nSave this map for your Japan trip 🏮",
+  "tags": "#Takayama #Gifu #Japan #Shirakawago #VisitJapan",
+  "stops": [
+   {
+    "name": "Miyagawa Morning Market",
+    "day": 1,
+    "geo": "Miyagawa Morning Market, Takayama",
+    "photo": null,
+    "blurb": "Riverside morning market with local produce and crafts"
+   },
+   {
+    "name": "Takayama Jinya",
+    "day": 1,
+    "geo": "Takayama Jinya",
+    "photo": "photos/takayama-jinya.jpg",
+    "blurb": "Edo-period government office, now a museum"
+   },
+   {
+    "name": "Sanmachi Suji",
+    "day": 1,
+    "geo": "Sanmachi Suji, Takayama",
+    "photo": null,
+    "blurb": "Old merchant streets of dark wooden houses and sake breweries"
+   },
+   {
+    "name": "Hida Kokubun-ji",
+    "day": 1,
+    "geo": "Hida Kokubun-ji, Takayama",
+    "photo": "photos/hida-kokubun-ji.jpg",
+    "blurb": "Temple with a three-storey pagoda and an ancient ginkgo"
+   },
+   {
+    "name": "Sakurayama Hachiman",
+    "day": 2,
+    "geo": "Sakurayama Hachiman Shrine, Takayama",
+    "photo": null,
+    "blurb": "Shrine at the heart of the autumn Takayama Festival"
+   },
+   {
+    "name": "Festival Floats Hall",
+    "day": 2,
+    "geo": "Takayama Festival Floats Exhibition Hall",
+    "photo": "photos/takayama-festival.jpg",
+    "blurb": "Shows ornate floats used in the Takayama Festival"
+   },
+   {
+    "name": "Kusakabe Folk Museum",
+    "day": 2,
+    "geo": "Kusakabe Folk Museum, Takayama",
+    "photo": null,
+    "blurb": "Merchant house rebuilt in 1879, now a folk craft museum"
+   },
+   {
+    "name": "Hida Folk Village",
+    "day": 2,
+    "geo": "Hida Folk Village",
+    "photo": null,
+    "blurb": "Open-air museum of thatched farmhouses"
+   }
+  ],
+  "tags_all": "#Takayama #Gifu #Japan #Shirakawago #VisitJapan #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  }
 ]

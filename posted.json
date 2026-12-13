@@ -871,5 +871,61 @@
   "id": "salzburg",
   "theme": "classic",
   "style": "itinerary"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "2026-12-14T00:00:00+05:30",
+  "id": "hamburg",
+  "theme": "ocean",
+  "style": "near"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "2026-12-14T03:00:00+05:30",
+  "id": "nagoya",
+  "theme": "sakura",
+  "style": "places"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "2026-12-14T06:00:00+05:30",
+  "id": "lyon",
+  "theme": "sunset",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "2026-12-14T09:00:00+05:30",
+  "id": "york",
+  "theme": "classic",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "2026-12-14T12:00:00+05:30",
+  "id": "vienna",
+  "theme": "royal",
+  "style": "places"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "2026-12-14T15:00:00+05:30",
+  "id": "kamakura",
+  "theme": "forest",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "2026-12-14T18:00:00+05:30",
+  "id": "bruges",
+  "theme": "royal",
+  "style": "map"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "2026-12-14T21:00:00+05:30",
+  "id": "neworleans",
+  "theme": "forest",
+  "style": "map"
  }
 ]

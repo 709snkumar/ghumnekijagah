@@ -3771,67 +3771,78 @@
     "name": "Marienplatz",
     "day": 1,
     "geo": "Marienplatz, Munich",
-    "photo": "photos/marienplatz.jpg"
+    "photo": "photos/marienplatz.jpg",
+    "blurb": "Central square with the New Town Hall and its Glockenspiel"
    },
    {
     "name": "Frauenkirche",
     "day": 1,
     "geo": "Frauenkirche, Munich",
-    "photo": "photos/frauenkirche-munich.jpg"
+    "photo": "photos/frauenkirche-munich.jpg",
+    "blurb": "Cathedral with twin onion-domed towers, a city symbol"
    },
    {
     "name": "Viktualienmarkt",
     "day": 1,
     "geo": "Viktualienmarkt, Munich",
-    "photo": null
+    "photo": null,
+    "blurb": "Daily open-air food market in the old town"
    },
    {
     "name": "Hofbräuhaus",
     "day": 1,
     "geo": "Hofbräuhaus, Munich",
-    "photo": "photos/hofbr-uhaus-am-platzl.jpg"
+    "photo": "photos/hofbr-uhaus-am-platzl.jpg",
+    "blurb": "Famous beer hall dating back to the 16th-century royal brewery"
    },
    {
     "name": "Deutsches Museum",
     "day": 1,
     "geo": "Deutsches Museum",
-    "photo": null
+    "photo": null,
+    "blurb": "One of the world's largest science and technology museums"
    },
    {
     "name": "Munich Residenz",
     "day": 2,
     "geo": "Residenz, Munich",
-    "photo": null
+    "photo": null,
+    "blurb": "Former royal palace of the Bavarian rulers"
    },
    {
     "name": "Englischer Garten",
     "day": 2,
     "geo": "Englischer Garten, Munich",
-    "photo": "photos/englischer-garten.jpg"
+    "photo": "photos/englischer-garten.jpg",
+    "blurb": "Huge city park with river surfers and a beer garden"
    },
    {
     "name": "Alte Pinakothek",
     "day": 2,
     "geo": "Alte Pinakothek",
-    "photo": null
+    "photo": null,
+    "blurb": "Old Masters gallery with European paintings"
    },
    {
     "name": "Nymphenburg Palace",
     "day": 3,
     "geo": "Nymphenburg Palace",
-    "photo": "photos/nymphenburg-palace.jpg"
+    "photo": "photos/nymphenburg-palace.jpg",
+    "blurb": "Baroque summer palace of the Bavarian rulers"
    },
    {
     "name": "Olympiapark",
     "day": 3,
     "geo": "Olympiapark, Munich",
-    "photo": null
+    "photo": null,
+    "blurb": "Park and stadium built for the 1972 Summer Olympics"
    },
    {
     "name": "BMW Welt",
     "day": 3,
     "geo": "BMW Welt",
-    "photo": null
+    "photo": null,
+    "blurb": "BMW's showroom and event centre next to the BMW Museum"
    }
   ],
   "tags_all": "#Munich #München #Germany #Bavaria #GermanyTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
@@ -4437,61 +4448,71 @@
     "name": "Reichstag",
     "day": 1,
     "geo": "Reichstag building",
-    "photo": "photos/reichstag-building.jpg"
+    "photo": "photos/reichstag-building.jpg",
+    "blurb": "Parliament building with a glass dome you can walk up"
    },
    {
     "name": "Brandenburg Gate",
     "day": 1,
     "geo": "Brandenburg Gate",
-    "photo": "photos/brandenburg-gate.jpg"
+    "photo": "photos/brandenburg-gate.jpg",
+    "blurb": "18th-century gate, a symbol of German reunification"
    },
    {
     "name": "Holocaust Memorial",
     "day": 1,
     "geo": "Memorial to the Murdered Jews of Europe",
-    "photo": "photos/memorial-to-the-murdered-jews-of-europe.jpg"
+    "photo": "photos/memorial-to-the-murdered-jews-of-europe.jpg",
+    "blurb": "Field of 2,711 concrete slabs remembering Europe's murdered Jews"
    },
    {
     "name": "Checkpoint Charlie",
     "day": 1,
     "geo": "Checkpoint Charlie",
-    "photo": "photos/checkpoint-charlie.jpg"
+    "photo": "photos/checkpoint-charlie.jpg",
+    "blurb": "Best-known Cold War crossing point between East and West"
    },
    {
     "name": "Gendarmen­markt",
     "day": 2,
     "geo": "Gendarmenmarkt",
-    "photo": "photos/gendarmenmarkt.jpg"
+    "photo": "photos/gendarmenmarkt.jpg",
+    "blurb": "Square with the Konzerthaus between twin domed churches"
    },
    {
     "name": "Berlin Cathedral",
     "day": 2,
     "geo": "Berlin Cathedral",
-    "photo": "photos/berlin-cathedral.jpg"
+    "photo": "photos/berlin-cathedral.jpg",
+    "blurb": "Domed Protestant cathedral on Museum Island"
    },
    {
     "name": "TV Tower",
     "day": 2,
     "geo": "Berliner Fernsehturm",
-    "photo": null
+    "photo": null,
+    "blurb": "368 m television tower at Alexanderplatz"
    },
    {
     "name": "East Side Gallery",
     "day": 2,
     "geo": "East Side Gallery",
-    "photo": "photos/east-side-gallery.jpg"
+    "photo": "photos/east-side-gallery.jpg",
+    "blurb": "Long stretch of the Berlin Wall covered in murals"
    },
    {
     "name": "Berlin Wall Memorial",
     "day": 3,
     "geo": "Berlin Wall Memorial, Bernauer Strasse",
-    "photo": "photos/berlin-wall-memorial.jpg"
+    "photo": "photos/berlin-wall-memorial.jpg",
+    "blurb": "Preserved section of the Wall and border strip"
    },
    {
     "name": "Charlottenburg Palace",
     "day": 3,
     "geo": "Charlottenburg Palace",
-    "photo": "photos/charlottenburg-palace.jpg"
+    "photo": "photos/charlottenburg-palace.jpg",
+    "blurb": "Largest palace in Berlin, with Baroque gardens"
    }
   ],
   "inset": {
@@ -8147,5 +8168,395 @@
    }
   ],
   "tags_all": "#Takayama #Gifu #Japan #Shirakawago #VisitJapan #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "hamburg",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "ocean",
+  "flag": "🇩🇪",
+  "title": [
+   "Hamburg In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Harbour, Warehouses & Alster Lakes",
+  "hero": "photos/speicherstadt.jpg",
+  "days": [
+   {
+    "t": "Old Town & Warehouse District",
+    "s": "City Hall · St. Nicholas Memorial · Chilehaus · Speicherstadt · Miniatur Wunderland"
+   },
+   {
+    "t": "Harbour & HafenCity",
+    "s": "Elbphilharmonie · St. Pauli Piers · Old Elbe Tunnel · Fish Auction Hall"
+   },
+   {
+    "t": "Churches, Parks & Lakes",
+    "s": "St. Michael's Church · Planten un Blomen · Inner Alster"
+   }
+  ],
+  "tips": [
+   "<b>Harbour:</b> public HVV ferries from the piers double as cheap harbour tours",
+   "<b>Elbphilharmonie:</b> book a slot for the Plaza viewing deck ahead",
+   "<b>Miniatur Wunderland:</b> book timed tickets in advance",
+   "<b>Weather:</b> pack a rain jacket, showers are common all year"
+  ],
+  "caption": "Hamburg in 3 days 🇩🇪 Tourist map of Germany's great port city\n\nDay 1 – Old Town & Warehouse District: City Hall, the St. Nicholas Memorial, the Chilehaus, the Speicherstadt and Miniatur Wunderland\nDay 2 – Harbour & HafenCity: the Elbphilharmonie, the St. Pauli Piers, the Old Elbe Tunnel and the Fish Auction Hall\nDay 3 – Churches, Parks & Lakes: St. Michael's Church, Planten un Blomen and the Inner Alster\n\nDid you know? The Speicherstadt warehouse district and the Kontorhaus district with the Chilehaus became a UNESCO World Heritage Site in 2015. The Old Elbe Tunnel under the river opened in 1911.\n\nTip: ride a regular HVV harbour ferry from the Landungsbrücken for river views.\n\nSave this map for your Germany trip ⚓",
+  "tags": "#Hamburg #Germany #VisitGermany #Speicherstadt #Elbphilharmonie",
+  "stops": [
+   {
+    "name": "Hamburg City Hall",
+    "day": 1,
+    "geo": "Rathausmarkt, Hamburg",
+    "photo": "photos/hamburg-city-hall.jpg",
+    "blurb": "Neo-Renaissance town hall completed in 1897"
+   },
+   {
+    "name": "St. Nicholas Memorial",
+    "day": 1,
+    "geo": "Mahnmal St. Nikolai",
+    "photo": "photos/st-nicholas-church-hamburg.jpg",
+    "blurb": "Ruined church tower kept as a memorial to the victims of war"
+   },
+   {
+    "name": "Chilehaus",
+    "day": 1,
+    "geo": "Chilehaus",
+    "photo": "photos/chilehaus.jpg",
+    "blurb": "1920s brick office block shaped like a ship's bow, UNESCO-listed"
+   },
+   {
+    "name": "Speicherstadt",
+    "day": 1,
+    "geo": "Speicherstadt, Hamburg",
+    "photo": "photos/speicherstadt.jpg",
+    "blurb": "Red-brick warehouses on canals, a UNESCO World Heritage Site"
+   },
+   {
+    "name": "Miniatur Wunderland",
+    "day": 1,
+    "geo": "Miniatur Wunderland",
+    "photo": "photos/miniatur-wunderland.jpg",
+    "blurb": "One of the world's largest model railways"
+   },
+   {
+    "name": "Elbphilharmonie",
+    "day": 2,
+    "geo": "Elbphilharmonie",
+    "photo": "photos/elbphilharmonie.jpg",
+    "blurb": "Wave-topped concert hall opened in 2017, with a public Plaza"
+   },
+   {
+    "name": "St. Pauli Piers",
+    "day": 2,
+    "geo": "St. Pauli Landungsbrücken",
+    "photo": "photos/st-pauli-piers.jpg",
+    "blurb": "Floating piers for harbour ferries and boat tours"
+   },
+   {
+    "name": "Old Elbe Tunnel",
+    "day": 2,
+    "geo": "Alter Elbtunnel",
+    "photo": "photos/st-pauli-elbe-tunnel.jpg",
+    "blurb": "Tiled tunnel under the Elbe, opened in 1911"
+   },
+   {
+    "name": "Fish Auction Hall",
+    "day": 2,
+    "geo": "Fischauktionshalle, Hamburg",
+    "photo": "photos/fischauktionshalle.jpg",
+    "blurb": "Historic hall at the Sunday-morning fish market"
+   },
+   {
+    "name": "St. Michael's Church",
+    "day": 3,
+    "geo": "Hauptkirche St. Michaelis, Hamburg",
+    "photo": "photos/st-michael-s-church-hamburg.jpg",
+    "blurb": "Baroque church whose tower is a Hamburg landmark"
+   },
+   {
+    "name": "Planten un Blomen",
+    "day": 3,
+    "geo": "Planten un Blomen",
+    "photo": null,
+    "blurb": "Large city park with gardens and a Japanese garden"
+   },
+   {
+    "name": "Inner Alster",
+    "day": 3,
+    "geo": "Jungfernstieg, Hamburg",
+    "photo": "photos/binnenalster.jpg",
+    "blurb": "City-centre lake lined by the Jungfernstieg promenade"
+   }
+  ],
+  "nearby": {
+   "center": "Rathausmarkt, Hamburg",
+   "items": [
+    {
+     "name": "Lübeck",
+     "geo": "Holstentor",
+     "photo": "photos/holstentor.jpg",
+     "blurb": "Brick Gothic old town and Holsten Gate, a UNESCO World Heritage Site"
+    },
+    {
+     "name": "Lüneburg",
+     "geo": "Am Sande, Lüneburg",
+     "photo": "photos/l-neburg.jpg",
+     "blurb": "Medieval salt town with gabled brick houses"
+    },
+    {
+     "name": "Bremen",
+     "geo": "Bremer Marktplatz",
+     "photo": "photos/bremen-market-square.jpg",
+     "blurb": "Market square with the UNESCO-listed Town Hall and Roland statue"
+    },
+    {
+     "name": "Schwerin",
+     "geo": "Schweriner Schloss",
+     "photo": "photos/schwerin-palace.jpg",
+     "blurb": "Fairy-tale palace on an island in Lake Schwerin"
+    },
+    {
+     "name": "Stade",
+     "geo": "Fischmarkt, Stade",
+     "photo": "photos/stade.jpg",
+     "blurb": "Old Hanseatic harbour town with half-timbered houses"
+    },
+    {
+     "name": "Wismar",
+     "geo": "Markt, Wismar",
+     "photo": "photos/wismar.jpg",
+     "blurb": "Hanseatic port with a UNESCO-listed old town"
+    }
+   ],
+   "tips": [
+    "<b>Trains:</b> Lübeck, Lüneburg and Bremen have direct regional trains",
+    "<b>Stade:</b> the S-Bahn runs from central Hamburg",
+    "<b>Schwerin:</b> leave time for the palace gardens",
+    "<b>Start early:</b> regional trains get busy on weekends"
+   ]
+  },
+  "tags_all": "#Hamburg #Germany #VisitGermany #Speicherstadt #Elbphilharmonie #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "lyon",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "sunset",
+  "flag": "🇫🇷",
+  "title": [
+   "Lyon In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Roman Hill, Old Town & Two Rivers",
+  "hero": "photos/basilica-of-notre-dame-de-fourvi-re.jpg",
+  "days": [
+   {
+    "t": "Fourvière & Vieux Lyon",
+    "s": "Fourvière Basilica · Roman Theatres · St. John's Cathedral · Old Lyon traboules"
+   },
+   {
+    "t": "Presqu'île & Croix-Rousse",
+    "s": "Place Bellecour · Place des Terreaux · Fine Arts Museum · Mur des Canuts"
+   },
+   {
+    "t": "Parks & Confluence",
+    "s": "Parc de la Tête d'Or · Musée des Confluences"
+   }
+  ],
+  "tips": [
+   "<b>Funicular:</b> ride up to Fourvière and walk down through the old town",
+   "<b>Traboules:</b> respect residents, many passages are in homes",
+   "<b>Food:</b> book ahead for a traditional bouchon dinner",
+   "<b>December:</b> the Festival of Lights brings big crowds, book early"
+  ],
+  "caption": "Lyon in 3 days 🇫🇷 Tourist map of France's city of two rivers\n\nDay 1 – Fourvière & Vieux Lyon: Fourvière Basilica, the Roman theatres, St. John's Cathedral and the traboules of the old town\nDay 2 – Presqu'île & Croix-Rousse: Place Bellecour, Place des Terreaux, the Fine Arts Museum and the Mur des Canuts\nDay 3 – Parks & Confluence: Parc de la Tête d'Or and the Musée des Confluences\n\nDid you know? The historic centre of Lyon is a UNESCO World Heritage Site, and the city was founded by the Romans as Lugdunum in 43 BC.\n\nTip: take the funicular up Fourvière hill and walk back down through Vieux Lyon.\n\nSave this map for your France trip 🥐",
+  "tags": "#Lyon #France #VisitFrance #VieuxLyon #Fourviere",
+  "stops": [
+   {
+    "name": "Fourvière Basilica",
+    "day": 1,
+    "geo": "Basilique de Fourvière, Lyon",
+    "photo": "photos/basilica-of-notre-dame-de-fourvi-re.jpg",
+    "blurb": "Late 19th-century basilica overlooking the whole city"
+   },
+   {
+    "name": "Roman Theatres",
+    "day": 1,
+    "geo": "Théâtres romains de Fourvière",
+    "photo": "photos/ancient-theatre-of-fourvi-re.jpg",
+    "blurb": "Ancient Roman theatre on Fourvière hill, still used for shows"
+   },
+   {
+    "name": "St. John's Cathedral",
+    "day": 1,
+    "geo": "Cathédrale Saint-Jean-Baptiste, Lyon",
+    "photo": "photos/lyon-cathedral.jpg",
+    "blurb": "Gothic cathedral with a medieval astronomical clock"
+   },
+   {
+    "name": "Vieux Lyon",
+    "day": 1,
+    "geo": "Rue Saint-Jean, Lyon",
+    "photo": null,
+    "blurb": "Renaissance old town threaded with hidden traboule passages"
+   },
+   {
+    "name": "Place Bellecour",
+    "day": 2,
+    "geo": "Place Bellecour, Lyon",
+    "photo": "photos/place-bellecour.jpg",
+    "blurb": "One of Europe's largest open squares, with a statue of Louis XIV"
+   },
+   {
+    "name": "Place des Terreaux",
+    "day": 2,
+    "geo": "Place des Terreaux",
+    "photo": "photos/place-des-terreaux.jpg",
+    "blurb": "Square with the City Hall and the Bartholdi Fountain"
+   },
+   {
+    "name": "Fine Arts Museum",
+    "day": 2,
+    "geo": "Musée des Beaux-Arts de Lyon",
+    "photo": "photos/mus-e-des-beaux-arts-de-lyon.jpg",
+    "blurb": "Major art museum in a former 17th-century abbey"
+   },
+   {
+    "name": "Mur des Canuts",
+    "day": 2,
+    "geo": "Mur des Canuts",
+    "photo": null,
+    "blurb": "Giant trompe-l'œil mural of daily life in Croix-Rousse"
+   },
+   {
+    "name": "Parc de la Tête d'Or",
+    "day": 3,
+    "geo": "Parc de la Tête d'Or",
+    "photo": "photos/parc-de-la-t-te-d-or.jpg",
+    "blurb": "Huge 19th-century park with a lake, rose garden and free zoo"
+   },
+   {
+    "name": "Musée des Confluences",
+    "day": 3,
+    "geo": "Musée des Confluences",
+    "photo": "photos/mus-e-des-confluences.jpg",
+    "blurb": "Futuristic science museum where the Rhône and Saône meet"
+   }
+  ],
+  "tags_all": "#Lyon #France #VisitFrance #VieuxLyon #Fourviere #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "nagoya",
+  "region": "Japan",
+  "kind": "city",
+  "theme": "sakura",
+  "flag": "🇯🇵",
+  "title": [
+   "Nagoya In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Castle, Shrines & Day Trip to Inuyama",
+  "hero": "photos/nagoya-castle.jpg",
+  "days": [
+   {
+    "t": "Castle & Sakae",
+    "s": "Nagoya Castle · Toyota Museum · Oasis 21 · TV Tower · Tokugawa Art Museum"
+   },
+   {
+    "t": "Shrines, Gardens & Trains",
+    "s": "Osu Kannon · Atsuta Shrine · Shirotori Garden · SCMaglev and Railway Park"
+   },
+   {
+    "t": "Day Trip: Inuyama",
+    "s": "Train to Inuyama · Original castle keep · Old town"
+   }
+  ],
+  "inset": {
+   "box": [
+    20,
+    470,
+    230,
+    720
+   ],
+   "name": "Inuyama Castle",
+   "sub": "Day 3 · about 30 min by train",
+   "photo": "photos/inuyama-castle.jpg"
+  },
+  "inset_sub": "Day 3 · about 30 min by train",
+  "tips": [
+   "<b>Subway:</b> the Meijo loop line links Sakae, Osu and Atsuta areas",
+   "<b>Food:</b> try local miso katsu, hitsumabushi and tebasaki wings",
+   "<b>Inuyama:</b> Meitetsu trains run from Nagoya Station",
+   "<b>Gardens:</b> Shirotori Garden is a short walk from Atsuta Shrine"
+  ],
+  "caption": "Nagoya in 3 days 🇯🇵 Tourist map of central Japan's castle city\n\nDay 1 – Castle & Sakae: Nagoya Castle, the Toyota Commemorative Museum, Oasis 21, the TV Tower and the Tokugawa Art Museum\nDay 2 – Shrines, Gardens & Trains: Osu Kannon, Atsuta Shrine, Shirotori Garden and the SCMaglev and Railway Park\nDay 3 – Day trip: Inuyama Castle\n\nDid you know? Nagoya Castle was built in the early 1600s under Tokugawa Ieyasu and is famous for its golden shachihoko roof ornaments. Inuyama Castle has one of Japan's twelve original surviving castle keeps.\n\nTip: walk from Atsuta Shrine to Shirotori Garden for a quiet Japanese garden.\n\nSave this map for your Japan trip 🏯",
+  "tags": "#Nagoya #Japan #VisitJapan #NagoyaCastle #Inuyama",
+  "stops": [
+   {
+    "name": "Nagoya Castle",
+    "day": 1,
+    "geo": "Nagoya Castle",
+    "photo": "photos/nagoya-castle.jpg",
+    "blurb": "Tokugawa-era castle famous for its golden shachihoko"
+   },
+   {
+    "name": "Toyota Museum",
+    "day": 1,
+    "geo": "Toyota Commemorative Museum, Nagoya",
+    "photo": "photos/toyota-commemorative-museum-of-industry-and-technology.jpg",
+    "blurb": "Looms to cars, in an old red-brick Toyoda factory"
+   },
+   {
+    "name": "Oasis 21",
+    "day": 1,
+    "geo": "オアシス21, 名古屋",
+    "photo": "photos/oasis-21.jpg",
+    "blurb": "Glass 'spaceship' roof with a water deck above a bus terminal"
+   },
+   {
+    "name": "Nagoya TV Tower",
+    "day": 1,
+    "geo": "Nagoya TV Tower",
+    "photo": "photos/nagoya-tv-tower.jpg",
+    "blurb": "1950s tower with an observation deck over Hisaya-odori Park"
+   },
+   {
+    "name": "Tokugawa Art Museum",
+    "day": 1,
+    "geo": "Tokugawa Art Museum",
+    "photo": "photos/tokugawa-art-museum.jpg",
+    "blurb": "Treasures of the Owari Tokugawa lords, incl. Tale of Genji scrolls"
+   },
+   {
+    "name": "Osu Kannon",
+    "day": 2,
+    "geo": "Osu Kannon, Nagoya",
+    "photo": "photos/su-kannon.jpg",
+    "blurb": "Buddhist temple beside the lively Osu shopping arcades"
+   },
+   {
+    "name": "Atsuta Shrine",
+    "day": 2,
+    "geo": "Atsuta Shrine, Nagoya",
+    "photo": "photos/atsuta-shrine.jpg",
+    "blurb": "One of Japan's most important Shinto shrines, in a cedar grove"
+   },
+   {
+    "name": "Shirotori Garden",
+    "day": 2,
+    "geo": "Shirotori Garden, Nagoya",
+    "photo": null,
+    "blurb": "Japanese stroll garden with ponds and a teahouse"
+   },
+   {
+    "name": "SCMaglev and Railway Park",
+    "day": 2,
+    "geo": "SCMaglev and Railway Park, Nagoya",
+    "photo": "photos/scmaglev-and-railway-park.jpg",
+    "blurb": "JR Central museum with maglev and shinkansen trains"
+   }
+  ],
+  "tags_all": "#Nagoya #Japan #VisitJapan #NagoyaCastle #Inuyama #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  }
 ]

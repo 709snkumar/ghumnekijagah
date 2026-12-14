@@ -4334,5 +4334,245 @@
 35.2764,
 136.2519,
 "Hikone Castle (hand-set)"
+],
+"Grossmünster, Zürich": [
+47.3701214,
+8.5439115,
+"Grossmünster, Grossmünsterplatz, Rathaus, Altstadt, Zürich, Bezirk Zür"
+],
+"Fraumünster, Zürich": [
+47.3697153,
+8.5411996,
+"Fraumünster, 2, Münsterhof, Lindenhof, Altstadt, Zürich, Bezirk Zürich"
+],
+"St. Peter, Zürich": [
+47.3710833,
+8.5407265,
+"St. Peter, 1, St. Peterhofstatt, Lindenhof, Altstadt, Zürich, Bezirk Z"
+],
+"Lindenhof, Zürich": [
+47.3729161,
+8.5401756,
+"Lindenhof, Altstadt, Zürich, Bezirk Zürich, Zürich, Schweiz / Suisse /"
+],
+"Bahnhofstrasse, Zürich": [
+47.3719528,
+8.5384529,
+"Bahnhofstrasse, Lindenhof, Altstadt, Zürich, Bezirk Zürich, Zürich, 80"
+],
+"Landesmuseum Zürich": [
+47.3792397,
+8.5407019,
+"Landesmuseum, 2, Museumstrasse, City, Altstadt, Zürich, Bezirk Zürich,"
+],
+"Kunsthaus Zürich": [
+47.3702241,
+8.5479797,
+"Kunsthaus, 1, Heimplatz, Hochschulen, Altstadt, Zürich, Bezirk Zürich,"
+],
+"Zürichhorn": [
+47.3541209,
+8.5524423,
+"Zürichhorn, 150, Bellerivestrasse, Seefeld, Kreis 8, Zürich, Bezirk Zü"
+],
+"Chinagarten Zürich": [
+47.3549604,
+8.5519982,
+"Chinagarten Zürich, Seefeld, Kreis 8, Zürich, Bezirk Zürich, Zürich, 8"
+],
+"Uetliberg": [
+47.3518692,
+8.4874187,
+"Uetliberg, Friesenberg, Kreis 3, Zürich, Bezirk Zürich, Zürich, 8063, "
+],
+"Paradeplatz, Zürich": [
+47.3696557,
+8.5388307,
+"Paradeplatz, City, Altstadt, Zürich, Bezirk Zürich, Zürich, 8001, Schw"
+],
+"Rheinfall": [
+47.6783615,
+8.6148706,
+"Rheinfall, Neuhausen am Rheinfall, Bezirk Schaffhausen, Schaffhausen, "
+],
+"Rapperswil Castle": [
+47.2273187,
+8.8157803,
+"Schloss Rapperswil, Hauptplatz, Rapperswil, Rapperswil-Jona, Wahlkreis"
+],
+"Stein am Rhein": [
+47.6597323,
+8.8596823,
+"Stein am Rhein, Bezirk Stein, Schaffhausen, 8260, Schweiz / Suisse / S"
+],
+"Munot": [
+47.6968942,
+8.6398926,
+"Munot, Munotstieg, Emmersberg, Schaffhausen, Bezirk Schaffhausen, Scha"
+],
+"Kloster Einsiedeln": [
+47.1267753,
+8.752337,
+"Kloster Einsiedeln, Schmiedenstrasse, Gross, Einsiedeln, Schwyz, 8840,"
+],
+"Kapellbrücke": [
+47.0518334,
+8.307713,
+"Kapellbrücke, Sepp-Ebinger-Gässli, Altstadt, Luzern, 6002, Schweiz / S"
+],
+"Baden, Aargau": [
+47.4736827,
+8.3086822,
+"Baden, Bezirk Baden, Aargau, Schweiz / Suisse / Svizzera / Svizra"
+],
+"George Square, Glasgow": [
+55.8611567,
+-4.2502189,
+"George Square, Merchant City, City Centre, Glasgow, Glasgow City, Alba"
+],
+"Glasgow City Chambers": [
+55.8609898,
+-4.2487742,
+"Glasgow City Chambers, George Square, Merchant City, City Centre, Glas"
+],
+"Glasgow Cathedral": [
+55.863013,
+-4.2346182,
+"Glasgow Cathedral, Castle Street, Cathedral Precinct, Calton, Glasgow,"
+],
+"Glasgow Necropolis": [
+55.8627117,
+-4.230764,
+"Glasgow Necropolis, 70, Garngad, Glasgow, Glasgow City, Alba / Scotlan"
+],
+"Provand's Lordship": [
+55.8623705,
+-4.2369257,
+"Provand's Lordship, 3, Castle Street, Cathedral Precinct, Calton, Glas"
+],
+"People's Palace, Glasgow": [
+55.8513092,
+-4.2369976,
+"People's Palace, Monteith Row, Glasgow Cross, Calton, Glasgow, Glasgow"
+],
+"Kelvingrove Art Gallery and Museum": [
+55.8685825,
+-4.2906278,
+"Kelvingrove Art Gallery and Museum, Argyle Street, Kelvinhaugh, Finnie"
+],
+"Glasgow Botanic Gardens": [
+55.879886,
+-4.2920191,
+"Glasgow Botanic Gardens, 730, Hillhead, West End, Glasgow, Glasgow Cit"
+],
+"Riverside Museum": [
+55.8652309,
+-4.3061682,
+"Riverside Museum, 100, Pointhouse Place, Yorkhill, Partick, Glasgow, G"
+],
+"Glasgow Science Centre": [
+55.8586836,
+-4.2944022,
+"Glasgow Science Centre, 50, Pacific Quay, Stobcross, Kelvinhaugh, Cess"
+],
+"Balloch Castle": [
+56.0130041,
+-4.58359,
+"Balloch Castle, National cycle route 7, Mollanbowie Estate, Balloch, W"
+],
+"New Lanark": [
+55.6637076,
+-3.7817483,
+"New Lanark, South Lanarkshire, Alba / Scotland, ML11 9DH, United Kingd"
+],
+"The Kelpies": [
+56.0191363,
+-3.7554986,
+"The Kelpies, Forth and Clyde Canal Towpath, Middlefield, Falkirk, Alba"
+],
+"Falkirk Wheel": [
+56.0003559,
+-3.841725,
+"Falkirk Wheel, Tamfourhill, Falkirk, Alba / Scotland, FK1 4LS, United "
+],
+"Culzean Castle": [
+55.3546621,
+-4.7891586,
+"Culzean Castle, Silver Avenue, Maidens, South Ayrshire, Alba / Scotlan"
+],
+"Texas State Capitol": [
+30.2746912,
+-97.7405171,
+"Texas State Capitol, 112, East 11th Street, Downtown, Austin, Travis C"
+],
+"Bullock Texas State History Museum": [
+30.2802891,
+-97.7391467,
+"Texas State History Museum, 1800, Colorado Street, Austin, Travis Coun"
+],
+"Ann W. Richards Congress Avenue Bridge": [
+30.2613931,
+-97.7452918,
+"Ann W. Richards Congress Avenue Bridge, Ann & Roy Butler Hike and Bike"
+],
+"LBJ Presidential Library": [
+30.2858948,
+-97.7292852,
+"Lyndon Baines Johnson Presidential Library and Museum, 2313, Robert De"
+],
+"Blanton Museum of Art": [
+30.2809591,
+-97.7374617,
+"Blanton Museum of Art, 200, East Martin Luther King Jr Boulevard, Aust"
+],
+"South Congress Avenue, Austin": [
+30.2069947,
+-97.7739001,
+"South Congress Avenue, Austin, Travis County, Texas, 78745, United Sta"
+],
+"Zilker Park": [
+30.2694065,
+-97.7735775,
+"Zilker Metropolitan Park, Austin, Travis County, Texas, 78746, United "
+],
+"Barton Springs Pool": [
+30.2638447,
+-97.7701429,
+"Barton Springs Pool, William Barton Drive, Austin, Travis County, Texa"
+],
+"Lady Bird Lake": [
+30.2688103,
+-97.7633824,
+"Lady Bird Lake, Austin, Travis County, Texas, United States"
+],
+"East 6th Street, Austin, Texas": [
+30.265971,
+-97.7353409,
+"East 6th Street, Austin, Travis County, Texas, 78767, United States"
+],
+"Mount Bonnell, Austin": [
+30.3207674,
+-97.7733474,
+"Mount Bonnell, Austin, Travis County, Texas, 78731, United States"
+],
+"University of Glasgow, Gilmorehill": [
+55.8721,
+-4.2882,
+"University of Glasgow main building, Gilmorehill (set by hand)"
+],
+"Clyde Auditorium, Glasgow": [
+55.8601,
+-4.2853,
+"Clyde Auditorium, SEC, Glasgow (set by hand)"
+],
+"UT Tower, Austin": [
+30.2861,
+-97.7394,
+"Main Building, University of Texas at Austin (set by hand)"
+],
+"South Congress, Austin": [
+30.2497,
+-97.7496,
+"South Congress Avenue (SoCo) district, Austin (set by hand)"
 ]
 }

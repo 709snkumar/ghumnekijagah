@@ -892,61 +892,71 @@
     "name": "Golden Gate Bridge",
     "day": 1,
     "geo": "Golden Gate Bridge Welcome Center, San Francisco",
-    "photo": "photos/wp-golden-gate-bridge.jpg"
+    "photo": "photos/wp-golden-gate-bridge.jpg",
+    "blurb": "Art Deco suspension bridge opened in 1937"
    },
    {
     "name": "Palace of Fine Arts",
     "day": 1,
     "geo": "Palace of Fine Arts, San Francisco",
-    "photo": "photos/wp-palace-of-fine-arts.jpg"
+    "photo": "photos/wp-palace-of-fine-arts.jpg",
+    "blurb": "Classical rotunda built for the 1915 world's fair"
    },
    {
     "name": "Alcatraz Island",
     "day": 2,
     "geo": "Alcatraz Island, San Francisco",
-    "photo": "photos/wp-alcatraz-island.jpg"
+    "photo": "photos/wp-alcatraz-island.jpg",
+    "blurb": "Former federal prison island in the bay"
    },
    {
     "name": "Fisherman's Wharf",
     "day": 2,
     "geo": "Pier 39, San Francisco",
-    "photo": null
+    "photo": null,
+    "blurb": "Waterfront with sea lions at Pier 39 and seafood stalls"
    },
    {
     "name": "Lombard Street",
     "day": 2,
     "geo": "Lombard Street, San Francisco 94133",
-    "photo": "photos/wp-lombard-street-san-francisco.jpg"
+    "photo": "photos/wp-lombard-street-san-francisco.jpg",
+    "blurb": "Steep block with eight hairpin turns and flower beds"
    },
    {
     "name": "Coit Tower",
     "day": 2,
     "geo": "Coit Tower, San Francisco",
-    "photo": "photos/wp-coit-tower.jpg"
+    "photo": "photos/wp-coit-tower.jpg",
+    "blurb": "Art Deco tower on Telegraph Hill with 1930s murals"
    },
    {
     "name": "Chinatown",
     "day": 3,
     "geo": "Dragon Gate, Chinatown, San Francisco",
-    "photo": "photos/wp-chinatown-san-francisco.jpg"
+    "photo": "photos/wp-chinatown-san-francisco.jpg",
+    "blurb": "One of the oldest Chinatowns in North America"
    },
    {
     "name": "Painted Ladies",
     "day": 3,
     "geo": "Alamo Square, San Francisco",
-    "photo": "photos/wp-painted-ladies.jpg"
+    "photo": "photos/wp-painted-ladies.jpg",
+    "blurb": "Row of Victorian houses facing Alamo Square"
    },
    {
     "name": "Golden Gate Park",
     "day": 3,
     "geo": "de Young Museum, San Francisco",
-    "photo": "photos/wp-golden-gate-park.jpg"
+    "photo": "photos/wp-golden-gate-park.jpg",
+    "blurb": "Huge park with museums, gardens and lakes"
    },
    {
     "name": "Twin Peaks",
     "day": 3,
     "geo": "Twin Peaks, San Francisco",
-    "photo": null
+    "photo": null,
+    "blurb": "Two hills with sweeping views across the city"
    }
   ],
   "tags_all": "#SanFrancisco #GoldenGateBridge #California #USATravel #Alcatraz #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
@@ -4757,67 +4767,78 @@
     "name": "Royal Palace",
     "day": 1,
     "geo": "Royal Palace of Madrid",
-    "photo": "photos/royal-palace-of-madrid.jpg"
+    "photo": "photos/royal-palace-of-madrid.jpg",
+    "blurb": "Official residence of the Spanish royal family, used for state events"
    },
    {
     "name": "Almudena Cathedral",
     "day": 1,
     "geo": "Catedral de la Almudena",
-    "photo": "photos/almudena-cathedral.jpg"
+    "photo": "photos/almudena-cathedral.jpg",
+    "blurb": "Madrid's cathedral, consecrated in 1993"
    },
    {
     "name": "Temple of Debod",
     "day": 1,
     "geo": "Templo de Debod",
-    "photo": "photos/temple-of-debod.jpg"
+    "photo": "photos/temple-of-debod.jpg",
+    "blurb": "Ancient Egyptian temple rebuilt in a Madrid park"
    },
    {
     "name": "Gran Vía",
     "day": 1,
     "geo": "Gran Vía, Madrid",
-    "photo": null
+    "photo": null,
+    "blurb": "Grand avenue of early-20th-century buildings and theatres"
    },
    {
     "name": "Plaza Mayor",
     "day": 2,
     "geo": "Plaza Mayor, Madrid",
-    "photo": "photos/plaza-mayor-madrid.jpg"
+    "photo": "photos/plaza-mayor-madrid.jpg",
+    "blurb": "Arcaded 17th-century main square"
    },
    {
     "name": "Mercado de San Miguel",
     "day": 2,
     "geo": "Mercado de San Miguel, Madrid",
-    "photo": "photos/mercado-de-san-miguel.jpg"
+    "photo": "photos/mercado-de-san-miguel.jpg",
+    "blurb": "Iron-and-glass market hall full of tapas stalls"
    },
    {
     "name": "Puerta del Sol",
     "day": 2,
     "geo": "Puerta del Sol, Madrid",
-    "photo": "photos/puerta-del-sol.jpg"
+    "photo": "photos/puerta-del-sol.jpg",
+    "blurb": "Busy square with Spain's Kilometre Zero marker"
    },
    {
     "name": "Prado Museum",
     "day": 3,
     "geo": "Museo del Prado, Madrid",
-    "photo": "photos/museo-del-prado.jpg"
+    "photo": "photos/museo-del-prado.jpg",
+    "blurb": "Art museum with Velázquez, Goya and El Greco"
    },
    {
     "name": "Retiro Park",
     "day": 3,
     "geo": "Retiro Park, Madrid",
-    "photo": null
+    "photo": null,
+    "blurb": "Large park with a boating lake and Crystal Palace"
    },
    {
     "name": "Puerta de Alcalá",
     "day": 3,
     "geo": "Puerta de Alcalá",
-    "photo": "photos/puerta-de-alcal.jpg"
+    "photo": "photos/puerta-de-alcal.jpg",
+    "blurb": "Neoclassical gate built for King Charles III"
    },
    {
     "name": "Cibeles",
     "day": 3,
     "geo": "Plaza de Cibeles, Madrid",
-    "photo": "photos/plaza-de-cibeles.jpg"
+    "photo": "photos/plaza-de-cibeles.jpg",
+    "blurb": "Fountain of the goddess Cybele before the city hall"
    }
   ],
   "inset": {
@@ -8558,5 +8579,457 @@
    }
   ],
   "tags_all": "#Nagoya #Japan #VisitJapan #NagoyaCastle #Inuyama #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "zurich",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "royal",
+  "flag": "🇨🇭",
+  "title": [
+   "Zurich In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Old Town, Lake & Uetliberg",
+  "hero": "photos/grossm-nster.jpg",
+  "days": [
+   {
+    "t": "Old Town West Bank",
+    "s": "Swiss National Museum · Bahnhofstrasse · Lindenhof · St. Peter · Fraumünster"
+   },
+   {
+    "t": "Grossmünster & the Lake",
+    "s": "Grossmünster · Kunsthaus · Zürichhorn · Chinagarten"
+   },
+   {
+    "t": "Uetliberg",
+    "s": "Train up Zurich's home mountain for views over the city and lake"
+   }
+  ],
+  "tips": [
+   "<b>Getting around:</b> trams, buses, trains and lake boats share one ticket system",
+   "<b>Fraumünster:</b> come in daylight to see the Chagall windows",
+   "<b>Uetliberg:</b> the S10 train runs up from the main station",
+   "<b>Summer:</b> bring swimwear, locals swim in the lake and river"
+  ],
+  "caption": "Zurich in 3 days 🇨🇭 Tourist map of Switzerland's largest city\n\nDay 1 – Old Town West Bank: the Swiss National Museum, Bahnhofstrasse, the Lindenhof, St. Peter's Church and the Fraumünster\nDay 2 – Grossmünster & the Lake: the Grossmünster, the Kunsthaus, the Zürichhorn and the Chinagarten\nDay 3 – Uetliberg: ride up Zurich's home mountain for views over the city and the lake\n\nDid you know? The Fraumünster has stained-glass windows by Marc Chagall, installed in 1970. The Reformer Huldrych Zwingli preached at the Grossmünster from 1519.\n\nTip: one public-transport ticket also covers many of the boats on Lake Zurich.\n\nSave this map for your Switzerland trip 🏔️",
+  "tags": "#Zurich #Zürich #Switzerland #VisitSwitzerland #LakeZurich",
+  "stops": [
+   {
+    "name": "Swiss National Museum",
+    "day": 1,
+    "geo": "Landesmuseum Zürich",
+    "photo": "photos/swiss-national-museum.jpg",
+    "blurb": "Castle-like museum of Swiss history, opened in 1898"
+   },
+   {
+    "name": "Bahnhofstrasse",
+    "day": 1,
+    "geo": "Bahnhofstrasse, Zürich",
+    "photo": "photos/bahnhofstrasse.jpg",
+    "blurb": "Tree-lined shopping street from the station to the lake"
+   },
+   {
+    "name": "Lindenhof",
+    "day": 1,
+    "geo": "Lindenhof, Zürich",
+    "photo": null,
+    "blurb": "Leafy hilltop square on the site of a Roman fort"
+   },
+   {
+    "name": "St. Peter's Church",
+    "day": 1,
+    "geo": "St. Peter, Zürich",
+    "photo": "photos/st-peter-z-rich.jpg",
+    "blurb": "Church with one of Europe's largest church clock faces"
+   },
+   {
+    "name": "Fraumünster",
+    "day": 1,
+    "geo": "Fraumünster, Zürich",
+    "photo": "photos/fraum-nster.jpg",
+    "blurb": "Church famous for its Marc Chagall stained-glass windows"
+   },
+   {
+    "name": "Grossmünster",
+    "day": 2,
+    "geo": "Grossmünster, Zürich",
+    "photo": "photos/grossm-nster.jpg",
+    "blurb": "Twin-towered church where Zwingli led the Reformation"
+   },
+   {
+    "name": "Kunsthaus Zürich",
+    "day": 2,
+    "geo": "Kunsthaus Zürich",
+    "photo": null,
+    "blurb": "Major art museum, expanded with a new building in 2021"
+   },
+   {
+    "name": "Zürichhorn",
+    "day": 2,
+    "geo": "Zürichhorn",
+    "photo": null,
+    "blurb": "Lakeside park and promenade on Lake Zurich"
+   },
+   {
+    "name": "Chinagarten",
+    "day": 2,
+    "geo": "Chinagarten Zürich",
+    "photo": "photos/chinagarten-z-rich.jpg",
+    "blurb": "Chinese garden given by sister city Kunming"
+   },
+   {
+    "name": "Uetliberg",
+    "day": 3,
+    "geo": "Uetliberg",
+    "photo": "photos/uetliberg.jpg",
+    "blurb": "Zurich's home mountain with views over city and lake"
+   }
+  ],
+  "nearby": {
+   "center": "Paradeplatz, Zürich",
+   "items": [
+    {
+     "name": "Rhine Falls",
+     "geo": "Rheinfall",
+     "photo": "photos/rhine-falls.jpg",
+     "blurb": "One of Europe's largest waterfalls, by Schaffhausen"
+    },
+    {
+     "name": "Stein am Rhein",
+     "geo": "Stein am Rhein",
+     "photo": "photos/stein-am-rhein.jpg",
+     "blurb": "Medieval town on the Rhine with painted façades"
+    },
+    {
+     "name": "Schaffhausen",
+     "geo": "Munot",
+     "photo": "photos/munot.jpg",
+     "blurb": "Old town crowned by the round Munot fortress"
+    },
+    {
+     "name": "Lucerne",
+     "geo": "Kapellbrücke",
+     "photo": "photos/kapellbr-cke.jpg",
+     "blurb": "Lakeside city with the wooden Chapel Bridge"
+    },
+    {
+     "name": "Einsiedeln Abbey",
+     "geo": "Kloster Einsiedeln",
+     "photo": "photos/einsiedeln-abbey.jpg",
+     "blurb": "Baroque Benedictine abbey and pilgrimage site"
+    },
+    {
+     "name": "Baden",
+     "geo": "Baden, Aargau",
+     "photo": "photos/baden-switzerland.jpg",
+     "blurb": "Old spa town with thermal baths on the Limmat"
+    }
+   ],
+   "tips": [
+    "<b>Trains:</b> Swiss trains reach every one of these easily",
+    "<b>Rhine Falls:</b> boats run close to the falls in the warmer months",
+    "<b>Combine:</b> Schaffhausen, Rhine Falls and Stein am Rhein fit in one day",
+    "<b>Passes:</b> compare day passes before you buy single tickets"
+   ]
+  },
+  "tags_all": "#Zurich #Zürich #Switzerland #VisitSwitzerland #LakeZurich #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "glasgow",
+  "region": "UK",
+  "kind": "city",
+  "theme": "classic",
+  "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+  "title": [
+   "Glasgow In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Cathedral, West End & River Clyde",
+  "hero": "photos/glasgow-city-chambers.jpg",
+  "days": [
+   {
+    "t": "City Centre & Cathedral",
+    "s": "George Square · City Chambers · Glasgow Cathedral · Provand's Lordship · Necropolis · People's Palace"
+   },
+   {
+    "t": "West End",
+    "s": "Kelvingrove Art Gallery · University of Glasgow · Botanic Gardens"
+   },
+   {
+    "t": "River Clyde",
+    "s": "Riverside Museum · Glasgow Science Centre · Clyde Auditorium"
+   }
+  ],
+  "tips": [
+   "<b>Subway:</b> the circular Subway links the centre and the West End",
+   "<b>Museums:</b> many of the city's museums are free to enter",
+   "<b>Necropolis:</b> wear good shoes, the hill paths are steep",
+   "<b>Weather:</b> pack a rain jacket whatever the season"
+  ],
+  "caption": "Glasgow in 3 days 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Tourist map of Scotland's largest city\n\nDay 1 – City Centre & Cathedral: George Square, the City Chambers, Glasgow Cathedral, Provand's Lordship, the Necropolis and the People's Palace\nDay 2 – West End: Kelvingrove Art Gallery and Museum, the University of Glasgow and the Botanic Gardens\nDay 3 – River Clyde: the Riverside Museum, Glasgow Science Centre and the Clyde Auditorium\n\nDid you know? Provand's Lordship was built in 1471 and is often called Glasgow's oldest house. The University of Glasgow was founded in 1451.\n\nTip: the Subway's single circular line makes the West End an easy hop from the centre.\n\nSave this map for your Scotland trip 🏰",
+  "tags": "#Glasgow #Scotland #VisitScotland #Kelvingrove #RiverClyde",
+  "stops": [
+   {
+    "name": "George Square",
+    "day": 1,
+    "geo": "George Square, Glasgow",
+    "photo": "photos/george-square.jpg",
+    "blurb": "The city's main square, lined with statues"
+   },
+   {
+    "name": "City Chambers",
+    "day": 1,
+    "geo": "Glasgow City Chambers",
+    "photo": "photos/glasgow-city-chambers.jpg",
+    "blurb": "Grand Victorian council headquarters, opened in 1888"
+   },
+   {
+    "name": "Glasgow Cathedral",
+    "day": 1,
+    "geo": "Glasgow Cathedral",
+    "photo": "photos/glasgow-cathedral.jpg",
+    "blurb": "Medieval cathedral that survived the Reformation largely intact"
+   },
+   {
+    "name": "Provand's Lordship",
+    "day": 1,
+    "geo": "Provand's Lordship",
+    "photo": null,
+    "blurb": "House built in 1471, often called Glasgow's oldest"
+   },
+   {
+    "name": "Necropolis",
+    "day": 1,
+    "geo": "Glasgow Necropolis",
+    "photo": "photos/glasgow-necropolis.jpg",
+    "blurb": "Victorian garden cemetery on a hill by the cathedral"
+   },
+   {
+    "name": "People's Palace",
+    "day": 1,
+    "geo": "People's Palace, Glasgow",
+    "photo": null,
+    "blurb": "Social history museum and glasshouse on Glasgow Green"
+   },
+   {
+    "name": "Kelvingrove Art Gallery",
+    "day": 2,
+    "geo": "Kelvingrove Art Gallery and Museum",
+    "photo": "photos/kelvingrove-art-gallery-and-museum.jpg",
+    "blurb": "Red sandstone museum and gallery opened in 1901"
+   },
+   {
+    "name": "University of Glasgow",
+    "day": 2,
+    "geo": "University of Glasgow, Gilmorehill",
+    "photo": null,
+    "blurb": "Gothic Revival campus of a university founded in 1451"
+   },
+   {
+    "name": "Botanic Gardens",
+    "day": 2,
+    "geo": "Glasgow Botanic Gardens",
+    "photo": null,
+    "blurb": "West End gardens with the Kibble Palace glasshouse"
+   },
+   {
+    "name": "Riverside Museum",
+    "day": 3,
+    "geo": "Riverside Museum",
+    "photo": "photos/riverside-museum.jpg",
+    "blurb": "Transport museum in a zigzag building by Zaha Hadid"
+   },
+   {
+    "name": "Glasgow Science Centre",
+    "day": 3,
+    "geo": "Glasgow Science Centre",
+    "photo": "photos/glasgow-science-centre.jpg",
+    "blurb": "Hands-on science centre on the south bank of the Clyde"
+   },
+   {
+    "name": "Clyde Auditorium",
+    "day": 3,
+    "geo": "Clyde Auditorium, Glasgow",
+    "photo": null,
+    "blurb": "Concert venue nicknamed 'the Armadillo'"
+   }
+  ],
+  "nearby": {
+   "center": "George Square, Glasgow",
+   "items": [
+    {
+     "name": "Loch Lomond",
+     "geo": "Balloch Castle",
+     "photo": "photos/loch-lomond.jpg",
+     "blurb": "Large loch at the edge of a national park, from Balloch"
+    },
+    {
+     "name": "Stirling Castle",
+     "geo": "Stirling Castle",
+     "photo": "photos/stirling-castle.jpg",
+     "blurb": "Royal castle on a volcanic crag above Stirling"
+    },
+    {
+     "name": "New Lanark",
+     "geo": "New Lanark",
+     "photo": "photos/new-lanark.jpg",
+     "blurb": "Restored mill village, a UNESCO World Heritage Site"
+    },
+    {
+     "name": "The Kelpies",
+     "geo": "The Kelpies",
+     "photo": "photos/the-kelpies.jpg",
+     "blurb": "Two giant steel horse-head sculptures near Falkirk"
+    },
+    {
+     "name": "Falkirk Wheel",
+     "geo": "Falkirk Wheel",
+     "photo": "photos/falkirk-wheel.jpg",
+     "blurb": "Rotating boat lift linking two canals, opened in 2002"
+    },
+    {
+     "name": "Culzean Castle",
+     "geo": "Culzean Castle",
+     "photo": "photos/culzean-castle.jpg",
+     "blurb": "Clifftop castle designed by Robert Adam"
+    },
+    {
+     "name": "Edinburgh Castle",
+     "geo": "Edinburgh Castle",
+     "photo": "photos/edinburgh-castle.jpg",
+     "blurb": "Scotland's capital and its castle on Castle Rock"
+    }
+   ],
+   "tips": [
+    "<b>Trains:</b> Balloch, Stirling, Falkirk and Edinburgh have direct trains",
+    "<b>Falkirk:</b> the Wheel and the Kelpies pair well in one day",
+    "<b>Culzean:</b> easiest by car, or train to Maybole then a bus",
+    "<b>Start early:</b> daylight is short in winter"
+   ]
+  },
+  "tags_all": "#Glasgow #Scotland #VisitScotland #Kelvingrove #RiverClyde #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "austin",
+  "region": "USA",
+  "kind": "city",
+  "theme": "sunset",
+  "flag": "🇺🇸",
+  "title": [
+   "Austin In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Capitol, Live Music & Springs",
+  "hero": "photos/texas-state-capitol.jpg",
+  "days": [
+   {
+    "t": "Downtown & South Congress",
+    "s": "Texas State Capitol · Sixth Street · Lady Bird Lake · Congress Avenue Bridge · South Congress"
+   },
+   {
+    "t": "UT Campus & Museums",
+    "s": "UT Tower · Bullock Texas State History Museum · Blanton Museum · LBJ Library"
+   },
+   {
+    "t": "Parks, Springs & Views",
+    "s": "Zilker Park · Barton Springs Pool · Mount Bonnell"
+   }
+  ],
+  "tips": [
+   "<b>Bats:</b> watch them leave Congress Avenue Bridge at dusk, spring to autumn",
+   "<b>Heat:</b> plan outdoor sights for mornings in summer",
+   "<b>Lady Bird Lake:</b> rent a kayak or paddleboard for skyline views",
+   "<b>Live music:</b> check listings, many venues have early shows"
+  ],
+  "caption": "Austin in 3 days 🇺🇸 Tourist map of the Texas capital\n\nDay 1 – Downtown & South Congress: the Texas State Capitol, Sixth Street, Lady Bird Lake, Congress Avenue Bridge and South Congress\nDay 2 – UT Campus & Museums: the UT Tower, the Bullock Texas State History Museum, the Blanton Museum of Art and the LBJ Library\nDay 3 – Parks, Springs & Views: Zilker Park, Barton Springs Pool and Mount Bonnell\n\nDid you know? The Texas State Capitol, completed in 1888, is slightly taller than the U.S. Capitol. Congress Avenue Bridge shelters one of the largest urban bat colonies in North America.\n\nTip: be at the bridge around sunset in the warmer months to see the bats fly out.\n\nSave this map for your Texas trip 🎸",
+  "tags": "#Austin #Texas #VisitAustin #ATX #LiveMusicCapital",
+  "stops": [
+   {
+    "name": "Texas State Capitol",
+    "day": 1,
+    "geo": "Texas State Capitol",
+    "photo": "photos/texas-state-capitol.jpg",
+    "blurb": "Pink-granite capitol completed in 1888"
+   },
+   {
+    "name": "Sixth Street",
+    "day": 1,
+    "geo": "East 6th Street, Austin, Texas",
+    "photo": "photos/sixth-street-austin-texas.jpg",
+    "blurb": "Historic street packed with bars and live music"
+   },
+   {
+    "name": "Lady Bird Lake",
+    "day": 1,
+    "geo": "Lady Bird Lake",
+    "photo": "photos/lady-bird-lake.jpg",
+    "blurb": "Reservoir on the Colorado River with a hike-and-bike trail"
+   },
+   {
+    "name": "Congress Avenue Bridge",
+    "day": 1,
+    "geo": "Ann W. Richards Congress Avenue Bridge",
+    "photo": "photos/congress-avenue-bridge.jpg",
+    "blurb": "Bridge home to a huge colony of Mexican free-tailed bats"
+   },
+   {
+    "name": "South Congress",
+    "day": 1,
+    "geo": "South Congress, Austin",
+    "photo": "photos/south-congress.jpg",
+    "blurb": "Shops, food trucks and views back to the Capitol"
+   },
+   {
+    "name": "UT Tower",
+    "day": 2,
+    "geo": "UT Tower, Austin",
+    "photo": "photos/main-building-university-of-texas-at-austin.jpg",
+    "blurb": "307-foot tower of the University of Texas, finished in 1937"
+   },
+   {
+    "name": "Bullock Museum",
+    "day": 2,
+    "geo": "Bullock Texas State History Museum",
+    "photo": "photos/bullock-texas-state-history-museum.jpg",
+    "blurb": "The story of Texas, beside a giant bronze star"
+   },
+   {
+    "name": "Blanton Museum of Art",
+    "day": 2,
+    "geo": "Blanton Museum of Art",
+    "photo": "photos/blanton-museum-of-art.jpg",
+    "blurb": "University art museum with Ellsworth Kelly's 'Austin'"
+   },
+   {
+    "name": "LBJ Presidential Library",
+    "day": 2,
+    "geo": "LBJ Presidential Library",
+    "photo": null,
+    "blurb": "Library and museum of President Lyndon B. Johnson"
+   },
+   {
+    "name": "Zilker Park",
+    "day": 3,
+    "geo": "Zilker Park",
+    "photo": "photos/zilker-park.jpg",
+    "blurb": "Big city park with skyline views by the river"
+   },
+   {
+    "name": "Barton Springs Pool",
+    "day": 3,
+    "geo": "Barton Springs Pool",
+    "photo": null,
+    "blurb": "Spring-fed pool that stays around 68°F all year"
+   },
+   {
+    "name": "Mount Bonnell",
+    "day": 3,
+    "geo": "Mount Bonnell, Austin",
+    "photo": "photos/mount-bonnell.jpg",
+    "blurb": "Hilltop lookout over the Colorado River and hills"
+   }
+  ],
+  "tags_all": "#Austin #Texas #VisitAustin #ATX #LiveMusicCapital #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  }
 ]

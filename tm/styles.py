@@ -208,7 +208,7 @@ def build_spokes(P):
     # bottom panels
     days = P['days']; n = len(days)
     if n <= 5:
-        rows_ = ''.join(f'<div class="drow"><span class="dc" style="background:{DAYC[(d.get("c", i + 1) - 1) % len(DAYC)]}">{E(d.get("lab", "Day " + str(i + 1)))}</span><div class="dt"><b>{E(d["t"])}</b></div></div>' for i, d in enumerate(days))
+        rows_ = ''.join(f'<div class="drow{" c5" if n == 5 else ""}"><span class="dc" style="background:{DAYC[(d.get("c", i + 1) - 1) % len(DAYC)]}">{E(d.get("lab", "Day " + str(i + 1)))}</span><div class="dt"><b>{E(d["t"])}</b></div></div>' for i, d in enumerate(days))
     else:
         half = (n + 1) // 2
         colh = lambda ds, o: '<div class="dcol">' + ''.join(f'<div class="drow sm"><span class="dc" style="background:{DAYC[(d.get("c", o + i + 1) - 1) % len(DAYC)]}">{E(d.get("lab", "Day " + str(o + i + 1)))}</span><div class="dt"><b>{E(d["t"])}</b></div></div>' for i, d in enumerate(ds)) + '</div>'
@@ -244,6 +244,7 @@ def build_spokes(P):
 .dc{flex:none;min-width:74px;text-align:center;color:#fff;font:700 16px/1 Poppins,Arial;padding:7px 8px 8px;border-radius:9px}
 .dt b{font:600 18px/1.2 Poppins,Arial;color:#1d2a4a;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:370px}
 .dcols{display:flex;gap:10px}.dcol{flex:1;min-width:0}
+.drow.c5{padding:2px 0}
 .drow.sm .dc{min-width:56px;font-size:13px;padding:5px 5px 6px}.drow.sm .dt b{font-size:14px;max-width:150px}.drow.sm{padding:4px 0;gap:7px}
 .tip{display:flex;gap:10px;align-items:flex-start;font:500 17px/1.28 Poppins,Arial;color:#24324d;margin:5px 0 9px}
 .tip b{color:var(--t1);font-weight:700}

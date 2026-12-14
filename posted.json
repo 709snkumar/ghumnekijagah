@@ -927,5 +927,61 @@
   "id": "neworleans",
   "theme": "forest",
   "style": "map"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "2026-12-15T00:00:00+05:30",
+  "id": "austin",
+  "theme": "sunset",
+  "style": "places"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "2026-12-15T03:00:00+05:30",
+  "id": "glasgow",
+  "theme": "classic",
+  "style": "near"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "2026-12-15T06:00:00+05:30",
+  "id": "zurich",
+  "theme": "royal",
+  "style": "map"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "2026-12-15T09:00:00+05:30",
+  "id": "osaka",
+  "theme": "ocean",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "2026-12-15T12:00:00+05:30",
+  "id": "paris",
+  "theme": "classic",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "2026-12-15T15:00:00+05:30",
+  "id": "sanfrancisco",
+  "theme": "forest",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "2026-12-15T18:00:00+05:30",
+  "id": "scotland",
+  "theme": "sunset",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "2026-12-15T21:00:00+05:30",
+  "id": "seville",
+  "theme": "forest",
+  "style": "map"
  }
 ]

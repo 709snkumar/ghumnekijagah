@@ -4574,5 +4574,287 @@
 30.2497,
 -97.7496,
 "South Congress Avenue (SoCo) district, Austin (set by hand)"
+],
+"Acropolis Museum": [
+37.9685331,
+23.7284706,
+"Μουσείο Ακρόπολης, 15, Διονυσίου Αρεοπαγίτου, Αναφιώτικα, Πετράλωνα, 1"
+],
+"Odeon of Herodes Atticus": [
+37.9708191,
+23.7245465,
+"Ωδείο Ηρώδου Αττικού, Περίπατος, Αναφιώτικα, Πετράλωνα, 3η Κοινότητα Α"
+],
+"Ancient Agora of Athens": [
+37.9747095,
+23.7224934,
+"Αρχαία Αγορά, 1η Κοινότητα Αθηνών, Αθήνα, Δήμος Αθηναίων, Περιφερειακή"
+],
+"Plaka, Athens": [
+37.9728505,
+23.7300556,
+"Πλάκα, 1η Κοινότητα Αθηνών, Αθήνα, Δήμος Αθηναίων, Περιφερειακή Ενότητ"
+],
+"Syntagma Square": [
+37.9755158,
+23.7349503,
+"Πλατεία Συντάγματος, Κολωνάκι, Πλάκα, 1η Κοινότητα Αθηνών, Αθήνα, Δήμο"
+],
+"National Garden, Athens": [
+37.9735816,
+23.7377926,
+"Εθνικός Κήπος, 2η Κοινότητα Αθηνών, Αθήνα, Δήμος Αθηναίων, Περιφερειακ"
+],
+"Temple of Olympian Zeus, Athens": [
+37.969437,
+23.7330955,
+"Ναός του Ολυμπίου Διός, Ανδρέα Συγγρού, 2η Κοινότητα Αθηνών, Αθήνα, Δή"
+],
+"Panathenaic Stadium": [
+37.9684357,
+23.7409451,
+"Παναθηναϊκό Στάδιο, Αρχιμήδους, Προφήτης Ηλίας, 2η Κοινότητα Αθηνών, Α"
+],
+"National Archaeological Museum, Athens": [
+37.9890123,
+23.7329577,
+"Εθνικό Αρχαιολογικό Μουσείο, 44, Πατησίων, Μουσείο, 1η Κοινότητα Αθηνώ"
+],
+"Monastiraki Square": [
+37.9763614,
+23.7259471,
+"Πλατεία Μοναστηρακίου, Monastiràki, Πλάκα, 1η Κοινότητα Αθηνών, Αθήνα,"
+],
+"Mount Lycabettus": null,
+"Temple of Poseidon, Sounion": null,
+"Corinth Canal": [
+37.9341193,
+22.9846912,
+"Διώρυγα Κορίνθου, Κοινότητα Λουτρακίου - Περαχώρας, Δημοτική Ενότητα Λ"
+],
+"Mycenae": [
+37.7292001,
+22.7544188,
+"Μυκήνες, Δημοτική Ενότητα Μυκηναίων, Δήμος Άργους - Μυκηνών, Περιφερει"
+],
+"Nafplio": [
+37.5659229,
+22.8068782,
+"Ναύπλιο, Δημοτική Ενότητα Ναυπλιέων, Δήμος Ναυπλιέων, Περιφερειακή Ενό"
+],
+"Ancient Theatre of Epidaurus": [
+37.5960027,
+23.0794219,
+"Epidaurus, Κορίνθου - Επιδαύρου, Κοινότητα Ασκληπιείου, Δημοτική Ενότη"
+],
+"Aegina town": [
+37.746703,
+23.4306251,
+"Αίγινα, Δήμος Αίγινας, Περιφερειακή Ενότητα Νήσων, Περιφέρεια Αττικής,"
+],
+"Lycabettus": [
+37.9842984,
+23.7416525,
+"Λυκαβηττός, 1η Κοινότητα Αθηνών, Αθήνα, Δήμος Αθηναίων, Περιφερειακή Ε"
+],
+"Cape Sounion": [
+37.6501072,
+24.0262818,
+"Ακρωτήριο Σούνιο, Κάτω Σούνιο, Δημοτική Ενότητα Λαυρεωτικής, Δήμος Λαυ"
+],
+"Belfast City Hall": [
+54.5964356,
+-5.9295068,
+"Belfast City Hall, Donegall Square, Linen Quarter, Belfast City Distri"
+],
+"Crown Liquor Saloon": [
+54.5947027,
+-5.934065,
+"The Crown Liquor Saloon, 46, Great Victoria Street, Linen Quarter, Bel"
+],
+"St George's Market, Belfast": [
+54.5958866,
+-5.922018,
+"Saint George's Market, 12-20, East Bridge Street, Markets, Belfast Cit"
+],
+"Albert Memorial Clock": [
+54.6008615,
+-5.9243697,
+"Albert Memorial Clock, Queen's Square, CIty Quays, Cathedral Quarter, "
+],
+"St Anne's Cathedral, Belfast": [
+54.602771,
+-5.9287331,
+"Saint Anne's Cathedral, Donegall Street, Smithfield, Cathedral Quarter"
+],
+"Titanic Belfast": [
+54.608143,
+-5.9098363,
+"Titanic Belfast, 1 Olympic Way, Queens Road, Titanic Quarter, Queen's "
+],
+"SS Nomadic": [
+54.6064002,
+-5.9110773,
+"SS Nomadic, Queens Road, Titanic Quarter, Ballymacarret Intake, Belfas"
+],
+"Samson and Goliath, Belfast": [
+54.607,
+-5.8985,
+"Samson and Goliath cranes, Queen's Island, Belfast (manual)"
+],
+"Queen's University Belfast": [
+54.5843022,
+-5.9336528,
+"Queen's University Belfast, Willow Walk, Elms Student Village, Lower M"
+],
+"Botanic Gardens, Belfast": [
+54.5806157,
+-5.930321,
+"Botanic Gardens, Belfast City District, County Antrim, Northern Irelan"
+],
+"Ulster Museum": [
+54.5822451,
+-5.9353169,
+"Ulster Museum, Stranmillis Road, Crescent, Queen's Quarter, Belfast Ci"
+],
+"Belfast Castle": [
+54.6427769,
+-5.9421566,
+"Belfast Castle, The Middle, Greencastle, Belfast City District, County"
+],
+"Giant's Causeway": [
+55.2407478,
+-6.5115492,
+"Giant's Causeway, Causeway Coast and Glens District, County Antrim, No"
+],
+"Carrick-a-Rede Rope Bridge": [
+55.2395381,
+-6.3324234,
+"Carrick-a-rede Rope Bridge, Ballintoy, Causeway Coast and Glens Distri"
+],
+"Dark Hedges": [
+55.1346988,
+-6.3815825,
+"The Dark Hedges, Causeway Coast and Glens District, County Antrim, Nor"
+],
+"Dunluce Castle": [
+55.2109606,
+-6.5794663,
+"Dunluce Castle, 87, Dunluce Road, Bushmills, Causeway Coast and Glens "
+],
+"Mount Stewart": [
+46.3664977,
+-62.8669384,
+"Mount Stewart, Queens County, Prince Edward Island, Canada"
+],
+"Slieve Donard": [
+54.1802215,
+-5.920961,
+"Slieve Donard, Newcastle, County Down, Northern Ireland / Tuaisceart É"
+],
+"St Patrick's Cathedral, Armagh": [
+54.3477965,
+-6.6562162,
+"Saint Patrick's Cathedral (Church of Ireland), Vicars Hill, Armagh, Ar"
+],
+"Pioneer Courthouse Square": [
+45.5189007,
+-122.6792966,
+"Pioneer Courthouse Square, Downtown, Portland, Multnomah County, Orego"
+],
+"Powell's City of Books": [
+45.5233346,
+-122.6816396,
+"Powell's City of Books, 1005, Pearl District, Portland, Multnomah Coun"
+],
+"Lan Su Chinese Garden": [
+45.5256942,
+-122.6729712,
+"Lan Su Chinese Garden, 239, Old Town, Portland, Multnomah County, Oreg"
+],
+"Tom McCall Waterfront Park": [
+45.5201241,
+-122.6705385,
+"Governor Tom McCall Waterfront Park, Old Town, Portland, Multnomah Cou"
+],
+"International Rose Test Garden": [
+45.519326,
+-122.705112,
+"International Rose Test Garden, Arlington Heights, Portland, Multnomah"
+],
+"Portland Japanese Garden": [
+45.5188216,
+-122.7080957,
+"Portland Japanese Garden, 611, Arlington Heights, Portland, Multnomah "
+],
+"Pittock Mansion": [
+45.5251956,
+-122.7162395,
+"Pittock Mansion, 3229, Northwest Pittock Drive, Hillside, Portland, Mu"
+],
+"Hoyt Arboretum": [
+45.5158023,
+-122.7164504,
+"Hoyt Arboretum, Sylvan-Highlands, Portland, Multnomah County, Oregon, "
+],
+"Oregon Museum of Science and Industry": [
+45.5083494,
+-122.6656619,
+"Oregon Museum of Science and Industry, 1945, Southeast Water Avenue, H"
+],
+"Tilikum Crossing": [
+45.5048878,
+-122.6670779,
+"Tilikum Crossing, South Portland, Portland, Multnomah County, Oregon, "
+],
+"Mount Tabor Park, Portland": [
+45.5115629,
+-122.5960394,
+"Mount Tabor Park, Mount Tabor, Portland, Multnomah County, Oregon, Uni"
+],
+"Multnomah Falls": [
+45.5759525,
+-122.1151867,
+"Multnomah Falls, Multnomah County, Oregon, 97010, United States"
+],
+"Timberline Lodge": [
+45.3311076,
+-121.7117536,
+"Timberline Lodge, 27500, Timberline Lodge T1, Clackamas County, Oregon"
+],
+"Haystack Rock, Cannon Beach": [
+45.8844479,
+-123.9687381,
+"Haystack Rock Marine Garden, Cannon Beach, Clatsop County, Oregon, Uni"
+],
+"Silver Falls State Park": [
+44.8660937,
+-122.6235992,
+"Silver Falls State Park, Marion County, Oregon, United States"
+],
+"Johnston Ridge Observatory": [
+46.275355,
+-122.217192,
+"Johnston Ridge Observatory, 24000, Spirit Lake Highway, Skamania Count"
+],
+"Mount Stewart, County Down": [
+54.5508,
+-5.6011,
+"Mount Stewart, Greyabbey, County Down (manual)"
+],
+"Vista House, Crown Point": [
+45.5394,
+-122.2445,
+"Vista House, Crown Point, Columbia River Gorge (manual)"
+],
+"Hood River, Oregon": [
+45.7054,
+-121.5215,
+"Hood River (city), Oregon (manual)"
+],
+"South Falls, Silver Falls State Park": [
+44.8787,
+-122.6578,
+"South Falls, Silver Falls State Park (manual)"
 ]
 }

@@ -983,5 +983,61 @@
   "id": "seville",
   "theme": "forest",
   "style": "map"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "2026-12-16T00:00:00+05:30",
+  "id": "athens",
+  "theme": "classic",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "2026-12-16T03:00:00+05:30",
+  "id": "belfast",
+  "theme": "ocean",
+  "style": "places"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "2026-12-16T06:00:00+05:30",
+  "id": "portland",
+  "theme": "forest",
+  "style": "near"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "2026-12-16T09:00:00+05:30",
+  "id": "amsterdam",
+  "theme": "sunset",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "2026-12-16T12:00:00+05:30",
+  "id": "boston",
+  "theme": "royal",
+  "style": "map"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "2026-12-16T15:00:00+05:30",
+  "id": "budapest",
+  "theme": "classic",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "2026-12-16T18:00:00+05:30",
+  "id": "edinburgh",
+  "theme": "sunset",
+  "style": "map"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "2026-12-16T21:00:00+05:30",
+  "id": "porto",
+  "theme": "ocean",
+  "style": "places"
  }
 ]

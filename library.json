@@ -782,67 +782,78 @@
     "name": "Lincoln Memorial",
     "day": 1,
     "geo": "Lincoln Memorial, Washington DC",
-    "photo": "photos/wp-lincoln-memorial.jpg"
+    "photo": "photos/wp-lincoln-memorial.jpg",
+    "blurb": "Temple-style memorial to Abraham Lincoln, dedicated 1922"
    },
    {
     "name": "Washington Monument",
     "day": 1,
     "geo": "Washington Monument, Washington DC",
-    "photo": "photos/wp-washington-monument.jpg"
+    "photo": "photos/wp-washington-monument.jpg",
+    "blurb": "555-foot marble obelisk at the heart of the Mall"
    },
    {
     "name": "White House",
     "day": 1,
     "geo": "White House, Washington DC",
-    "photo": "photos/wp-white-house.jpg"
+    "photo": "photos/wp-white-house.jpg",
+    "blurb": "Home of every U.S. president since John Adams"
    },
    {
     "name": "WWII Memorial",
     "day": 1,
     "geo": "National World War II Memorial, Washington DC",
-    "photo": null
+    "photo": null,
+    "blurb": "Fountain plaza honouring Americans of World War II"
    },
    {
     "name": "U.S. Capitol",
     "day": 2,
     "geo": "United States Capitol, Washington DC",
-    "photo": "photos/wp-united-states-capitol.jpg"
+    "photo": "photos/wp-united-states-capitol.jpg",
+    "blurb": "Domed seat of the U.S. Congress on Capitol Hill"
    },
    {
     "name": "Library of Congress",
     "day": 2,
     "geo": "Thomas Jefferson Building, Washington DC",
-    "photo": null
+    "photo": null,
+    "blurb": "Grand library with the ornate Jefferson Building"
    },
    {
     "name": "Supreme Court",
     "day": 2,
     "geo": "Supreme Court of the United States, Washington DC",
-    "photo": null
+    "photo": null,
+    "blurb": "Marble home of the nation's highest court"
    },
    {
     "name": "Air and Space Museum",
     "day": 3,
     "geo": "National Air and Space Museum, Washington DC",
-    "photo": "photos/wp-national-air-and-space-museum.jpg"
+    "photo": "photos/wp-national-air-and-space-museum.jpg",
+    "blurb": "Smithsonian museum of flight and space travel"
    },
    {
     "name": "Natural History Museum",
     "day": 3,
     "geo": "National Museum of Natural History, Washington DC",
-    "photo": "photos/wp-national-museum-of-natural-history.jpg"
+    "photo": "photos/wp-national-museum-of-natural-history.jpg",
+    "blurb": "Smithsonian museum with the Hope Diamond"
    },
    {
     "name": "Jefferson Memorial",
     "day": 4,
     "geo": "Jefferson Memorial, Washington DC",
-    "photo": "photos/wp-jefferson-memorial.jpg"
+    "photo": "photos/wp-jefferson-memorial.jpg",
+    "blurb": "Domed memorial to Thomas Jefferson by the Tidal Basin"
    },
    {
     "name": "Georgetown",
     "day": 4,
     "geo": "Georgetown Waterfront Park, Washington DC",
-    "photo": null
+    "photo": null,
+    "blurb": "Historic district of Federal-style houses and shops"
    }
   ],
   "tags_all": "#WashingtonDC #DC #NationalMall #USATravel #Smithsonian #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
@@ -4987,55 +4998,64 @@
     "name": "Roman Baths",
     "day": 1,
     "geo": "Roman Baths, Bath (UK)",
-    "photo": "photos/roman-baths-bath.jpg"
+    "photo": "photos/roman-baths-bath.jpg",
+    "blurb": "Roman bathing complex fed by natural hot springs"
    },
    {
     "name": "Bath Abbey",
     "day": 1,
     "geo": "Bath Abbey",
-    "photo": "photos/bath-abbey.jpg"
+    "photo": "photos/bath-abbey.jpg",
+    "blurb": "Gothic abbey church famed for its fan-vaulted ceiling"
    },
    {
     "name": "Thermae Bath Spa",
     "day": 1,
     "geo": "Thermae Bath Spa",
-    "photo": "photos/thermae-bath-spa.jpg"
+    "photo": "photos/thermae-bath-spa.jpg",
+    "blurb": "Modern spa with a rooftop pool using the hot springs"
    },
    {
     "name": "Pulteney Bridge",
     "day": 1,
     "geo": "Pulteney Bridge",
-    "photo": "photos/pulteney-bridge.jpg"
+    "photo": "photos/pulteney-bridge.jpg",
+    "blurb": "18th-century bridge lined with shops, by Robert Adam"
    },
    {
     "name": "Holburne Museum",
     "day": 1,
     "geo": "Holburne Museum",
-    "photo": "photos/holburne-museum.jpg"
+    "photo": "photos/holburne-museum.jpg",
+    "blurb": "Art museum at the end of Great Pulteney Street"
    },
    {
     "name": "Jane Austen Centre",
     "day": 2,
     "geo": "Jane Austen Centre, Bath",
-    "photo": "photos/jane-austen-centre.jpg"
+    "photo": "photos/jane-austen-centre.jpg",
+    "blurb": "Exhibition on the author, who lived in Bath"
    },
    {
     "name": "The Circus",
     "day": 2,
     "geo": "The Circus, Bath",
-    "photo": "photos/the-circus-bath.jpg"
+    "photo": "photos/the-circus-bath.jpg",
+    "blurb": "Circle of Georgian townhouses designed by John Wood"
    },
    {
     "name": "Assembly Rooms",
     "day": 2,
     "geo": "Assembly Rooms, Bath",
-    "photo": null
+    "photo": null,
+    "blurb": "Elegant 18th-century rooms built for Georgian balls"
    },
    {
     "name": "Royal Crescent",
     "day": 2,
     "geo": "Royal Crescent, Bath",
-    "photo": "photos/royal-crescent.jpg"
+    "photo": "photos/royal-crescent.jpg",
+    "blurb": "Sweeping crescent of 30 Georgian houses"
    }
   ],
   "tags_all": "#Bath #England #RomanBaths #VisitBath #UK #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
@@ -9031,5 +9051,504 @@
    }
   ],
   "tags_all": "#Austin #Texas #VisitAustin #ATX #LiveMusicCapital #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "athens",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "classic",
+  "flag": "🇬🇷",
+  "title": [
+   "Athens In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Acropolis, Plaka & Ancient Sites",
+  "hero": "photos/acropolis-of-athens.jpg",
+  "days": [
+   {
+    "t": "Acropolis & Ancient Agora",
+    "s": "Acropolis · Acropolis Museum · Odeon of Herodes Atticus · Ancient Agora · Plaka"
+   },
+   {
+    "t": "Syntagma & Ancient Stadium",
+    "s": "Syntagma Square · National Garden · Temple of Olympian Zeus · Panathenaic Stadium"
+   },
+   {
+    "t": "Museums, Markets & Views",
+    "s": "National Archaeological Museum · Monastiraki · Mount Lycabettus"
+   }
+  ],
+  "tips": [
+   "<b>Early start:</b> reach the Acropolis at opening to beat heat and crowds",
+   "<b>Tickets:</b> book Acropolis time slots ahead in busy months",
+   "<b>Guards:</b> watch the Evzones change guard at Syntagma",
+   "<b>Sunset:</b> walk or ride up Lycabettus for city views"
+  ],
+  "caption": "Athens in 3 days 🇬🇷 Tourist map of the Greek capital\n\nDay 1 – Acropolis & Ancient Agora: the Acropolis and Parthenon, the Acropolis Museum, the Odeon of Herodes Atticus, the Ancient Agora and Plaka\nDay 2 – Syntagma & Ancient Stadium: Syntagma Square, the National Garden, the Temple of Olympian Zeus and the Panathenaic Stadium\nDay 3 – Museums, Markets & Views: the National Archaeological Museum, Monastiraki and Mount Lycabettus\n\nDid you know? The Acropolis of Athens is a UNESCO World Heritage Site, and the Parthenon was built in the 5th century BC. The marble Panathenaic Stadium hosted the first modern Olympic Games in 1896.\n\nTip: visit the Acropolis early in the morning, then cool off in the Acropolis Museum.\n\nSave this map for your Greece trip 🏛️",
+  "tags": "#Athens #Greece #VisitGreece #Acropolis #Parthenon",
+  "stops": [
+   {
+    "name": "Acropolis & Parthenon",
+    "day": 1,
+    "geo": "Acropolis of Athens",
+    "photo": "photos/acropolis-of-athens.jpg",
+    "blurb": "Hilltop citadel crowned by the 5th-century BC Parthenon"
+   },
+   {
+    "name": "Acropolis Museum",
+    "day": 1,
+    "geo": "Acropolis Museum",
+    "photo": null,
+    "blurb": "Modern museum of finds from the Acropolis, opened 2009"
+   },
+   {
+    "name": "Odeon of Herodes Atticus",
+    "day": 1,
+    "geo": "Odeon of Herodes Atticus",
+    "photo": "photos/odeon-of-herodes-atticus.jpg",
+    "blurb": "Roman stone theatre from 161 AD, still used for concerts"
+   },
+   {
+    "name": "Ancient Agora",
+    "day": 1,
+    "geo": "Ancient Agora of Athens",
+    "photo": "photos/temple-of-hephaestus.jpg",
+    "blurb": "Ancient marketplace with the well-preserved Temple of Hephaestus"
+   },
+   {
+    "name": "Plaka",
+    "day": 1,
+    "geo": "Plaka, Athens",
+    "photo": "photos/plaka.jpg",
+    "blurb": "Old neighbourhood of lanes and tavernas below the Acropolis"
+   },
+   {
+    "name": "Syntagma Square",
+    "day": 2,
+    "geo": "Syntagma Square",
+    "photo": "photos/syntagma-square.jpg",
+    "blurb": "Central square facing the Hellenic Parliament"
+   },
+   {
+    "name": "National Garden",
+    "day": 2,
+    "geo": "National Garden, Athens",
+    "photo": null,
+    "blurb": "Shady 19th-century royal garden in the city centre"
+   },
+   {
+    "name": "Temple of Olympian Zeus",
+    "day": 2,
+    "geo": "Temple of Olympian Zeus, Athens",
+    "photo": "photos/temple-of-olympian-zeus-athens.jpg",
+    "blurb": "Giant temple to Zeus, finished under Emperor Hadrian"
+   },
+   {
+    "name": "Panathenaic Stadium",
+    "day": 2,
+    "geo": "Panathenaic Stadium",
+    "photo": "photos/panathenaic-stadium.jpg",
+    "blurb": "All-marble stadium of the first modern Olympics, 1896"
+   },
+   {
+    "name": "National Archaeological Museum",
+    "day": 3,
+    "geo": "National Archaeological Museum, Athens",
+    "photo": "photos/national-archaeological-museum-athens.jpg",
+    "blurb": "Greece's largest archaeological museum"
+   },
+   {
+    "name": "Monastiraki",
+    "day": 3,
+    "geo": "Monastiraki Square",
+    "photo": "photos/monastiraki.jpg",
+    "blurb": "Lively square and flea market with Acropolis views"
+   },
+   {
+    "name": "Mount Lycabettus",
+    "day": 3,
+    "geo": "Lycabettus",
+    "photo": "photos/mount-lycabettus.jpg",
+    "blurb": "Highest hill in central Athens, for sunset views"
+   }
+  ],
+  "nearby": {
+   "center": "Syntagma Square",
+   "items": [
+    {
+     "name": "Cape Sounion",
+     "geo": "Cape Sounion",
+     "photo": "photos/temple-of-poseidon-sounion.jpg",
+     "blurb": "Temple of Poseidon on a cliff above the Aegean"
+    },
+    {
+     "name": "Delphi",
+     "geo": "Delphi archaeological site",
+     "photo": "photos/delphi.jpg",
+     "blurb": "Ancient sanctuary of Apollo, a UNESCO site"
+    },
+    {
+     "name": "Corinth Canal",
+     "geo": "Corinth Canal",
+     "photo": "photos/corinth-canal.jpg",
+     "blurb": "Narrow canal cut through rock, opened in 1893"
+    },
+    {
+     "name": "Mycenae",
+     "geo": "Mycenae",
+     "photo": "photos/mycenae.jpg",
+     "blurb": "Bronze Age citadel entered by the Lion Gate"
+    },
+    {
+     "name": "Nafplio",
+     "geo": "Nafplio",
+     "photo": "photos/palamidi.jpg",
+     "blurb": "Pretty harbour town, the first capital of modern Greece"
+    },
+    {
+     "name": "Epidaurus",
+     "geo": "Ancient Theatre of Epidaurus",
+     "photo": "photos/theatre-of-epidaurus.jpg",
+     "blurb": "Ancient theatre famous for its acoustics"
+    },
+    {
+     "name": "Aegina",
+     "geo": "Aegina town",
+     "photo": "photos/aegina.jpg",
+     "blurb": "Island a short ferry ride from Piraeus"
+    }
+   ],
+   "tips": [
+    "<b>Sounion:</b> time your visit for sunset over the sea",
+    "<b>Ferries:</b> boats to Aegina leave from Piraeus port",
+    "<b>Peloponnese:</b> Mycenae, Epidaurus and Nafplio pair well by car",
+    "<b>Delphi:</b> a long day trip, buses run from Athens"
+   ]
+  },
+  "tags_all": "#Athens #Greece #VisitGreece #Acropolis #Parthenon #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "belfast",
+  "region": "UK",
+  "kind": "city",
+  "theme": "ocean",
+  "flag": "🇬🇧",
+  "title": [
+   "Belfast In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · City Hall, Titanic & Queen's Quarter",
+  "hero": "photos/belfast-city-hall.jpg",
+  "days": [
+   {
+    "t": "City Centre & Markets",
+    "s": "Belfast City Hall · Crown Liquor Saloon · St George's Market · Albert Memorial Clock"
+   },
+   {
+    "t": "Titanic Quarter",
+    "s": "Titanic Belfast · SS Nomadic · Samson and Goliath"
+   },
+   {
+    "t": "Queen's Quarter & Belfast Castle",
+    "s": "Queen's University · Botanic Gardens · Ulster Museum · Belfast Castle"
+   }
+  ],
+  "tips": [
+   "<b>Markets:</b> check St George's Market days before you go",
+   "<b>Titanic:</b> book Titanic Belfast ahead at weekends",
+   "<b>Belfast Castle:</b> take a bus or taxi up to Cave Hill",
+   "<b>Weather:</b> pack a light rain jacket all year"
+  ],
+  "caption": "Belfast in 3 days 🇬🇧 Tourist map of Northern Ireland's capital\n\nDay 1 – City Centre & Markets: Belfast City Hall, the Crown Liquor Saloon, St George's Market and the Albert Memorial Clock\nDay 2 – Titanic Quarter: Titanic Belfast, SS Nomadic and the Samson and Goliath cranes\nDay 3 – Queen's Quarter & Belfast Castle: Queen's University, the Botanic Gardens, the Ulster Museum and Belfast Castle\n\nDid you know? RMS Titanic was built in Belfast at the Harland & Wolff shipyard and launched in 1911. SS Nomadic, the Titanic's tender, is the last White Star Line ship still afloat.\n\nTip: save a day for the Giant's Causeway coast north of the city.\n\nSave this map for your Northern Ireland trip ⚓",
+  "tags": "#Belfast #NorthernIreland #VisitBelfast #TitanicBelfast #DiscoverNI",
+  "stops": [
+   {
+    "name": "Belfast City Hall",
+    "day": 1,
+    "geo": "Belfast City Hall",
+    "photo": "photos/belfast-city-hall.jpg",
+    "blurb": "Domed Baroque Revival city hall, opened in 1906"
+   },
+   {
+    "name": "Crown Liquor Saloon",
+    "day": 1,
+    "geo": "Crown Liquor Saloon",
+    "photo": null,
+    "blurb": "Ornate Victorian gin palace with tiled snugs"
+   },
+   {
+    "name": "St George's Market",
+    "day": 1,
+    "geo": "St George's Market, Belfast",
+    "photo": "photos/st-george-s-market.jpg",
+    "blurb": "Victorian covered market for food, crafts and music"
+   },
+   {
+    "name": "Albert Memorial Clock",
+    "day": 1,
+    "geo": "Albert Memorial Clock",
+    "photo": "photos/albert-memorial-clock.jpg",
+    "blurb": "Leaning Victorian clock tower near the river"
+   },
+   {
+    "name": "Titanic Belfast",
+    "day": 2,
+    "geo": "Titanic Belfast",
+    "photo": "photos/titanic-belfast.jpg",
+    "blurb": "Museum on the shipyard site where Titanic was built"
+   },
+   {
+    "name": "SS Nomadic",
+    "day": 2,
+    "geo": "SS Nomadic",
+    "photo": "photos/ss-nomadic.jpg",
+    "blurb": "Titanic's tender ship, restored in a dry dock"
+   },
+   {
+    "name": "Samson and Goliath",
+    "day": 2,
+    "geo": "Samson and Goliath, Belfast",
+    "photo": "photos/samson-and-goliath-cranes.jpg",
+    "blurb": "Giant yellow gantry cranes of Harland & Wolff"
+   },
+   {
+    "name": "Queen's University",
+    "day": 3,
+    "geo": "Queen's University Belfast",
+    "photo": null,
+    "blurb": "Red-brick Lanyon Building of the university"
+   },
+   {
+    "name": "Botanic Gardens",
+    "day": 3,
+    "geo": "Botanic Gardens, Belfast",
+    "photo": null,
+    "blurb": "Park with the Victorian Palm House"
+   },
+   {
+    "name": "Ulster Museum",
+    "day": 3,
+    "geo": "Ulster Museum",
+    "photo": "photos/ulster-museum.jpg",
+    "blurb": "Free museum of art, history and natural science"
+   },
+   {
+    "name": "Belfast Castle",
+    "day": 3,
+    "geo": "Belfast Castle",
+    "photo": "photos/belfast-castle.jpg",
+    "blurb": "Castle on Cave Hill with views over Belfast Lough"
+   }
+  ],
+  "nearby": {
+   "center": "Belfast City Hall",
+   "items": [
+    {
+     "name": "Giant's Causeway",
+     "geo": "Giant's Causeway",
+     "photo": "photos/giant-s-causeway.jpg",
+     "blurb": "Some 40,000 basalt columns, a UNESCO site"
+    },
+    {
+     "name": "Dark Hedges",
+     "geo": "Dark Hedges",
+     "photo": "photos/dark-hedges.jpg",
+     "blurb": "Avenue of beech trees planted in the 18th century"
+    },
+    {
+     "name": "Dunluce Castle",
+     "geo": "Dunluce Castle",
+     "photo": "photos/dunluce-castle.jpg",
+     "blurb": "Medieval castle ruins on a sea cliff"
+    },
+    {
+     "name": "Mount Stewart",
+     "geo": "Mount Stewart, County Down",
+     "photo": "photos/mount-stewart.jpg",
+     "blurb": "Stately home with famous gardens by Strangford Lough"
+    },
+    {
+     "name": "Mourne Mountains",
+     "geo": "Slieve Donard",
+     "photo": "photos/slieve-donard.jpg",
+     "blurb": "Slieve Donard, the highest peak in Northern Ireland"
+    }
+   ],
+   "tips": [
+    "<b>Causeway Coast:</b> the Causeway, Dunluce and Carrick-a-Rede fit one day by car",
+    "<b>Tours:</b> coach day trips run from Belfast",
+    "<b>Rope bridge:</b> book a time slot ahead in summer",
+    "<b>Mournes:</b> wear boots, the trails can be wet"
+   ]
+  },
+  "tags_all": "#Belfast #NorthernIreland #VisitBelfast #TitanicBelfast #DiscoverNI #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "portland",
+  "region": "USA",
+  "kind": "city",
+  "theme": "forest",
+  "flag": "🇺🇸",
+  "title": [
+   "Portland In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Gardens, Books & Bridges",
+  "hero": "photos/portland-japanese-garden.jpg",
+  "days": [
+   {
+    "t": "Downtown & Old Town",
+    "s": "Pioneer Courthouse Square · Powell's City of Books · Lan Su Chinese Garden · Waterfront Park"
+   },
+   {
+    "t": "Washington Park",
+    "s": "International Rose Test Garden · Japanese Garden · Hoyt Arboretum · Pittock Mansion"
+   },
+   {
+    "t": "East Side & Bridges",
+    "s": "Tilikum Crossing · OMSI · Mount Tabor Park"
+   }
+  ],
+  "tips": [
+   "<b>Roses:</b> the Rose Garden peaks in late spring and early summer",
+   "<b>Transit:</b> MAX trains and streetcars link most sights",
+   "<b>Rain:</b> pack layers, showers are common October to May",
+   "<b>Books:</b> grab a store map at Powell's, it fills a whole block"
+  ],
+  "caption": "Portland in 3 days 🇺🇸 Tourist map of the City of Roses\n\nDay 1 – Downtown & Old Town: Pioneer Courthouse Square, Powell's City of Books, Lan Su Chinese Garden and Tom McCall Waterfront Park\nDay 2 – Washington Park: the International Rose Test Garden, the Portland Japanese Garden, Hoyt Arboretum and Pittock Mansion\nDay 3 – East Side & Bridges: Tilikum Crossing, OMSI and Mount Tabor Park\n\nDid you know? The International Rose Test Garden, founded in 1917, is the oldest continuously operating public rose test garden in the United States. Mount Tabor Park sits on an extinct volcanic vent inside the city.\n\nTip: on a clear day, look for Mount Hood from the Japanese Garden and Pittock Mansion.\n\nSave this map for your Oregon trip 🌹",
+  "tags": "#Portland #Oregon #TravelOregon #PDX #PacificNorthwest",
+  "stops": [
+   {
+    "name": "Pioneer Courthouse Square",
+    "day": 1,
+    "geo": "Pioneer Courthouse Square",
+    "photo": "photos/pioneer-courthouse-square.jpg",
+    "blurb": "Brick plaza known as Portland's living room"
+   },
+   {
+    "name": "Powell's City of Books",
+    "day": 1,
+    "geo": "Powell's City of Books",
+    "photo": "photos/powell-s-books.jpg",
+    "blurb": "Huge new-and-used bookstore filling a city block"
+   },
+   {
+    "name": "Lan Su Chinese Garden",
+    "day": 1,
+    "geo": "Lan Su Chinese Garden",
+    "photo": "photos/lan-su-chinese-garden.jpg",
+    "blurb": "Walled garden in the style of Suzhou, opened 2000"
+   },
+   {
+    "name": "Waterfront Park",
+    "day": 1,
+    "geo": "Tom McCall Waterfront Park",
+    "photo": null,
+    "blurb": "Riverside park along the Willamette River"
+   },
+   {
+    "name": "Rose Test Garden",
+    "day": 2,
+    "geo": "International Rose Test Garden",
+    "photo": null,
+    "blurb": "Thousands of rose bushes with city views"
+   },
+   {
+    "name": "Portland Japanese Garden",
+    "day": 2,
+    "geo": "Portland Japanese Garden",
+    "photo": "photos/portland-japanese-garden.jpg",
+    "blurb": "Serene hillside Japanese garden in Washington Park"
+   },
+   {
+    "name": "Hoyt Arboretum",
+    "day": 2,
+    "geo": "Hoyt Arboretum",
+    "photo": null,
+    "blurb": "Tree museum with miles of trails in Washington Park"
+   },
+   {
+    "name": "Pittock Mansion",
+    "day": 2,
+    "geo": "Pittock Mansion",
+    "photo": "photos/pittock-mansion.jpg",
+    "blurb": "1914 French Renaissance-style mansion on a hilltop"
+   },
+   {
+    "name": "Tilikum Crossing",
+    "day": 3,
+    "geo": "Tilikum Crossing",
+    "photo": null,
+    "blurb": "Car-free cable-stayed bridge for transit, bikes and walkers"
+   },
+   {
+    "name": "OMSI",
+    "day": 3,
+    "geo": "Oregon Museum of Science and Industry",
+    "photo": null,
+    "blurb": "Hands-on science museum with a submarine to tour"
+   },
+   {
+    "name": "Mount Tabor Park",
+    "day": 3,
+    "geo": "Mount Tabor Park, Portland",
+    "photo": null,
+    "blurb": "Park on an extinct volcanic vent with reservoirs"
+   }
+  ],
+  "nearby": {
+   "center": "Pioneer Courthouse Square",
+   "items": [
+    {
+     "name": "Multnomah Falls",
+     "geo": "Multnomah Falls",
+     "photo": "photos/multnomah-falls.jpg",
+     "blurb": "Two-tier waterfall in the Columbia River Gorge"
+    },
+    {
+     "name": "Vista House",
+     "geo": "Vista House, Crown Point",
+     "photo": "photos/vista-house.jpg",
+     "blurb": "1918 stone lookout above the Columbia River Gorge"
+    },
+    {
+     "name": "Mount Hood",
+     "geo": "Timberline Lodge",
+     "photo": "photos/timberline-lodge.jpg",
+     "blurb": "Historic 1930s lodge high on Mount Hood"
+    },
+    {
+     "name": "Cannon Beach",
+     "geo": "Haystack Rock, Cannon Beach",
+     "photo": "photos/haystack-rock.jpg",
+     "blurb": "Sea stack rising from the beach on the Oregon coast"
+    },
+    {
+     "name": "Silver Falls",
+     "geo": "South Falls, Silver Falls State Park",
+     "photo": "photos/silver-falls-state-park.jpg",
+     "blurb": "Trail of Ten Falls, with paths behind waterfalls"
+    },
+    {
+     "name": "Hood River",
+     "geo": "Hood River, Oregon",
+     "photo": "photos/hood-river-oregon.jpg",
+     "blurb": "Gorge town known for windsurfing and orchards"
+    },
+    {
+     "name": "Mount St. Helens",
+     "geo": "Johnston Ridge Observatory",
+     "photo": "photos/johnston-ridge-observatory.jpg",
+     "blurb": "Viewpoint facing the crater of the 1980 eruption"
+    }
+   ],
+   "tips": [
+    "<b>Gorge:</b> Vista House and Multnomah Falls pair well in one drive",
+    "<b>Permits:</b> check whether summer timed-entry permits apply in the Gorge",
+    "<b>Mount Hood:</b> carry chains or check road conditions in winter",
+    "<b>Coast:</b> visit Haystack Rock at low tide for tide pools"
+   ]
+  },
+  "tags_all": "#Portland #Oregon #TravelOregon #PDX #PacificNorthwest #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  }
 ]

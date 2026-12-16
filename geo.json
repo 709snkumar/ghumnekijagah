@@ -4856,5 +4856,265 @@
 44.8787,
 -122.6578,
 "South Falls, Silver Falls State Park (manual)"
+],
+"Castel dell'Ovo": [
+40.8277417,
+14.2480285,
+"Castel dell'Ovo, Via Heinrich Schliemann, Pizzofalcone, San Ferdinando"
+],
+"Naples Cathedral": [
+40.8526527,
+14.2598704,
+"Cattedrale di Santa Maria Assunta, Vico Sedil Capuano, Rione Forcella,"
+],
+"Spaccanapoli, Naples": [
+40.8485444,
+14.2557339,
+"Piazzetta del Nilo, Porto, Municipalità 2, Napoli, Campania, 80130, It"
+],
+"Cappella Sansevero": [
+40.8492993,
+14.2549332,
+"Cappella Sansevero, 19;21, Via Francesco de Sanctis, Porto, Municipali"
+],
+"National Archaeological Museum, Naples": [
+40.8536064,
+14.25115,
+"Museo archeologico nazionale di Napoli, 19, Piazza Museo Nazionale, Ri"
+],
+"Piazza del Plebiscito": [
+40.8358559,
+14.2485652,
+"Piazza del Plebiscito, Pizzofalcone, San Ferdinando, Municipalità 1, N"
+],
+"Royal Palace of Naples": [
+40.8364795,
+14.25032,
+"Palazzo Reale, Piazza del Plebiscito, Pizzofalcone, San Ferdinando, Mu"
+],
+"Galleria Umberto I": [
+40.838514,
+14.24924,
+"Galleria Umberto I, San Ferdinando, Municipalità 1, Napoli, Campania, "
+],
+"Castel Nuovo, Naples": [
+40.8383171,
+14.2537307,
+"Castel Nuovo, Via Ferdinando Acton, Pizzofalcone, San Ferdinando, Muni"
+],
+"Castel Sant'Elmo": [
+40.8437067,
+14.2392516,
+"Castel Sant'Elmo, 22, Via Tito Angelini, Vomero, Municipalità 5, Napol"
+],
+"Certosa di San Martino": [
+40.8431636,
+14.2410586,
+"Certosa di San Martino, 5, Largo San Martino, Vomero, Municipalità 5, "
+],
+"Museo di Capodimonte": [
+40.867,
+14.2505,
+"Museo di Capodimonte, Naples (manual)"
+],
+"Pompeii archaeological site": [
+40.7503006,
+14.4925739,
+"Pompeii I.14.1, Via di Nocera, Masseria Curato, Pompei, Napoli, Campan"
+],
+"Sorrento": [
+40.624906,
+14.374836,
+"Sorrento, Napoli, Campania, 80067, Italia"
+],
+"Positano": [
+40.6286581,
+14.4854955,
+"Positano, Salerno, Campania, 84017, Italia"
+],
+"Amalfi": [
+40.63367,
+14.6026095,
+"Amalfi, Salerno, Campania, 84011, Italia"
+],
+"Capri": [
+40.5488429,
+14.2283708,
+"Capri, Anacapri, Napoli, Campania, Italia"
+],
+"Royal Palace of Caserta": [
+41.0731576,
+14.3271038,
+"Reggia di Caserta, Viale Giulio Douhet, Caserta, Ercole, Caserta, Camp"
+],
+"Ravello": [
+40.663289,
+14.6125597,
+"Ravello, Salerno, Campania, Italia"
+],
+"Paestum": [
+40.4216783,
+15.0148832,
+"Paestum, Via Porta Giustizia, Paestum, Capaccio Paestum, Salerno, Camp"
+],
+"Colorado State Capitol": [
+39.7392115,
+-104.9848467,
+"State Capitol Building, 200, East Colfax Avenue, Capitol Hill, Denver,"
+],
+"Denver Art Museum": [
+39.7373941,
+-104.9896237,
+"Denver Art Museum, 100, West 14th Avenue Parkway, Civic Center, Denver"
+],
+"Denver Mint": [
+39.7393174,
+-104.9923608,
+"Denver Mint, 320, West Colfax Avenue, Civic Center, Denver, Colorado, "
+],
+"Civic Center Park, Denver": [
+39.7392357,
+-104.9891142,
+"Civic Center Park, 101, Civic Center, Denver, Colorado, 80202, United "
+],
+"Denver Union Station": [
+39.75363,
+-105.0007481,
+"Union Station, 1701, Wynkoop Street, Lower Downtown, Denver, Colorado,"
+],
+"Coors Field": [
+39.7560314,
+-104.9929286,
+"Coors Field, 2001, Blake Street, Ballpark, Five Points, Denver, Colora"
+],
+"Denver Botanic Gardens": [
+39.732,
+-104.96,
+"Denver Botanic Gardens, York St (manual)"
+],
+"Denver Museum of Nature and Science": [
+39.7475479,
+-104.9429113,
+"Denver Museum of Nature and Science, 2001, North Colorado Boulevard, C"
+],
+"Red Rocks Amphitheatre": [
+39.6653917,
+-105.2057171,
+"Red Rocks Amphitheatre, 18300, West Alameda Parkway, Morrison, Jeffers"
+],
+"Golden, Colorado": [
+39.7546349,
+-105.22058,
+"Golden, Jefferson County, Colorado, United States"
+],
+"Georgetown, Colorado": [
+39.7062268,
+-105.697125,
+"Georgetown, Clear Creek County, Colorado, 80444, United States"
+],
+"Garden of the Gods": [
+38.8743771,
+-104.8824095,
+"Garden of the Gods Park, Colorado Springs, El Paso County, Colorado, U"
+],
+"Pikes Peak": [
+38.8404012,
+-105.0439523,
+"Pikes Peak, El Paso County, Colorado, 80829, United States"
+],
+"Breckenridge, Colorado": [
+39.4829124,
+-106.0465486,
+"Breckenridge, Summit County, Colorado, United States"
+],
+"Larimer Square, Denver": [
+39.7478196,
+-104.9992297,
+"Larimer Square Historic District, Denver, Colorado, United States"
+],
+"Chautauqua Park, Boulder": [
+39.9973984,
+-105.2809698,
+"Chautauqua Park, 900, Boulder, Boulder County, Colorado, 80302, United"
+],
+"Bear Lake, Larimer County, Colorado": [
+40.313236,
+-105.6484619,
+"Bear Lake, Larimer County, Colorado, United States"
+],
+"Yokohama Landmark Tower": [
+35.454598,
+139.6314519,
+"横浜ランドマークタワー, 1, みなとみらい二丁目, 高島, 西区, 横浜市, 神奈川県, 220-0012, 日本"
+],
+"Yokohama Cosmo World": [
+35.4556655,
+139.6355287,
+"よこはまコスモワールド, 1号, 新港二丁目, 中区, 横浜市, 神奈川県, 231-0001, 日本"
+],
+"Nippon Maru, Yokohama": [
+35.4537256,
+139.6323071,
+"日本丸, さくら通り, Minato Mirai, 高島, 西区, 横浜市, 神奈川県, 231-0017, 日本"
+],
+"Cup Noodles Museum Yokohama": [
+35.4554953,
+139.6388891,
+"Cupnoodles Museum, 4, 新港二丁目, 中区, 横浜市, 神奈川県, 231-0001, 日本"
+],
+"Yokohama Red Brick Warehouse": [
+35.4524046,
+139.6429182,
+"横浜赤レンガ倉庫, 中区, 横浜市, 神奈川県, 231-0017, 日本"
+],
+"Osanbashi Pier": [
+35.4516796,
+139.6477606,
+"大さん橋, 大さん橋通り, 山下町, 港町, 中区, 横浜市, 神奈川県, 231-0017, 日本"
+],
+"Yamashita Park": [
+35.4457103,
+139.6499494,
+"山下公園, 中区, 横浜市, 神奈川県, 231-0017, 日本"
+],
+"Hikawa Maru": [
+35.4466664,
+139.6512547,
+"氷川丸, 横浜市道82号山下本牧磯子線, 山下町, 中区, 横浜市, 神奈川県, 231-0017, 日本"
+],
+"Yokohama Chinatown": [
+35.4426638,
+139.6451907,
+"横浜中華街, 山下町, 中区, 横浜市, 神奈川県, 231-0023, 日本"
+],
+"Minato-no-Mieru-Oka Park": [
+35.4381,
+139.6513,
+"Minato-no-Mieru-Oka Park, Yokohama (manual)"
+],
+"Sankeien": [
+35.4167125,
+139.659543,
+"茶寮, 観心橋, 本牧三之谷, 中区, 横浜市, 神奈川県, 231-0017, 日本"
+],
+"Odawara Castle": [
+35.2510547,
+139.1534249,
+"小田原城天守閣, 小田原停車場線, 城内, 小田原市, 神奈川県, 250-0014, 日本"
+],
+"Mount Takao": [
+35.6252267,
+139.2436878,
+"高尾山, 東京都, 193-0841, 日本"
+],
+"Kawagoe Toki no Kane": [
+35.9234837,
+139.4833395,
+"時の鐘, 鐘つき通り, 幸町, 川越市, 埼玉県, 350-0063, 日本"
+],
+"Yokosuka Mikasa Park": [
+35.2849776,
+139.6739416,
+"Mikasa Park, 小川町, 横須賀市, 神奈川県, 238-8550, 日本"
 ]
 }

@@ -1039,5 +1039,61 @@
   "id": "porto",
   "theme": "ocean",
   "style": "places"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "2026-12-17T00:00:00+05:30",
+  "id": "denver",
+  "theme": "classic",
+  "style": "near"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "2026-12-17T03:00:00+05:30",
+  "id": "naples",
+  "theme": "sunset",
+  "style": "places"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "2026-12-17T06:00:00+05:30",
+  "id": "yokohama",
+  "theme": "ocean",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "2026-12-17T09:00:00+05:30",
+  "id": "oxford",
+  "theme": "royal",
+  "style": "map"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "2026-12-17T12:00:00+05:30",
+  "id": "seattle",
+  "theme": "forest",
+  "style": "places"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "2026-12-17T15:00:00+05:30",
+  "id": "cambridge",
+  "theme": "sunset",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "2026-12-17T18:00:00+05:30",
+  "id": "greece",
+  "theme": "ocean",
+  "style": "map"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "2026-12-17T21:00:00+05:30",
+  "id": "miami",
+  "theme": "royal",
+  "style": "itinerary"
  }
 ]

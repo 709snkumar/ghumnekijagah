@@ -1011,49 +1011,57 @@
     "name": "Cloud Gate",
     "day": 1,
     "geo": "Cloud Gate, Chicago",
-    "photo": "photos/wp-cloud-gate.jpg"
+    "photo": "photos/wp-cloud-gate.jpg",
+    "blurb": "Mirror-like steel sculpture nicknamed \"The Bean\""
    },
    {
     "name": "Art Institute",
     "day": 1,
     "geo": "Art Institute of Chicago",
-    "photo": null
+    "photo": null,
+    "blurb": "Major art museum guarded by two bronze lions"
    },
    {
     "name": "Willis Tower",
     "day": 1,
     "geo": "Willis Tower, Chicago",
-    "photo": "photos/wp-willis-tower.jpg"
+    "photo": "photos/wp-willis-tower.jpg",
+    "blurb": "Skyscraper with glass ledges on its Skydeck"
    },
    {
     "name": "Chicago Riverwalk",
     "day": 2,
     "geo": "Chicago Riverwalk",
-    "photo": null
+    "photo": null,
+    "blurb": "Riverside path of cafés and boat docks downtown"
    },
    {
     "name": "Magnificent Mile",
     "day": 2,
     "geo": "Chicago Water Tower",
-    "photo": null
+    "photo": null,
+    "blurb": "Shopping avenue by the historic 1869 Water Tower"
    },
    {
     "name": "Navy Pier",
     "day": 2,
     "geo": "Navy Pier, Chicago",
-    "photo": null
+    "photo": null,
+    "blurb": "Lakefront pier with a Ferris wheel and boat rides"
    },
    {
     "name": "Buckingham Fountain",
     "day": 3,
     "geo": "Buckingham Fountain, Chicago",
-    "photo": "photos/wp-buckingham-fountain.jpg"
+    "photo": "photos/wp-buckingham-fountain.jpg",
+    "blurb": "Grand 1927 fountain in Grant Park"
    },
    {
     "name": "Field Museum",
     "day": 3,
     "geo": "Field Museum, Chicago",
-    "photo": null
+    "photo": null,
+    "blurb": "Natural history museum, home of the T. rex SUE"
    }
   ],
   "tags_all": "#Chicago #ChicagoTravel #TheBean #USATravel #WindyCity #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
@@ -1097,67 +1105,78 @@
     "name": "Boston Common",
     "day": 1,
     "geo": "Boston Common",
-    "photo": null
+    "photo": null,
+    "blurb": "Founded in 1634, often called the oldest US city park"
    },
    {
     "name": "State House",
     "day": 1,
     "geo": "Massachusetts State House",
-    "photo": "photos/wp-massachusetts-state-house.jpg"
+    "photo": "photos/wp-massachusetts-state-house.jpg",
+    "blurb": "Gold-domed state capitol designed by Charles Bulfinch"
    },
    {
     "name": "Faneuil Hall",
     "day": 1,
     "geo": "Faneuil Hall, Boston",
-    "photo": "photos/wp-faneuil-hall.jpg"
+    "photo": "photos/wp-faneuil-hall.jpg",
+    "blurb": "Historic 1740s market hall and meeting place"
    },
    {
     "name": "Old North Church",
     "day": 1,
     "geo": "Old North Church, Boston",
-    "photo": "photos/wp-old-north-church.jpg"
+    "photo": "photos/wp-old-north-church.jpg",
+    "blurb": "Church of Paul Revere's two-lantern signal in 1775"
    },
    {
     "name": "USS Constitution",
     "day": 1,
     "geo": "USS Constitution, Charlestown",
-    "photo": null
+    "photo": null,
+    "blurb": "Oldest commissioned warship afloat, launched 1797"
    },
    {
     "name": "Public Garden",
     "day": 2,
     "geo": "Boston Public Garden",
-    "photo": null
+    "photo": null,
+    "blurb": "Victorian garden with swan boats on the lagoon"
    },
    {
     "name": "Trinity Church",
     "day": 2,
     "geo": "Trinity Church, Copley Square, Boston",
-    "photo": "photos/wp-trinity-church-boston.jpg"
+    "photo": "photos/wp-trinity-church-boston.jpg",
+    "blurb": "Romanesque church facing Copley Square"
    },
    {
     "name": "Fenway Park",
     "day": 2,
     "geo": "Fenway Park, Boston",
-    "photo": "photos/wp-fenway-park.jpg"
+    "photo": "photos/wp-fenway-park.jpg",
+    "blurb": "Red Sox ballpark, opened 1912, with the Green Monster"
    },
    {
     "name": "Harvard Yard",
     "day": 3,
     "geo": "Harvard Yard, Cambridge",
-    "photo": null
+    "photo": null,
+    "blurb": "Historic heart of Harvard University"
    },
    {
     "name": "MIT",
     "day": 3,
     "geo": "Massachusetts Institute of Technology, Cambridge",
-    "photo": null
+    "photo": null,
+    "blurb": "Famous university campus along the Charles River"
    },
    {
     "name": "Seaport",
     "day": 3,
     "geo": "Seaport Boulevard, Boston",
-    "photo": null
+    "photo": null,
+    "blurb": "Waterfront district of restaurants and harbor views"
    }
   ],
   "tags_all": "#Boston #FreedomTrail #Massachusetts #USATravel #NewEngland #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
@@ -9550,5 +9569,480 @@
    ]
   },
   "tags_all": "#Portland #Oregon #TravelOregon #PDX #PacificNorthwest #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "naples",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "sunset",
+  "flag": "🇮🇹",
+  "title": [
+   "Naples In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Castles, Pizza & the Bay",
+  "hero": "photos/castel-dell-ovo.jpg",
+  "days": [
+   {
+    "t": "Historic Centre",
+    "s": "Naples Cathedral · Spaccanapoli · Cappella Sansevero · Archaeological Museum"
+   },
+   {
+    "t": "Royal Naples & Waterfront",
+    "s": "Piazza del Plebiscito · Royal Palace · Galleria Umberto I · Castel Nuovo · Castel dell'Ovo"
+   },
+   {
+    "t": "Hilltops & Views",
+    "s": "Castel Sant'Elmo · Certosa di San Martino · Capodimonte"
+   }
+  ],
+  "tips": [
+   "<b>Pizza:</b> try a classic margherita in the historic centre",
+   "<b>Views:</b> ride a funicular up to Vomero for the bay",
+   "<b>Pompeii:</b> trains run from the city, go early",
+   "<b>Sansevero:</b> book ahead to see the Veiled Christ"
+  ],
+  "caption": "Naples in 3 days 🇮🇹 Tourist map of castles, pizza & the Bay of Naples\n\nDay 1 – Historic Centre: Naples Cathedral, the long straight street of Spaccanapoli, Cappella Sansevero and the National Archaeological Museum\nDay 2 – Royal Naples & Waterfront: Piazza del Plebiscito, the Royal Palace, Galleria Umberto I, Castel Nuovo and Castel dell'Ovo on the sea\nDay 3 – Hilltops & Views: Castel Sant'Elmo, the Certosa di San Martino and the Capodimonte museum\n\nDid you know? The Historic Centre of Naples has been a UNESCO World Heritage Site since 1995, and the art of the Neapolitan pizzaiuolo was added to UNESCO's intangible heritage list in 2017.\n\nTip: Pompeii, Herculaneum and the Amalfi Coast are all easy day trips from the city.\n\nSave this map for your Italy trip 🍕",
+  "tags": "#Naples #Napoli #Italy #ItalyTravel #AmalfiCoast",
+  "stops": [
+   {
+    "name": "Naples Cathedral",
+    "day": 1,
+    "geo": "Naples Cathedral",
+    "photo": "photos/naples-cathedral.jpg",
+    "blurb": "Gothic cathedral of San Gennaro, the city's patron saint"
+   },
+   {
+    "name": "Spaccanapoli",
+    "day": 1,
+    "geo": "Spaccanapoli, Naples",
+    "photo": null,
+    "blurb": "Straight street slicing through the old Greek-Roman grid"
+   },
+   {
+    "name": "Cappella Sansevero",
+    "day": 1,
+    "geo": "Cappella Sansevero",
+    "photo": null,
+    "blurb": "Chapel holding the marble Veiled Christ sculpture"
+   },
+   {
+    "name": "Archaeological Museum",
+    "day": 1,
+    "geo": "National Archaeological Museum, Naples",
+    "photo": "photos/national-archaeological-museum-naples.jpg",
+    "blurb": "Treasures and mosaics from Pompeii and Herculaneum"
+   },
+   {
+    "name": "Piazza del Plebiscito",
+    "day": 2,
+    "geo": "Piazza del Plebiscito",
+    "photo": "photos/piazza-del-plebiscito.jpg",
+    "blurb": "Vast square framed by a domed church and colonnade"
+   },
+   {
+    "name": "Royal Palace",
+    "day": 2,
+    "geo": "Royal Palace of Naples",
+    "photo": "photos/royal-palace-of-naples.jpg",
+    "blurb": "Former residence of the kings of Naples"
+   },
+   {
+    "name": "Galleria Umberto I",
+    "day": 2,
+    "geo": "Galleria Umberto I",
+    "photo": "photos/galleria-umberto-i.jpg",
+    "blurb": "Glass-domed shopping arcade completed in 1890"
+   },
+   {
+    "name": "Castel Nuovo",
+    "day": 2,
+    "geo": "Castel Nuovo, Naples",
+    "photo": "photos/castel-nuovo.jpg",
+    "blurb": "Medieval castle with a white marble triumphal arch"
+   },
+   {
+    "name": "Castel dell'Ovo",
+    "day": 2,
+    "geo": "Castel dell'Ovo",
+    "photo": "photos/castel-dell-ovo.jpg",
+    "blurb": "Seafront castle on a small islet in the bay"
+   },
+   {
+    "name": "Castel Sant'Elmo",
+    "day": 3,
+    "geo": "Castel Sant'Elmo",
+    "photo": "photos/castel-sant-elmo.jpg",
+    "blurb": "Star-shaped fortress with views over the whole bay"
+   },
+   {
+    "name": "Certosa di San Martino",
+    "day": 3,
+    "geo": "Certosa di San Martino",
+    "photo": "photos/certosa-di-san-martino.jpg",
+    "blurb": "Former monastery, now a museum, on Vomero hill"
+   },
+   {
+    "name": "Capodimonte",
+    "day": 3,
+    "geo": "Museo di Capodimonte",
+    "photo": "photos/museo-di-capodimonte.jpg",
+    "blurb": "Royal palace turned art museum in a large park"
+   }
+  ],
+  "nearby": {
+   "center": "Piazza del Plebiscito",
+   "items": [
+    {
+     "name": "Pompeii",
+     "geo": "Pompeii archaeological site",
+     "photo": "photos/pompeii.jpg",
+     "blurb": "Roman city buried by Vesuvius in AD 79"
+    },
+    {
+     "name": "Royal Palace of Caserta",
+     "geo": "Royal Palace of Caserta",
+     "photo": "photos/royal-palace-of-caserta.jpg",
+     "blurb": "Vast 18th-century royal palace, a UNESCO site"
+    },
+    {
+     "name": "Sorrento",
+     "geo": "Sorrento",
+     "photo": "photos/sorrento.jpg",
+     "blurb": "Clifftop town facing the Bay of Naples"
+    },
+    {
+     "name": "Positano",
+     "geo": "Positano",
+     "photo": "photos/positano.jpg",
+     "blurb": "Pastel houses stacked above the Amalfi Coast"
+    },
+    {
+     "name": "Amalfi",
+     "geo": "Amalfi",
+     "photo": "photos/amalfi.jpg",
+     "blurb": "Historic seafaring town that names the coast"
+    },
+    {
+     "name": "Ravello",
+     "geo": "Ravello",
+     "photo": "photos/ravello.jpg",
+     "blurb": "Hilltop town of villas and gardens above the sea"
+    },
+    {
+     "name": "Capri",
+     "geo": "Capri",
+     "photo": "photos/capri.jpg",
+     "blurb": "Island of cliffs and sea caves, reached by ferry"
+    },
+    {
+     "name": "Paestum",
+     "geo": "Paestum",
+     "photo": "photos/paestum.jpg",
+     "blurb": "Well-preserved ancient Greek temples"
+    }
+   ],
+   "tips": [
+    "<b>Ferries:</b> boats link Naples, Sorrento, Capri and Amalfi",
+    "<b>Pompeii:</b> bring water and good shoes, the site is huge",
+    "<b>Coast road:</b> the Amalfi drive is narrow, buses fill up",
+    "<b>Caserta:</b> leave time for the long palace gardens"
+   ]
+  },
+  "tags_all": "#Naples #Napoli #Italy #ItalyTravel #AmalfiCoast #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "denver",
+  "region": "USA",
+  "kind": "city",
+  "theme": "classic",
+  "flag": "🇺🇸",
+  "title": [
+   "Denver In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · The Mile High City",
+  "hero": "photos/colorado-state-capitol.jpg",
+  "days": [
+   {
+    "t": "Civic Center",
+    "s": "Colorado State Capitol · Civic Center Park · Denver Art Museum · Denver Mint"
+   },
+   {
+    "t": "LoDo",
+    "s": "Union Station · Larimer Square · Coors Field"
+   },
+   {
+    "t": "City Park & Gardens",
+    "s": "Museum of Nature & Science · Denver Botanic Gardens"
+   }
+  ],
+  "tips": [
+   "<b>Altitude:</b> drink plenty of water at 5,280 ft",
+   "<b>Mint tours:</b> free but limited, reserve ahead",
+   "<b>Red Rocks:</b> check the concert calendar before you go",
+   "<b>Weather:</b> sunny days, but pack layers year-round"
+  ],
+  "caption": "Denver in 3 days 🇺🇸 Tourist map of the Mile High City\n\nDay 1 – Civic Center: the gold-domed Colorado State Capitol, Civic Center Park, the Denver Art Museum and the Denver Mint\nDay 2 – LoDo: historic Union Station, Larimer Square and Coors Field\nDay 3 – City Park & Gardens: the Denver Museum of Nature & Science and the Denver Botanic Gardens\n\nDid you know? One of the steps of the State Capitol is marked as exactly one mile above sea level, and the Capitol's dome is covered in gold leaf. Coins struck at the Denver Mint carry a small \"D\" mint mark.\n\nTip: Red Rocks Amphitheatre, Boulder's Flatirons and Rocky Mountain National Park all make great day trips.\n\nSave this map for your Colorado trip 🏔️",
+  "tags": "#Denver #Colorado #MileHighCity #ColoradoTravel #USATravel",
+  "stops": [
+   {
+    "name": "State Capitol",
+    "day": 1,
+    "geo": "Colorado State Capitol",
+    "photo": "photos/colorado-state-capitol.jpg",
+    "blurb": "Gold-domed capitol with a step one mile above sea level"
+   },
+   {
+    "name": "Civic Center Park",
+    "day": 1,
+    "geo": "Civic Center Park, Denver",
+    "photo": null,
+    "blurb": "Beaux-Arts park linking the Capitol and City Hall"
+   },
+   {
+    "name": "Denver Art Museum",
+    "day": 1,
+    "geo": "Denver Art Museum",
+    "photo": null,
+    "blurb": "Art museum with a sharp-angled titanium-clad wing"
+   },
+   {
+    "name": "Denver Mint",
+    "day": 1,
+    "geo": "Denver Mint",
+    "photo": "photos/denver-mint.jpg",
+    "blurb": "U.S. Mint that strikes coins marked with a D"
+   },
+   {
+    "name": "Union Station",
+    "day": 2,
+    "geo": "Denver Union Station",
+    "photo": "photos/denver-union-station.jpg",
+    "blurb": "Restored 1914 rail station with a grand great hall"
+   },
+   {
+    "name": "Larimer Square",
+    "day": 2,
+    "geo": "Larimer Square, Denver",
+    "photo": "photos/larimer-square.jpg",
+    "blurb": "Historic Victorian block of shops and restaurants"
+   },
+   {
+    "name": "Coors Field",
+    "day": 2,
+    "geo": "Coors Field",
+    "photo": null,
+    "blurb": "Home ballpark of the Colorado Rockies since 1995"
+   },
+   {
+    "name": "Nature & Science",
+    "day": 3,
+    "geo": "Denver Museum of Nature and Science",
+    "photo": "photos/denver-museum-of-nature-and-science.jpg",
+    "blurb": "Dinosaurs, space and wildlife halls in City Park"
+   },
+   {
+    "name": "Botanic Gardens",
+    "day": 3,
+    "geo": "Denver Botanic Gardens",
+    "photo": "photos/denver-botanic-gardens.jpg",
+    "blurb": "Themed gardens and a conservatory on York Street"
+   }
+  ],
+  "nearby": {
+   "center": "Colorado State Capitol",
+   "items": [
+    {
+     "name": "Red Rocks",
+     "geo": "Red Rocks Amphitheatre",
+     "photo": "photos/red-rocks-amphitheatre.jpg",
+     "blurb": "Open-air amphitheatre between giant red sandstone rocks"
+    },
+    {
+     "name": "Golden",
+     "geo": "Golden, Colorado",
+     "photo": "photos/golden-colorado.jpg",
+     "blurb": "Old foothills town at the mouth of Clear Creek Canyon"
+    },
+    {
+     "name": "Boulder Flatirons",
+     "geo": "Chautauqua Park, Boulder",
+     "photo": "photos/flatirons.jpg",
+     "blurb": "Slanted rock slabs above Boulder's Chautauqua Park"
+    },
+    {
+     "name": "Rocky Mountain NP",
+     "geo": "Bear Lake, Larimer County, Colorado",
+     "photo": "photos/bear-lake-colorado.jpg",
+     "blurb": "Alpine lakes and peaks around Bear Lake"
+    },
+    {
+     "name": "Garden of the Gods",
+     "geo": "Garden of the Gods",
+     "photo": "photos/garden-of-the-gods.jpg",
+     "blurb": "Red rock formations in Colorado Springs"
+    },
+    {
+     "name": "Pikes Peak",
+     "geo": "Pikes Peak",
+     "photo": "photos/pikes-peak.jpg",
+     "blurb": "Summit over 14,000 ft, reached by road or cog railway"
+    }
+   ],
+   "tips": [
+    "<b>Altitude:</b> go slowly on high peaks and drink water",
+    "<b>Rocky Mountain NP:</b> check timed-entry rules in summer",
+    "<b>Winter:</b> mountain roads need good tires or chains",
+    "<b>Start early:</b> afternoon storms are common in summer"
+   ]
+  },
+  "tags_all": "#Denver #Colorado #MileHighCity #ColoradoTravel #USATravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "yokohama",
+  "region": "Japan",
+  "kind": "city",
+  "theme": "ocean",
+  "flag": "🇯🇵",
+  "title": [
+   "Yokohama In",
+   "2 Days"
+  ],
+  "ribbon": "Tourist Map · Harbour, Chinatown & Gardens",
+  "hero": "photos/yokohama-landmark-tower.jpg",
+  "days": [
+   {
+    "t": "Minato Mirai",
+    "s": "Landmark Tower · Nippon Maru · Cosmo World · Cup Noodles Museum · Red Brick Warehouse"
+   },
+   {
+    "t": "Bay, Chinatown & Gardens",
+    "s": "Ōsanbashi Pier · Yamashita Park · Hikawa Maru · Chinatown · Harbour View Park · Sankeien"
+   }
+  ],
+  "tips": [
+   "<b>Night view:</b> walk the bay at dusk for the lights",
+   "<b>Chinatown:</b> come hungry for steamed buns",
+   "<b>Sankeien:</b> a short bus ride from Chinatown",
+   "<b>From Tokyo:</b> trains take around 30 minutes"
+  ],
+  "caption": "Yokohama in 2 days 🇯🇵 Tourist map of Japan's great port city\n\nDay 1 – Minato Mirai: Yokohama Landmark Tower, the sailing ship Nippon Maru, Cosmo World, the Cup Noodles Museum and the Red Brick Warehouse\nDay 2 – Bay, Chinatown & Gardens: Ōsanbashi Pier, Yamashita Park and the ocean liner Hikawa Maru, Yokohama Chinatown, Harbour View Park and the Sankeien garden\n\nDid you know? Yokohama's port opened to foreign trade in 1859, and Yokohama Chinatown is one of the largest Chinatowns in Asia. The Hikawa Maru is a 1930 ocean liner you can walk aboard.\n\nTip: pair Yokohama with a day trip to Kamakura's Great Buddha or the island of Enoshima.\n\nSave this map for your Japan trip ⚓",
+  "tags": "#Yokohama #Japan #JapanTravel #MinatoMirai #VisitJapan",
+  "stops": [
+   {
+    "name": "Landmark Tower",
+    "day": 1,
+    "geo": "Yokohama Landmark Tower",
+    "photo": "photos/yokohama-landmark-tower.jpg",
+    "blurb": "Skyscraper with an observation deck over the bay"
+   },
+   {
+    "name": "Nippon Maru",
+    "day": 1,
+    "geo": "Nippon Maru, Yokohama",
+    "photo": null,
+    "blurb": "1930 tall ship preserved in a dry dock"
+   },
+   {
+    "name": "Cosmo World",
+    "day": 1,
+    "geo": "Yokohama Cosmo World",
+    "photo": "photos/cosmo-world.jpg",
+    "blurb": "Amusement park with the big Cosmo Clock wheel"
+   },
+   {
+    "name": "Cup Noodles Museum",
+    "day": 1,
+    "geo": "Cup Noodles Museum Yokohama",
+    "photo": null,
+    "blurb": "Museum on instant noodles, design your own cup"
+   },
+   {
+    "name": "Red Brick Warehouse",
+    "day": 1,
+    "geo": "Yokohama Red Brick Warehouse",
+    "photo": "photos/yokohama-red-brick-warehouse.jpg",
+    "blurb": "Early-1900s brick warehouses turned shops and halls"
+   },
+   {
+    "name": "Ōsanbashi Pier",
+    "day": 2,
+    "geo": "Osanbashi Pier",
+    "photo": "photos/osanbashi-pier.jpg",
+    "blurb": "Cruise terminal with a wooden, wave-like rooftop"
+   },
+   {
+    "name": "Yamashita Park",
+    "day": 2,
+    "geo": "Yamashita Park",
+    "photo": "photos/yamashita-park.jpg",
+    "blurb": "Seafront park built on rubble from the 1923 quake"
+   },
+   {
+    "name": "Hikawa Maru",
+    "day": 2,
+    "geo": "Hikawa Maru",
+    "photo": "photos/hikawa-maru.jpg",
+    "blurb": "Historic 1930 ocean liner open as a museum ship"
+   },
+   {
+    "name": "Chinatown",
+    "day": 2,
+    "geo": "Yokohama Chinatown",
+    "photo": "photos/yokohama-chinatown.jpg",
+    "blurb": "Colourful gates and hundreds of food stalls"
+   },
+   {
+    "name": "Harbour View Park",
+    "day": 2,
+    "geo": "Minato-no-Mieru-Oka Park",
+    "photo": null,
+    "blurb": "Hilltop park with views over the harbour"
+   },
+   {
+    "name": "Sankeien",
+    "day": 2,
+    "geo": "Sankeien",
+    "photo": "photos/sankei-en.jpg",
+    "blurb": "Japanese garden with historic buildings and a pagoda"
+   }
+  ],
+  "nearby": {
+   "center": "Yokohama Landmark Tower",
+   "items": [
+    {
+     "name": "Kamakura",
+     "geo": "Kotoku-in",
+     "photo": "photos/kotoku-in.jpg",
+     "blurb": "Great Buddha bronze statue at Kōtoku-in"
+    },
+    {
+     "name": "Odawara Castle",
+     "geo": "Odawara Castle",
+     "photo": "photos/odawara-castle.jpg",
+     "blurb": "Rebuilt castle keep in a park, gateway to Hakone"
+    },
+    {
+     "name": "Hakone",
+     "geo": "Lake Ashi",
+     "photo": "photos/lake-ashi.jpg",
+     "blurb": "Crater lake with views toward Mount Fuji"
+    },
+    {
+     "name": "Kawagoe",
+     "geo": "Kawagoe Toki no Kane",
+     "photo": "photos/kawagoe-saitama.jpg",
+     "blurb": "Edo-era warehouse streets and a wooden bell tower"
+    }
+   ],
+   "tips": [
+    "<b>Rail pass:</b> look at Odakyu's Hakone pass for Hakone",
+    "<b>Enoden:</b> the coastal tram links Kamakura and Enoshima",
+    "<b>Fuji views:</b> clearest on dry winter mornings",
+    "<b>Weekends:</b> Kamakura is busy, go on a weekday"
+   ]
+  },
+  "tags_all": "#Yokohama #Japan #JapanTravel #MinatoMirai #VisitJapan #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  }
 ]

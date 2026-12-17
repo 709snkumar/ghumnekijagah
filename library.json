@@ -2290,55 +2290,64 @@
     "name": "Belém Tower",
     "day": 1,
     "geo": "Torre de Belém, Lisboa",
-    "photo": "photos/wp-bel-m-tower.jpg"
+    "photo": "photos/wp-bel-m-tower.jpg",
+    "blurb": "16th-century riverside fort on the Tagus, a UNESCO site"
    },
    {
     "name": "Jerónimos Monastery",
     "day": 1,
     "geo": "Mosteiro dos Jerónimos, Lisboa",
-    "photo": "photos/wp-jer-nimos-monastery.jpg"
+    "photo": "photos/wp-jer-nimos-monastery.jpg",
+    "blurb": "Manueline monastery where Vasco da Gama is buried"
    },
    {
     "name": "LX Factory",
     "day": 1,
     "geo": "LX Factory, Lisboa",
-    "photo": null
+    "photo": null,
+    "blurb": "Old industrial complex turned shops, cafes and studios"
    },
    {
     "name": "Praça do Comércio",
     "day": 2,
     "geo": "Praça do Comércio, Lisboa",
-    "photo": null
+    "photo": null,
+    "blurb": "Grand riverside square rebuilt after the 1755 earthquake"
    },
    {
     "name": "Santa Justa Lift",
     "day": 2,
     "geo": "Elevador de Santa Justa, Lisboa",
-    "photo": null
+    "photo": null,
+    "blurb": "Iron street lift linking Baixa with the Carmo area"
    },
    {
     "name": "Bairro Alto",
     "day": 2,
     "geo": "Miradouro de São Pedro de Alcântara, Lisboa",
-    "photo": null
+    "photo": null,
+    "blurb": "Hilltop quarter of narrow lanes, bars and fado"
    },
    {
     "name": "São Jorge Castle",
     "day": 3,
     "geo": "Castelo de São Jorge, Lisboa",
-    "photo": "photos/wp-s-o-jorge-castle.jpg"
+    "photo": "photos/wp-s-o-jorge-castle.jpg",
+    "blurb": "Moorish-era castle on the highest hill of the old city"
    },
    {
     "name": "Alfama",
     "day": 3,
     "geo": "Miradouro de Santa Luzia, Lisboa",
-    "photo": null
+    "photo": null,
+    "blurb": "Oldest district, a maze of steep alleys and viewpoints"
    },
    {
     "name": "Tram 28",
     "day": 3,
     "geo": "Largo da Graça, Lisboa",
-    "photo": null
+    "photo": null,
+    "blurb": "Vintage yellow tram winding through the historic hills"
    }
   ],
   "inset": {
@@ -2906,49 +2915,57 @@
     "name": "Osaka Castle",
     "day": 1,
     "geo": "Osaka Castle",
-    "photo": "photos/wp-osaka-castle.jpg"
+    "photo": "photos/wp-osaka-castle.jpg",
+    "blurb": "Rebuilt castle keep in a park ringed by stone walls and moats"
    },
    {
     "name": "Umeda Sky Building",
     "day": 1,
     "geo": "Umeda Sky Building",
-    "photo": "photos/wp-umeda-sky-building.jpg"
+    "photo": "photos/wp-umeda-sky-building.jpg",
+    "blurb": "Twin towers joined by a rooftop observatory"
    },
    {
     "name": "Dotonbori",
     "day": 2,
     "geo": "Dotonbori, Osaka",
-    "photo": "photos/wp-d-tonbori.jpg"
+    "photo": "photos/wp-d-tonbori.jpg",
+    "blurb": "Canal-side street of neon signs and street food"
    },
    {
     "name": "Kuromon Market",
     "day": 2,
     "geo": "Kuromon Market, Osaka",
-    "photo": null
+    "photo": null,
+    "blurb": "Covered food market known as Osaka's kitchen"
    },
    {
     "name": "Tsutenkaku",
     "day": 2,
     "geo": "Tsutenkaku, Osaka",
-    "photo": "photos/wp-ts-tenkaku.jpg"
+    "photo": "photos/wp-ts-tenkaku.jpg",
+    "blurb": "Retro tower above the old Shinsekai district"
    },
    {
     "name": "Shitennō-ji",
     "day": 2,
     "geo": "Shitennoji, Osaka",
-    "photo": null
+    "photo": null,
+    "blurb": "Temple founded by Prince Shotoku in 593"
    },
    {
     "name": "Universal Studios Japan",
     "day": 3,
     "geo": "Universal Studios Japan",
-    "photo": null
+    "photo": null,
+    "blurb": "Movie theme park on Osaka Bay"
    },
    {
     "name": "Kaiyukan Aquarium",
     "day": 3,
     "geo": "Osaka Aquarium Kaiyukan",
-    "photo": "photos/wp-osaka-aquarium-kaiyukan.jpg"
+    "photo": "photos/wp-osaka-aquarium-kaiyukan.jpg",
+    "blurb": "One of the world's larger aquariums, built around a huge central tank"
    }
   ],
   "inset": {
@@ -10044,5 +10061,180 @@
    ]
   },
   "tags_all": "#Yokohama #Japan #JapanTravel #MinatoMirai #VisitJapan #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "verona",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "royal",
+  "flag": "🇮🇹",
+  "title": [
+   "Verona In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Roman Arena & Romeo and Juliet",
+  "hero": "photos/verona-arena.jpg",
+  "days": [
+   {
+    "t": "Arena & Old Town",
+    "s": "Verona Arena · Juliet's House · Piazza delle Erbe · Torre dei Lamberti"
+   },
+   {
+    "t": "Scaligeri Verona",
+    "s": "Piazza dei Signori · Scaliger Tombs · Castelvecchio · San Zeno"
+   },
+   {
+    "t": "Across the Adige",
+    "s": "Verona Cathedral · Ponte Pietra · Roman Theatre · Giardino Giusti"
+   }
+  ],
+  "tips": [
+   "<b>Opera:</b> summer opera nights fill the Arena, book ahead",
+   "<b>Views:</b> climb Torre dei Lamberti for the rooftops",
+   "<b>Walk:</b> the old centre is compact and mostly car-free",
+   "<b>Lake Garda:</b> buses and trains reach the lake in about an hour"
+  ],
+  "caption": "Verona in 3 days 🇮🇹 Tourist map of the city of Romeo and Juliet\n\nDay 1 – Arena & Old Town: the Roman Arena on Piazza Bra, Juliet's House, the market square of Piazza delle Erbe and Torre dei Lamberti\nDay 2 – Scaligeri Verona: Piazza dei Signori, the Gothic Scaliger Tombs, Castelvecchio castle and its bridge, and the Basilica of San Zeno\nDay 3 – Across the Adige: Verona Cathedral, the Roman Ponte Pietra, the Roman Theatre and the Renaissance Giardino Giusti\n\nDid you know? The City of Verona has been a UNESCO World Heritage Site since 2000, and its Roman Arena from the 1st century AD still hosts a summer opera festival.\n\nTip: Sirmione on Lake Garda and the old city of Mantua are both easy day trips.\n\nSave this map for your Italy trip 💕",
+  "tags": "#Verona #Italy #ItalyTravel #Veneto #LakeGarda",
+  "stops": [
+   {
+    "name": "Verona Arena",
+    "day": 1,
+    "geo": "Arena di Verona",
+    "photo": "photos/verona-arena.jpg",
+    "blurb": "Roman amphitheatre from the 1st century AD, still used for opera"
+   },
+   {
+    "name": "Juliet's House",
+    "day": 1,
+    "geo": "Juliet's House, Verona",
+    "photo": null,
+    "blurb": "Medieval house with the famous balcony linked to Shakespeare's Juliet"
+   },
+   {
+    "name": "Piazza delle Erbe",
+    "day": 1,
+    "geo": "Piazza delle Erbe, Verona",
+    "photo": null,
+    "blurb": "Lively market square on the site of the Roman forum"
+   },
+   {
+    "name": "Torre dei Lamberti",
+    "day": 1,
+    "geo": "Torre dei Lamberti, Verona",
+    "photo": "photos/torre-dei-lamberti.jpg",
+    "blurb": "Medieval tower about 84 m tall with views over the city"
+   },
+   {
+    "name": "Piazza dei Signori",
+    "day": 2,
+    "geo": "Piazza dei Signori, Verona",
+    "photo": null,
+    "blurb": "Elegant square with a statue of Dante at its centre"
+   },
+   {
+    "name": "Scaliger Tombs",
+    "day": 2,
+    "geo": "Arche Scaligere, Verona",
+    "photo": "photos/scaliger-tombs.jpg",
+    "blurb": "Gothic tombs of the della Scala family who ruled Verona"
+   },
+   {
+    "name": "Castelvecchio",
+    "day": 2,
+    "geo": "Castelvecchio, Verona",
+    "photo": "photos/castelvecchio-verona.jpg",
+    "blurb": "14th-century castle and fortified bridge, now a museum"
+   },
+   {
+    "name": "Basilica of San Zeno",
+    "day": 2,
+    "geo": "Basilica di San Zeno, Verona",
+    "photo": "photos/basilica-of-san-zeno.jpg",
+    "blurb": "Romanesque basilica with a rose window and bronze doors"
+   },
+   {
+    "name": "Verona Cathedral",
+    "day": 3,
+    "geo": "Duomo di Verona",
+    "photo": "photos/verona-cathedral.jpg",
+    "blurb": "Romanesque cathedral holding an Assumption by Titian"
+   },
+   {
+    "name": "Ponte Pietra",
+    "day": 3,
+    "geo": "Ponte Pietra, Verona",
+    "photo": "photos/ponte-pietra.jpg",
+    "blurb": "Roman stone bridge rebuilt from its own stones after 1945"
+   },
+   {
+    "name": "Roman Theatre",
+    "day": 3,
+    "geo": "Teatro Romano, Verona",
+    "photo": null,
+    "blurb": "Roman theatre on the hillside across the Adige river"
+   },
+   {
+    "name": "Giardino Giusti",
+    "day": 3,
+    "geo": "Giardino Giusti, Verona",
+    "photo": "photos/giardino-giusti.jpg",
+    "blurb": "Renaissance garden of cypress avenues, hedges and terraces"
+   }
+  ],
+  "nearby": {
+   "center": "Piazza Bra, Verona",
+   "items": [
+    {
+     "name": "Sirmione",
+     "geo": "Sirmione",
+     "photo": "photos/sirmione.jpg",
+     "blurb": "Castle town on a narrow peninsula in Lake Garda"
+    },
+    {
+     "name": "Mantua",
+     "geo": "Mantua",
+     "photo": "photos/mantua.jpg",
+     "blurb": "Renaissance city of the Gonzaga, ringed by lakes"
+    },
+    {
+     "name": "Vicenza",
+     "geo": "Vicenza",
+     "photo": "photos/vicenza.jpg",
+     "blurb": "Palladio's city of villas and palaces, a UNESCO site"
+    },
+    {
+     "name": "Padua",
+     "geo": "Padua",
+     "photo": "photos/padua.jpg",
+     "blurb": "University city with Giotto frescoes and Prato della Valle"
+    },
+    {
+     "name": "Venice",
+     "geo": "Piazza San Marco, Venezia",
+     "photo": "photos/grand-canal-venice.jpg",
+     "blurb": "City of canals, reached by direct train from Verona"
+    },
+    {
+     "name": "Soave",
+     "geo": "Soave, Verona",
+     "photo": "photos/soave.jpg",
+     "blurb": "Walled wine village below a medieval castle"
+    },
+    {
+     "name": "Malcesine",
+     "geo": "Malcesine",
+     "photo": "photos/malcesine.jpg",
+     "blurb": "Lakeside village with a castle and cable car to Monte Baldo"
+    }
+   ],
+   "tips": [
+    "<b>Trains:</b> Venice, Padua and Vicenza are on one fast line",
+    "<b>Lake Garda:</b> boats link the lakeside towns in summer",
+    "<b>Mantua:</b> trains take under an hour",
+    "<b>Wine:</b> Soave and Valpolicella vineyards are close by"
+   ]
+  },
+  "tags_all": "#Verona #Italy #ItalyTravel #Veneto #LakeGarda #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  }
 ]

@@ -1095,5 +1095,61 @@
   "id": "miami",
   "theme": "royal",
   "style": "itinerary"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "2026-12-18T00:00:00+05:30",
+  "id": "verona",
+  "theme": "royal",
+  "style": "places"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "2026-12-18T03:00:00+05:30",
+  "id": "tokyo",
+  "theme": "classic",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "2026-12-18T06:00:00+05:30",
+  "id": "krakow",
+  "theme": "forest",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "2026-12-18T09:00:00+05:30",
+  "id": "washingtondc",
+  "theme": "ocean",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "2026-12-18T12:00:00+05:30",
+  "id": "nice",
+  "theme": "royal",
+  "style": "map"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "2026-12-18T15:00:00+05:30",
+  "id": "japan",
+  "theme": "sunset",
+  "style": "map"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "2026-12-18T18:00:00+05:30",
+  "id": "venice",
+  "theme": "forest",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "2026-12-18T21:00:00+05:30",
+  "id": "kanazawa",
+  "theme": "sakura",
+  "style": "map"
  }
 ]

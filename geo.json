@@ -5116,5 +5116,215 @@
 35.2849776,
 139.6739416,
 "Mikasa Park, 小川町, 横須賀市, 神奈川県, 238-8550, 日本"
+],
+"Edinburgh Castle, Edinburgh": [
+55.9486914,
+-3.2004318,
+"Edinburgh Castle, Castlehill, Abbeyhill, Old Town, City of Edinburgh, "
+],
+"Juliet's House, Verona": [
+45.4420051,
+10.9986192,
+"Casa di Giulietta, Via Cappello, Città antica, Centro storico, Verona,"
+],
+"Piazza delle Erbe, Verona": [
+45.443059,
+10.9971729,
+"Piazza delle Erbe, Città antica, Centro storico, Verona, Veneto, Itali"
+],
+"Torre dei Lamberti, Verona": [
+45.4429795,
+10.9977169,
+"Torre dei Lamberti, Cortile del Mercato Vecchio, Città antica, Centro "
+],
+"Piazza dei Signori, Verona": [
+45.4434665,
+10.9980787,
+"Piazza dei Signori, Città antica, Centro storico, Verona, Veneto, 3712"
+],
+"Arche Scaligere, Verona": [
+45.4436592,
+10.9989946,
+"Arche Scaligere, Via Arche Scaligere, Città antica, Centro storico, Ve"
+],
+"Castelvecchio, Verona": [
+45.4395973,
+10.987395,
+"Castelvecchio, Corso Cavour, Cittadella, Centro storico, Verona, Venet"
+],
+"Basilica di San Zeno, Verona": [
+45.4425823,
+10.9792298,
+"Basilica di San Zeno Maggiore, Piazza San Zeno, San Zeno, Centro stori"
+],
+"Ponte Pietra, Verona": [
+45.4478527,
+11.0001035,
+"Ponte Pietra, Città antica, Centro storico, Verona, Veneto, 37121, Ita"
+],
+"Teatro Romano, Verona": [
+45.447608,
+11.0017194,
+"Teatro Romano, Via Redentore, Città antica, Centro storico, Verona, Ve"
+],
+"Giardino Giusti, Verona": [
+45.4436769,
+11.0075814,
+"Giardino Giusti, Veronetta, Centro storico, Verona, Veneto, Italia"
+],
+"Arena di Verona": [
+45.439021,
+10.9949316,
+"Arena di Verona, Via Giuseppe Mazzini, Città antica, Centro storico, V"
+],
+"Piazza Bra, Verona": [
+45.4387862,
+10.9936777,
+"Piazza Bra, Cittadella, Centro storico, Verona, Veneto, Italia"
+],
+"Sirmione": [
+45.492869,
+10.6077258,
+"Sirmione, Brescia, Lombardia, 25019, Italia"
+],
+"Mantua": [
+45.1692628,
+10.6708365,
+"Mantova, Lombardia, Italia"
+],
+"Vicenza": [
+45.6348591,
+11.4063543,
+"Vicenza, Veneto, Italia"
+],
+"Padua": [
+45.3984286,
+11.8956801,
+"Padova, Veneto, 35121-35143, Italia"
+],
+"Soave, Verona": [
+45.4359085,
+11.2425328,
+"Soave, Verona, Veneto, 37038, Italia"
+],
+"Malcesine": [
+45.7684812,
+10.8314662,
+"Malcesine, Verona, Veneto, 37018, Italia"
+],
+"Cardiff Castle": [
+51.4823315,
+-3.181171,
+"Cardiff Castle, Glamorganshire Canal Tunnel, Crockherbtown, Castle Qua"
+],
+"Bute Park, Cardiff": [
+51.4853963,
+-3.1863354,
+"Bute Park, Castle, Cardiff, Cymru / Wales, CF10 3ER, United Kingdom"
+],
+"Principality Stadium, Cardiff": [
+51.4782484,
+-3.1826256,
+"Principality Stadium, Fitzhamon Embankment, Canton, Riverside, Cardiff"
+],
+"Cardiff City Hall": [
+51.4852714,
+-3.1787919,
+"Cardiff City Hall, Gorsedd Gardens Road, Crockherbtown, Civic Centre, "
+],
+"National Museum Cardiff": [
+51.485966,
+-3.1776109,
+"National Museum Cardiff, Museum Avenue, Crockherbtown, Civic Centre, C"
+],
+"Wales Millennium Centre": [
+51.4648966,
+-3.1633162,
+"Wales Millennium Centre, Bute Place, Tiger Bay, Cardiff Bay, Butetown,"
+],
+"Senedd, Cardiff": [
+51.4636528,
+-3.1624831,
+"Senedd, Harbour Drive, Senedd Estate, Cardiff Bay, Butetown, Cardiff, "
+],
+"Norwegian Church, Cardiff Bay": [
+51.4613942,
+-3.1619336,
+"Norwegian Church Arts Centre, Harbour Drive, Tiger Bay, Cardiff Bay, B"
+],
+"Llandaff Cathedral": [
+51.4957479,
+-3.2178545,
+"Llandaff Cathedral, The Cathedral Green, Danescourt, Llandaff, Cardiff"
+],
+"St Fagans National Museum of History": [
+51.486828,
+-3.2765279,
+"St Fagans National Museum of History, St Fagans, Cardiff, Cymru / Wale"
+],
+"Castell Coch": [
+51.5358576,
+-3.2547585,
+"Castell Coch, Tongwynlais, Cardiff, Cymru / Wales, CF15 7JS, United Ki"
+],
+"Duomo di Verona": [
+45.4472321,
+10.9970747,
+"Cattedrale di Santa Maria Matricolare, Via Pietà Vecchia, Città antica"
+],
+"Pierhead, Cardiff": [
+51.4635558,
+-3.1634218,
+"Pierhead, Harbour Drive, Senedd Estate, Cardiff Bay, Butetown, Cardiff"
+],
+"Santa Fe Plaza": [
+35.687419,
+-105.9385336,
+"The Santa Fe Plaza, 63, Santa Fe, Santa Fe County, New Mexico, 87501, "
+],
+"Palace of the Governors, Santa Fe": [
+35.687921,
+-105.9384143,
+"Palace of the Governors, 105, West Palace Avenue, Barrio de Analco His"
+],
+"Loretto Chapel, Santa Fe": [
+35.6856264,
+-105.9375144,
+"Loretto Chapel, 207, Old Santa Fe Trail, Barrio de Analco Historic Dis"
+],
+"San Miguel Chapel, Santa Fe": [
+35.6834587,
+-105.9376813,
+"San Miguel Chapel, 401, Santa Fe, Santa Fe County, New Mexico, 87501, "
+],
+"Georgia O'Keeffe Museum, Santa Fe": [
+35.6891531,
+-105.9410403,
+"Georgia O'Keeffe Museum, 217, Johnson Street, Santa Fe, Santa Fe Count"
+],
+"Canyon Road, Santa Fe": [
+35.6818,
+-105.93,
+"Canyon Road galleries (manual), Santa Fe, New Mexico"
+],
+"New Mexico State Capitol": [
+35.6823019,
+-105.939634,
+"New Mexico State Capitol, 490, Old Santa Fe Trail, Barrio de Analco Hi"
+],
+"Museum of International Folk Art, Santa Fe": [
+35.6640442,
+-105.926545,
+"Museum of International Folk Art, 706, Camino Lejo, Santa Fe, Santa Fe"
+],
+"Bandelier National Monument": [
+35.7844734,
+-106.3128786,
+"Bandelier National Monument, Sandoval County, New Mexico, United State"
+],
+"Cathedral Basilica, Santa Fe": [
+35.6865,
+-105.9362,
+"Cathedral Basilica of St. Francis of Assisi (manual), Cathedral Place, Santa Fe"
 ]
 }

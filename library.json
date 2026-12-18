@@ -4110,73 +4110,85 @@
     "name": "Chain Bridge",
     "day": 1,
     "geo": "Chain Bridge, Budapest",
-    "photo": "photos/sz-chenyi-chain-bridge.jpg"
+    "photo": "photos/sz-chenyi-chain-bridge.jpg",
+    "blurb": "Iconic suspension bridge across the Danube, opened in 1849"
    },
    {
     "name": "Buda Castle",
     "day": 1,
     "geo": "Buda Castle",
-    "photo": "photos/buda-castle.jpg"
+    "photo": "photos/buda-castle.jpg",
+    "blurb": "Royal palace on Castle Hill, home to the National Gallery"
    },
    {
     "name": "Matthias Church",
     "day": 1,
     "geo": "Matthias Church",
-    "photo": "photos/matthias-church.jpg"
+    "photo": "photos/matthias-church.jpg",
+    "blurb": "Gothic church with a colourful tiled roof"
    },
    {
     "name": "Fisherman's Bastion",
     "day": 1,
     "geo": "Fisherman's Bastion",
-    "photo": null
+    "photo": null,
+    "blurb": "Fairytale terraces with views over the Danube"
    },
    {
     "name": "Gellért Hill",
     "day": 1,
     "geo": "Gellért Hill",
-    "photo": null
+    "photo": null,
+    "blurb": "Hill with the Citadel and sweeping city views"
    },
    {
     "name": "Parliament",
     "day": 2,
     "geo": "Hungarian Parliament Building",
-    "photo": "photos/hungarian-parliament-building.jpg"
+    "photo": "photos/hungarian-parliament-building.jpg",
+    "blurb": "Gothic Revival parliament on the Danube, finished in 1904"
    },
    {
     "name": "St Stephen's Basilica",
     "day": 2,
     "geo": "St. Stephen's Basilica, Budapest",
-    "photo": null
+    "photo": null,
+    "blurb": "Grand basilica with a viewing terrace around its dome"
    },
    {
     "name": "Dohány Synagogue",
     "day": 2,
     "geo": "Dohány Street Synagogue",
-    "photo": null
+    "photo": null,
+    "blurb": "One of the largest synagogues in the world"
    },
    {
     "name": "Great Market Hall",
     "day": 2,
     "geo": "Great Market Hall, Budapest",
-    "photo": null
+    "photo": null,
+    "blurb": "Grand 19th-century covered market by the river"
    },
    {
     "name": "Andrássy Avenue",
     "day": 3,
     "geo": "Andrássy Avenue",
-    "photo": null
+    "photo": null,
+    "blurb": "Elegant boulevard above the first metro line on the continent"
    },
    {
     "name": "Heroes' Square",
     "day": 3,
     "geo": "Heroes' Square, Budapest",
-    "photo": "photos/heroes-square-budapest.jpg"
+    "photo": "photos/heroes-square-budapest.jpg",
+    "blurb": "Square with the Millennium Monument and statues of leaders"
    },
    {
     "name": "Széchenyi Bath",
     "day": 3,
     "geo": "Széchenyi thermal bath",
-    "photo": "photos/sz-chenyi-thermal-bath.jpg"
+    "photo": "photos/sz-chenyi-thermal-bath.jpg",
+    "blurb": "Neo-baroque thermal bath with big outdoor pools"
    }
   ],
   "tags_all": "#Budapest #Hungary #Danube #VisitBudapest #EuropeTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
@@ -4940,61 +4952,71 @@
     "name": "Gamla Stan",
     "day": 1,
     "geo": "Gamla stan, Stockholm",
-    "photo": "photos/gamla-stan.jpg"
+    "photo": "photos/gamla-stan.jpg",
+    "blurb": "Old town of cobbled lanes and colourful merchant houses"
    },
    {
     "name": "Royal Palace",
     "day": 1,
     "geo": "Kungliga slottet, Stockholm",
-    "photo": "photos/stockholm-palace.jpg"
+    "photo": "photos/stockholm-palace.jpg",
+    "blurb": "Baroque official residence of the Swedish monarch"
    },
    {
     "name": "Storkyrkan",
     "day": 1,
     "geo": "Storkyrkan, Stockholm",
-    "photo": "photos/storkyrkan.jpg"
+    "photo": "photos/storkyrkan.jpg",
+    "blurb": "Medieval cathedral with a famous St George and the Dragon"
    },
    {
     "name": "Nobel Prize Museum",
     "day": 1,
     "geo": "Nobel Prize Museum, Stockholm",
-    "photo": "photos/nobel-prize-museum.jpg"
+    "photo": "photos/nobel-prize-museum.jpg",
+    "blurb": "Museum of the Nobel Prize on the Stortorget square"
    },
    {
     "name": "Vasa Museum",
     "day": 2,
     "geo": "Vasa Museum, Stockholm",
-    "photo": "photos/vasa-museum.jpg"
+    "photo": "photos/vasa-museum.jpg",
+    "blurb": "Home of the Vasa, a warship that sank in 1628"
    },
    {
     "name": "ABBA The Museum",
     "day": 2,
     "geo": "ABBA The Museum",
-    "photo": null
+    "photo": null,
+    "blurb": "Interactive museum about the Swedish pop group"
    },
    {
     "name": "Skansen",
     "day": 2,
     "geo": "Skansen, Stockholm",
-    "photo": "photos/skansen.jpg"
+    "photo": "photos/skansen.jpg",
+    "blurb": "Open-air museum and zoo, opened in 1891"
    },
    {
     "name": "City Hall",
     "day": 3,
     "geo": "Stockholms stadshus",
-    "photo": "photos/stockholm-city-hall.jpg"
+    "photo": "photos/stockholm-city-hall.jpg",
+    "blurb": "Venue of the Nobel banquet, with a 106 m tower"
    },
    {
     "name": "Moderna Museet",
     "day": 3,
     "geo": "Moderna Museet, Stockholm",
-    "photo": "photos/moderna-museet.jpg"
+    "photo": "photos/moderna-museet.jpg",
+    "blurb": "Modern art museum on the island of Skeppsholmen"
    },
    {
     "name": "Fotografiska",
     "day": 3,
     "geo": "Fotografiska, Stockholm",
-    "photo": null
+    "photo": null,
+    "blurb": "Photography museum on the Södermalm waterfront"
    }
   ],
   "tags_all": "#Stockholm #Sweden #VisitStockholm #GamlaStan #Europe #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
@@ -10236,5 +10258,477 @@
    ]
   },
   "tags_all": "#Verona #Italy #ItalyTravel #Veneto #LakeGarda #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "strasbourg",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "classic",
+  "flag": "🇫🇷",
+  "title": [
+   "Strasbourg In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Cathedral, Petite France & Alsace",
+  "hero": "photos/petite-france-strasbourg.jpg",
+  "days": [
+   {
+    "t": "Grande Île",
+    "s": "Cathedral · Maison Kammerzell · Palais Rohan · Place Kléber"
+   },
+   {
+    "t": "Petite France",
+    "s": "Petite France · Ponts Couverts · Barrage Vauban · St Thomas"
+   },
+   {
+    "t": "European Quarter",
+    "s": "European Parliament · Parc de l'Orangerie"
+   }
+  ],
+  "tips": [
+   "<b>Views:</b> climb the cathedral platform for rooftop views",
+   "<b>Boats:</b> river cruises loop around the Grande Île",
+   "<b>Walk:</b> the old centre is compact and easy on foot",
+   "<b>Alsace:</b> trains reach Colmar in about half an hour"
+  ],
+  "caption": "Strasbourg in 3 days 🇫🇷 Tourist map of the capital of Alsace\n\nDay 1 – Grande Île: the Gothic cathedral and its astronomical clock, the carved Maison Kammerzell, Palais Rohan and Place Kléber\nDay 2 – Petite France: half-timbered houses on the canals, the towers of the Ponts Couverts, the Barrage Vauban terrace and the Church of St Thomas\nDay 3 – European Quarter: the European Parliament and the leafy Parc de l'Orangerie\n\nDid you know? Strasbourg's Grande Île has been a UNESCO World Heritage Site since 1988, and the cathedral's 142 m spire made it the world's tallest building from 1647 to 1874.\n\nTip: Colmar, Obernai and the Alsace wine villages are easy day trips.\n\nSave this map for your France trip 💕",
+  "tags": "#Strasbourg #France #Alsace #FranceTravel #PetiteFrance",
+  "stops": [
+   {
+    "name": "Strasbourg Cathedral",
+    "day": 1,
+    "geo": "Strasbourg Cathedral",
+    "photo": "photos/strasbourg-cathedral.jpg",
+    "blurb": "Gothic cathedral with a 142 m spire and an astronomical clock"
+   },
+   {
+    "name": "Maison Kammerzell",
+    "day": 1,
+    "geo": "Maison Kammerzell, Strasbourg",
+    "photo": null,
+    "blurb": "Richly carved half-timbered house beside the cathedral"
+   },
+   {
+    "name": "Palais Rohan",
+    "day": 1,
+    "geo": "Palais Rohan, Strasbourg",
+    "photo": "photos/palais-rohan-strasbourg.jpg",
+    "blurb": "18th-century bishops' palace, now home to three museums"
+   },
+   {
+    "name": "Place Kléber",
+    "day": 1,
+    "geo": "Place Kléber, Strasbourg",
+    "photo": "photos/place-kl-ber.jpg",
+    "blurb": "Main square of the city, named after General Kléber"
+   },
+   {
+    "name": "Petite France",
+    "day": 2,
+    "geo": "Petite France, Strasbourg",
+    "photo": "photos/petite-france-strasbourg.jpg",
+    "blurb": "Old tanners' quarter of half-timbered houses and canals"
+   },
+   {
+    "name": "Ponts Couverts",
+    "day": 2,
+    "geo": "Ponts Couverts, Strasbourg",
+    "photo": null,
+    "blurb": "Bridges guarded by medieval defensive towers"
+   },
+   {
+    "name": "Barrage Vauban",
+    "day": 2,
+    "geo": "Barrage Vauban, Strasbourg",
+    "photo": "photos/barrage-vauban.jpg",
+    "blurb": "17th-century weir with a rooftop terrace view"
+   },
+   {
+    "name": "Church of St Thomas",
+    "day": 2,
+    "geo": "Église Saint-Thomas, Strasbourg",
+    "photo": null,
+    "blurb": "Protestant church where Mozart played the organ"
+   },
+   {
+    "name": "European Parliament",
+    "day": 3,
+    "geo": "Louise Weiss building, Strasbourg",
+    "photo": "photos/louise-weiss-building.jpg",
+    "blurb": "Official seat of the European Parliament"
+   },
+   {
+    "name": "Parc de l'Orangerie",
+    "day": 3,
+    "geo": "Parc de l'Orangerie, Strasbourg",
+    "photo": null,
+    "blurb": "Strasbourg's oldest park, with a lake and storks"
+   }
+  ],
+  "nearby": {
+   "center": "Place Kléber, Strasbourg",
+   "items": [
+    {
+     "name": "Colmar",
+     "geo": "Colmar",
+     "photo": "photos/colmar.jpg",
+     "blurb": "Canal-side old town of colourful half-timbered houses"
+    },
+    {
+     "name": "Obernai",
+     "geo": "Obernai",
+     "photo": "photos/obernai.jpg",
+     "blurb": "Walled wine town with a belfry and Renaissance square"
+    },
+    {
+     "name": "Riquewihr",
+     "geo": "Riquewihr",
+     "photo": "photos/riquewihr.jpg",
+     "blurb": "Medieval wine village set among the vineyards"
+    },
+    {
+     "name": "Kaysersberg",
+     "geo": "Kaysersberg",
+     "photo": "photos/kaysersberg.jpg",
+     "blurb": "Vineyard village below a ruined castle"
+    },
+    {
+     "name": "Haut-Kœnigsbourg",
+     "geo": "Château du Haut-Kœnigsbourg",
+     "photo": "photos/haut-k-nigsbourg.jpg",
+     "blurb": "Restored hilltop castle above the Alsace plain"
+    },
+    {
+     "name": "Eguisheim",
+     "geo": "Eguisheim",
+     "photo": "photos/eguisheim.jpg",
+     "blurb": "Round village of flower-decked lanes ringing a castle"
+    },
+    {
+     "name": "Baden-Baden",
+     "geo": "Baden-Baden",
+     "photo": "photos/baden-baden.jpg",
+     "blurb": "Elegant German spa town in the Black Forest"
+    }
+   ],
+   "tips": [
+    "<b>Trains:</b> Colmar and Obernai are direct from Strasbourg",
+    "<b>Wine Route:</b> a car makes the village hopping easier",
+    "<b>Germany:</b> Baden-Baden is just across the Rhine",
+    "<b>Christmas:</b> Alsace towns hold famous Christmas markets"
+   ]
+  },
+  "tags_all": "#Strasbourg #France #Alsace #FranceTravel #PetiteFrance #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "cardiff",
+  "region": "UK",
+  "kind": "city",
+  "theme": "forest",
+  "flag": "🏴󠁧󠁢󠁷󠁬󠁳󠁿",
+  "title": [
+   "Cardiff In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Castles, Cardiff Bay & Welsh Culture",
+  "hero": "photos/cardiff-castle.jpg",
+  "days": [
+   {
+    "t": "City Centre",
+    "s": "Cardiff Castle · Bute Park · Principality Stadium · City Hall · National Museum"
+   },
+   {
+    "t": "Cardiff Bay",
+    "s": "Wales Millennium Centre · Senedd · Cardiff Bay Barrage"
+   },
+   {
+    "t": "Castles & Heritage",
+    "s": "Llandaff Cathedral · St Fagans · Castell Coch"
+   }
+  ],
+  "tips": [
+   "<b>Castles:</b> Cardiff Castle and Castell Coch share a Victorian designer",
+   "<b>Bay:</b> water buses link the centre with Cardiff Bay",
+   "<b>Match days:</b> the city fills up, book rooms early",
+   "<b>Walk:</b> Bute Park runs right into the city centre"
+  ],
+  "caption": "Cardiff in 3 days 🏴󠁧󠁢󠁷󠁬󠁳󠁿 Tourist map of the capital of Wales\n\nDay 1 – City Centre: Cardiff Castle, the green spaces of Bute Park, the Principality Stadium, City Hall and National Museum Cardiff\nDay 2 – Cardiff Bay: the Wales Millennium Centre, the Senedd and a walk along the Cardiff Bay Barrage\nDay 3 – Castles & Heritage: Llandaff Cathedral, the open-air St Fagans National Museum of History and the fairytale Castell Coch\n\nDid you know? Cardiff Castle's lavish Victorian rooms and the hilltop Castell Coch were both designed by William Burges for the Marquess of Bute.\n\nTip: Caerphilly Castle, the Brecon Beacons and Tintern Abbey all make easy day trips.\n\nSave this map for your Wales trip 💕",
+  "tags": "#Cardiff #Wales #VisitWales #UKTravel #CardiffCastle",
+  "stops": [
+   {
+    "name": "Cardiff Castle",
+    "day": 1,
+    "geo": "Cardiff Castle",
+    "photo": "photos/cardiff-castle.jpg",
+    "blurb": "Norman keep and lavish Victorian Gothic rooms in the city centre"
+   },
+   {
+    "name": "Bute Park",
+    "day": 1,
+    "geo": "Bute Park, Cardiff",
+    "photo": "photos/bute-park.jpg",
+    "blurb": "Large riverside park stretching north from the castle"
+   },
+   {
+    "name": "Principality Stadium",
+    "day": 1,
+    "geo": "Principality Stadium, Cardiff",
+    "photo": "photos/millennium-stadium.jpg",
+    "blurb": "National stadium of Wales with a retractable roof"
+   },
+   {
+    "name": "Cardiff City Hall",
+    "day": 1,
+    "geo": "Cardiff City Hall",
+    "photo": "photos/cardiff-city-hall.jpg",
+    "blurb": "Edwardian Baroque hall with a dragon on its dome"
+   },
+   {
+    "name": "National Museum Cardiff",
+    "day": 1,
+    "geo": "National Museum Cardiff",
+    "photo": "photos/national-museum-cardiff.jpg",
+    "blurb": "Art and natural history, with a strong Impressionist collection"
+   },
+   {
+    "name": "Wales Millennium Centre",
+    "day": 2,
+    "geo": "Wales Millennium Centre",
+    "photo": "photos/wales-millennium-centre.jpg",
+    "blurb": "Arts centre with giant Welsh and English words on its front"
+   },
+   {
+    "name": "Senedd",
+    "day": 2,
+    "geo": "Senedd, Cardiff",
+    "photo": "photos/senedd-building.jpg",
+    "blurb": "Home of the Welsh Parliament, built of glass, slate and wood"
+   },
+   {
+    "name": "Cardiff Bay Barrage",
+    "day": 2,
+    "geo": "Cardiff Bay Barrage",
+    "photo": "photos/cardiff-bay-barrage.jpg",
+    "blurb": "Walk or cycle across the barrage that created the bay"
+   },
+   {
+    "name": "Llandaff Cathedral",
+    "day": 3,
+    "geo": "Llandaff Cathedral",
+    "photo": "photos/llandaff-cathedral.jpg",
+    "blurb": "Historic cathedral in the village-like suburb of Llandaff"
+   },
+   {
+    "name": "St Fagans",
+    "day": 3,
+    "geo": "St Fagans National Museum of History",
+    "photo": "photos/st-fagans-national-museum-of-history.jpg",
+    "blurb": "Open-air museum of historic Welsh buildings"
+   },
+   {
+    "name": "Castell Coch",
+    "day": 3,
+    "geo": "Castell Coch",
+    "photo": "photos/castell-coch.jpg",
+    "blurb": "Fairytale Gothic Revival castle in the woods north of the city"
+   }
+  ],
+  "nearby": {
+   "center": "Cardiff Castle",
+   "items": [
+    {
+     "name": "Caerphilly Castle",
+     "geo": "Caerphilly Castle",
+     "photo": "photos/caerphilly-castle.jpg",
+     "blurb": "Huge 13th-century castle with a famous leaning tower"
+    },
+    {
+     "name": "Brecon",
+     "geo": "Brecon",
+     "photo": "photos/brecon-cathedral.jpg",
+     "blurb": "Market town with a cathedral, gateway to the Beacons"
+    },
+    {
+     "name": "Tintern Abbey",
+     "geo": "Tintern Abbey",
+     "photo": "photos/tintern-abbey.jpg",
+     "blurb": "Romantic Cistercian abbey ruins in the Wye Valley"
+    },
+    {
+     "name": "Bath",
+     "geo": "Bath, Somerset",
+     "photo": "photos/bath-somerset.jpg",
+     "blurb": "Georgian city with Roman baths, a UNESCO site"
+    }
+   ],
+   "tips": [
+    "<b>Trains:</b> Bath is about an hour by direct train",
+    "<b>Hiking:</b> Pen y Fan is a popular half-day walk, check the weather",
+    "<b>Car:</b> the Wye Valley and Gower are easiest by car",
+    "<b>Castles:</b> South Wales has dozens of castles to explore"
+   ]
+  },
+  "tags_all": "#Cardiff #Wales #VisitWales #UKTravel #CardiffCastle #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "atlanta",
+  "region": "USA",
+  "kind": "city",
+  "theme": "sunset",
+  "flag": "🇺🇸",
+  "title": [
+   "Atlanta In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Olympic Park, MLK & Midtown",
+  "hero": "photos/piedmont-park.jpg",
+  "days": [
+   {
+    "t": "Downtown",
+    "s": "Centennial Olympic Park · Georgia Aquarium · World of Coca-Cola · State Capitol"
+   },
+   {
+    "t": "Sweet Auburn & Old Fourth Ward",
+    "s": "MLK National Historical Park · Ponce City Market · Fox Theatre"
+   },
+   {
+    "t": "Midtown & Buckhead",
+    "s": "Piedmont Park · Atlanta Botanical Garden · Atlanta History Center"
+   }
+  ],
+  "tips": [
+   "<b>Tickets:</b> book the aquarium and Coca-Cola visits ahead",
+   "<b>MARTA:</b> trains link the airport, Downtown and Midtown",
+   "<b>BeltLine:</b> walk or bike the Eastside Trail to Ponce City Market",
+   "<b>Heat:</b> summers are hot and humid, start early"
+  ],
+  "caption": "Atlanta in 3 days 🇺🇸 Tourist map of the capital of Georgia\n\nDay 1 – Downtown: Centennial Olympic Park, the Georgia Aquarium, World of Coca-Cola and the gold-domed Georgia State Capitol\nDay 2 – Sweet Auburn & Old Fourth Ward: Martin Luther King Jr. National Historical Park, Ponce City Market on the BeltLine and the Fox Theatre\nDay 3 – Midtown & Buckhead: Piedmont Park, the Atlanta Botanical Garden and the Atlanta History Center\n\nDid you know? Centennial Olympic Park was built for the 1996 Summer Olympics, and Dr. Martin Luther King Jr. was born in Atlanta in 1929, a few blocks from Ebenezer Baptist Church.\n\nTip: Stone Mountain, the alpine-style town of Helen and Chattanooga make great trips out of the city.\n\nSave this map for your USA trip 💕",
+  "tags": "#Atlanta #Georgia #USATravel #ExploreGeorgia #VisitAtlanta",
+  "stops": [
+   {
+    "name": "Centennial Olympic Park",
+    "day": 1,
+    "geo": "Centennial Olympic Park, Atlanta",
+    "photo": "photos/centennial-olympic-park.jpg",
+    "blurb": "Downtown park built for the 1996 Summer Olympics"
+   },
+   {
+    "name": "Georgia Aquarium",
+    "day": 1,
+    "geo": "Georgia Aquarium",
+    "photo": "photos/georgia-aquarium.jpg",
+    "blurb": "One of the largest aquariums in the world, home to whale sharks"
+   },
+   {
+    "name": "World of Coca-Cola",
+    "day": 1,
+    "geo": "World of Coca-Cola",
+    "photo": "photos/world-of-coca-cola.jpg",
+    "blurb": "Museum of the soft drink invented in Atlanta in 1886"
+   },
+   {
+    "name": "Georgia State Capitol",
+    "day": 1,
+    "geo": "Georgia State Capitol",
+    "photo": "photos/georgia-state-capitol.jpg",
+    "blurb": "Capitol building crowned with a gold-leaf dome"
+   },
+   {
+    "name": "MLK National Historical Park",
+    "day": 2,
+    "geo": "Martin Luther King Jr. National Historical Park",
+    "photo": "photos/martin-luther-king-jr-national-historical-park.jpg",
+    "blurb": "Dr. King's birth home and Ebenezer Baptist Church"
+   },
+   {
+    "name": "Ponce City Market",
+    "day": 2,
+    "geo": "Ponce City Market",
+    "photo": "photos/ponce-city-market.jpg",
+    "blurb": "Food hall in a historic Sears building on the BeltLine"
+   },
+   {
+    "name": "Fox Theatre",
+    "day": 2,
+    "geo": "Fox Theatre, Atlanta",
+    "photo": "photos/fox-theatre-atlanta.jpg",
+    "blurb": "Opulent 1929 movie palace on Peachtree Street"
+   },
+   {
+    "name": "Piedmont Park",
+    "day": 3,
+    "geo": "Piedmont Park",
+    "photo": "photos/piedmont-park.jpg",
+    "blurb": "Midtown's big green park with skyline views over the lake"
+   },
+   {
+    "name": "Atlanta Botanical Garden",
+    "day": 3,
+    "geo": "Atlanta Botanical Garden",
+    "photo": "photos/atlanta-botanical-garden.jpg",
+    "blurb": "Gardens and conservatories next to Piedmont Park"
+   },
+   {
+    "name": "Atlanta History Center",
+    "day": 3,
+    "geo": "Atlanta History Center",
+    "photo": "photos/atlanta-history-center.jpg",
+    "blurb": "History museum and the 1928 Swan House in Buckhead"
+   }
+  ],
+  "nearby": {
+   "center": "Five Points, Atlanta",
+   "items": [
+    {
+     "name": "Stone Mountain",
+     "geo": "Stone Mountain Park",
+     "photo": "photos/stone-mountain.jpg",
+     "blurb": "Giant granite dome with trails and a summit skyride"
+    },
+    {
+     "name": "Helen",
+     "geo": "Helen, Georgia",
+     "photo": "photos/helen-georgia.jpg",
+     "blurb": "Alpine-style village in the North Georgia mountains"
+    },
+    {
+     "name": "Tallulah Gorge",
+     "geo": "Tallulah Gorge State Park",
+     "photo": "photos/tallulah-gorge-state-park.jpg",
+     "blurb": "Deep gorge with waterfalls and a suspension bridge"
+    },
+    {
+     "name": "Amicalola Falls",
+     "geo": "Amicalola Falls State Park",
+     "photo": "photos/amicalola-falls.jpg",
+     "blurb": "Tall cascading waterfall in the Blue Ridge foothills"
+    },
+    {
+     "name": "Athens",
+     "geo": "Athens, Georgia",
+     "photo": "photos/athens-georgia.jpg",
+     "blurb": "Lively college town known for its music scene"
+    },
+    {
+     "name": "Chattanooga",
+     "geo": "Chattanooga",
+     "photo": "photos/chattanooga-tennessee.jpg",
+     "blurb": "Tennessee River city below Lookout Mountain"
+    },
+    {
+     "name": "Callaway Gardens",
+     "geo": "Callaway Gardens",
+     "photo": "photos/callaway-gardens.jpg",
+     "blurb": "Resort gardens and lakes at Pine Mountain"
+    }
+   ],
+   "tips": [
+    "<b>Car:</b> most day trips are easiest by car",
+    "<b>Mountains:</b> North Georgia is colourful in autumn",
+    "<b>Traffic:</b> leave early to beat the rush hour",
+    "<b>Hiking:</b> wear good shoes for the falls and gorge trails"
+   ]
+  },
+  "tags_all": "#Atlanta #Georgia #USATravel #ExploreGeorgia #VisitAtlanta #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  }
 ]

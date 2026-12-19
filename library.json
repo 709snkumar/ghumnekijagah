@@ -5157,37 +5157,43 @@
     "name": "Mozart's Birthplace",
     "day": 1,
     "geo": "Mozarts Geburtshaus",
-    "photo": "photos/mozart-s-birthplace.jpg"
+    "photo": "photos/mozart-s-birthplace.jpg",
+    "blurb": "Yellow house on Getreidegasse where Mozart was born in 1756"
    },
    {
     "name": "Salzburg Cathedral",
     "day": 1,
     "geo": "Salzburg Cathedral",
-    "photo": "photos/salzburg-cathedral.jpg"
+    "photo": "photos/salzburg-cathedral.jpg",
+    "blurb": "Baroque cathedral where Mozart was baptised"
    },
    {
     "name": "Residenzplatz",
     "day": 1,
     "geo": "Residenzplatz, Salzburg",
-    "photo": "photos/residenzplatz.jpg"
+    "photo": "photos/residenzplatz.jpg",
+    "blurb": "Grand square with a Baroque fountain beside the Residenz palace"
    },
    {
     "name": "St Peter's Abbey",
     "day": 1,
     "geo": "St Peter's Abbey, Salzburg",
-    "photo": "photos/st-peter-s-abbey-salzburg.jpg"
+    "photo": "photos/st-peter-s-abbey-salzburg.jpg",
+    "blurb": "One of the oldest monasteries in the German-speaking world"
    },
    {
     "name": "Hohensalzburg Fortress",
     "day": 1,
     "geo": "Hohensalzburg Fortress",
-    "photo": "photos/hohensalzburg-fortress.jpg"
+    "photo": "photos/hohensalzburg-fortress.jpg",
+    "blurb": "One of the largest medieval castles in Europe"
    },
    {
     "name": "Mirabell Palace",
     "day": 2,
     "geo": "Mirabell Palace, Salzburg",
-    "photo": "photos/mirabell-palace.jpg"
+    "photo": "photos/mirabell-palace.jpg",
+    "blurb": "Palace gardens seen in The Sound of Music"
    },
    {
     "name": "Mozart Residence",
@@ -5199,7 +5205,8 @@
     "name": "Kapuzinerberg",
     "day": 2,
     "geo": "Kapuzinerberg, Salzburg",
-    "photo": "photos/kapuzinerberg.jpg"
+    "photo": "photos/kapuzinerberg.jpg",
+    "blurb": "Wooded hill with views over the old town and fortress"
    }
   ],
   "inset": {
@@ -5445,43 +5452,50 @@
     "name": "Seville Cathedral & Giralda",
     "day": 1,
     "geo": "Seville Cathedral",
-    "photo": "photos/seville-cathedral.jpg"
+    "photo": "photos/seville-cathedral.jpg",
+    "blurb": "One of the largest Gothic cathedrals, with the Giralda tower"
    },
    {
     "name": "Real Alcázar",
     "day": 1,
     "geo": "Real Alcázar of Seville",
-    "photo": "photos/alc-zar-of-seville.jpg"
+    "photo": "photos/alc-zar-of-seville.jpg",
+    "blurb": "Royal palace of Mudéjar courtyards and gardens, UNESCO listed"
    },
    {
     "name": "Archivo de Indias",
     "day": 1,
     "geo": "Archivo de Indias, Seville",
-    "photo": "photos/general-archive-of-the-indies.jpg"
+    "photo": "photos/general-archive-of-the-indies.jpg",
+    "blurb": "Archive of Spain's empire in the Americas, UNESCO listed"
    },
    {
     "name": "Casa de Pilatos",
     "day": 1,
     "geo": "Casa de Pilatos, Seville",
-    "photo": "photos/casa-de-pilatos.jpg"
+    "photo": "photos/casa-de-pilatos.jpg",
+    "blurb": "Palace mixing Mudéjar and Renaissance styles, with tiled patios"
    },
    {
     "name": "Setas de Sevilla",
     "day": 1,
     "geo": "Setas de Sevilla",
-    "photo": "photos/metropol-parasol.jpg"
+    "photo": "photos/metropol-parasol.jpg",
+    "blurb": "Giant wooden canopy with a rooftop walkway"
    },
    {
     "name": "Plaza de España",
     "day": 2,
     "geo": "Plaza de España, Seville",
-    "photo": "photos/plaza-de-espa-a-seville.jpg"
+    "photo": "photos/plaza-de-espa-a-seville.jpg",
+    "blurb": "Semicircular plaza built for the 1929 Ibero-American Exposition"
    },
    {
     "name": "Torre del Oro",
     "day": 2,
     "geo": "Torre del Oro, Seville",
-    "photo": "photos/torre-del-oro.jpg"
+    "photo": "photos/torre-del-oro.jpg",
+    "blurb": "13th-century watchtower on the Guadalquivir river"
    },
    {
     "name": "Maestranza Bullring",
@@ -10730,5 +10744,167 @@
    ]
   },
   "tags_all": "#Atlanta #Georgia #USATravel #ExploreGeorgia #VisitAtlanta #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "bordeaux",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "royal",
+  "flag": "🇫🇷",
+  "title": [
+   "Bordeaux In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Riverfront, Old Town & Cité du Vin",
+  "hero": "photos/place-de-la-bourse.jpg",
+  "days": [
+   {
+    "t": "Riverfront & Old Town",
+    "s": "Place de la Bourse · Miroir d'eau · Porte Cailhau · Grosse Cloche"
+   },
+   {
+    "t": "Cathedral & Saint-Michel",
+    "s": "Cathédrale Saint-André · Basilique Saint-Michel · Pont de pierre"
+   },
+   {
+    "t": "Golden Triangle & Chartrons",
+    "s": "Grand Théâtre · Esplanade des Quinconces · Jardin Public · Cité du Vin"
+   }
+  ],
+  "tips": [
+   "<b>Tram:</b> trams link the old town, the river and the Cité du Vin",
+   "<b>Wine:</b> book château visits and tastings ahead",
+   "<b>Evening:</b> see the Miroir d'eau reflect the Bourse at dusk",
+   "<b>Walk:</b> the riverside quays are best explored on foot or by bike"
+  ],
+  "caption": "Bordeaux in 3 days 🇫🇷 Tourist map of France's wine capital\n\nDay 1 – Riverfront & Old Town: Place de la Bourse and its Miroir d'eau, the Porte Cailhau gate and the Grosse Cloche belfry\nDay 2 – Cathedral & Saint-Michel: Cathédrale Saint-André, the Basilique Saint-Michel and a walk across the Pont de pierre\nDay 3 – Golden Triangle & Chartrons: the Grand Théâtre, the Esplanade des Quinconces, the Jardin Public and La Cité du Vin\n\nDid you know? Bordeaux's historic centre, the 'Port of the Moon', has been a UNESCO World Heritage Site since 2007, and the Grand Théâtre opened in 1780.\n\nTip: Saint-Émilion, the Dune du Pilat and the Médoc wine villages make great day trips.\n\nSave this map for your France trip 💕",
+  "tags": "#Bordeaux #France #FranceTravel #Gironde #VisitBordeaux",
+  "stops": [
+   {
+    "name": "Place de la Bourse",
+    "day": 1,
+    "geo": "Place de la Bourse, Bordeaux",
+    "photo": "photos/place-de-la-bourse.jpg",
+    "blurb": "18th-century royal square facing the Garonne river"
+   },
+   {
+    "name": "Miroir d'eau",
+    "day": 1,
+    "geo": "Miroir d'eau, Bordeaux",
+    "photo": "photos/miroir-d-eau.jpg",
+    "blurb": "Shallow reflecting pool that mirrors the Place de la Bourse"
+   },
+   {
+    "name": "Porte Cailhau",
+    "day": 1,
+    "geo": "Porte Cailhau",
+    "photo": "photos/porte-cailhau.jpg",
+    "blurb": "Turreted 15th-century city gate in the old town"
+   },
+   {
+    "name": "Grosse Cloche",
+    "day": 1,
+    "geo": "Grosse Cloche, Bordeaux",
+    "photo": null,
+    "blurb": "Medieval belfry, one of the oldest in France"
+   },
+   {
+    "name": "Cathédrale Saint-André",
+    "day": 2,
+    "geo": "Cathédrale Saint-André, Bordeaux",
+    "photo": "photos/bordeaux-cathedral.jpg",
+    "blurb": "Gothic cathedral with the separate Pey-Berland tower"
+   },
+   {
+    "name": "Basilique Saint-Michel",
+    "day": 2,
+    "geo": "Basilique Saint-Michel, Bordeaux",
+    "photo": "photos/basilica-of-st-michael-bordeaux.jpg",
+    "blurb": "Gothic basilica with a soaring detached bell tower"
+   },
+   {
+    "name": "Pont de pierre",
+    "day": 2,
+    "geo": "Pont de pierre, Bordeaux",
+    "photo": "photos/pont-de-pierre-bordeaux.jpg",
+    "blurb": "Brick-and-stone bridge of 17 arches, finished in 1822"
+   },
+   {
+    "name": "Grand Théâtre",
+    "day": 3,
+    "geo": "Grand Théâtre de Bordeaux",
+    "photo": "photos/grand-th-tre-de-bordeaux.jpg",
+    "blurb": "Neoclassical opera house with 12 columns, opened 1780"
+   },
+   {
+    "name": "Esplanade des Quinconces",
+    "day": 3,
+    "geo": "Esplanade des Quinconces",
+    "photo": null,
+    "blurb": "Vast square with the Monument aux Girondins fountain"
+   },
+   {
+    "name": "Jardin Public",
+    "day": 3,
+    "geo": "Jardin Public, Bordeaux",
+    "photo": null,
+    "blurb": "18th-century landscaped park near the Chartrons quarter"
+   },
+   {
+    "name": "La Cité du Vin",
+    "day": 3,
+    "geo": "Cité du Vin",
+    "photo": "photos/la-cit-du-vin.jpg",
+    "blurb": "Wine museum in a curving riverside building, opened 2016"
+   }
+  ],
+  "nearby": {
+   "center": "Place de la Comédie, Bordeaux",
+   "items": [
+    {
+     "name": "Saint-Émilion",
+     "geo": "Saint-Émilion",
+     "photo": "photos/saint-milion.jpg",
+     "blurb": "Medieval wine village with an underground church, UNESCO listed"
+    },
+    {
+     "name": "Dune du Pilat",
+     "geo": "Dune du Pilat",
+     "photo": "photos/dune-of-pilat.jpg",
+     "blurb": "The tallest sand dune in Europe, above the Arcachon Bay"
+    },
+    {
+     "name": "Arcachon",
+     "geo": "Arcachon",
+     "photo": "photos/arcachon.jpg",
+     "blurb": "Seaside resort on a bay famous for its oysters"
+    },
+    {
+     "name": "Margaux",
+     "geo": "Margaux, Gironde",
+     "photo": "photos/ch-teau-margaux.jpg",
+     "blurb": "Médoc wine village, home of Château Margaux"
+    },
+    {
+     "name": "Citadel of Blaye",
+     "geo": "Citadelle de Blaye",
+     "photo": "photos/blaye.jpg",
+     "blurb": "Vauban fortress on the Gironde estuary, UNESCO listed"
+    },
+    {
+     "name": "Château de Roquetaillade",
+     "geo": "Château de Roquetaillade",
+     "photo": "photos/ch-teau-de-roquetaillade.jpg",
+     "blurb": "Medieval castle restored by Viollet-le-Duc"
+    }
+   ],
+   "tips": [
+    "<b>Train:</b> Arcachon and Saint-Émilion are reachable by regional train",
+    "<b>Wine routes:</b> a car or tour is easiest for the Médoc châteaux",
+    "<b>Dune:</b> wear good shoes for the climb up the Dune du Pilat",
+    "<b>Oysters:</b> try them fresh at the Arcachon Bay villages"
+   ]
+  },
+  "tags_all": "#Bordeaux #France #FranceTravel #Gironde #VisitBordeaux #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  }
 ]

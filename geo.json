@@ -5546,5 +5546,345 @@
 48.0447968,
 7.3079618,
 "Eguisheim, Colmar-Ribeauvillé, Haut-Rhin, Grand Est, France métropolit"
+],
+"Place de la Bourse, Bordeaux": [
+44.8414565,
+-0.5703797,
+"Place de la Bourse, Bordeaux, Port de la Lune, Bordeaux Centre, Bordea"
+],
+"Miroir d'eau, Bordeaux": [
+44.8416917,
+-0.5690832,
+"Miroir d'Eau, Place de la Bourse, Bordeaux, Port de la Lune, Bordeaux "
+],
+"Cathédrale Saint-André, Bordeaux": [
+44.8376561,
+-0.5778021,
+"Cathédrale Saint-André, Place Pey Berland, Bordeaux, Port de la Lune, "
+],
+"Grand Théâtre de Bordeaux": [
+44.842624,
+-0.573675,
+"Grand Théâtre, Cours du Chapeau Rouge, Bordeaux, Port de la Lune, Bord"
+],
+"Porte Cailhau": [
+44.8387526,
+-0.5684901,
+"Porte Cailhau, Rue de la Porte Cailhau, Bordeaux, Port de la Lune, Bor"
+],
+"Basilique Saint-Michel, Bordeaux": [
+44.8343881,
+-0.5650495,
+"Basilique Saint-Michel, Place Meynard, Bordeaux, Port de la Lune, Bord"
+],
+"Cité du Vin": [
+44.8623716,
+-0.5500191,
+"Cité du Vin, 134, Quai de Bacalan, Bordeaux, Port de la Lune, Bordeaux"
+],
+"Jardin Public, Bordeaux": [
+44.848849,
+-0.5779727,
+"Jardin Public, Chartrons - Grand Parc - Jardin Public, Bordeaux, Giron"
+],
+"Esplanade des Quinconces": [
+44.8455758,
+-0.5729696,
+"Esplanade des Quinconces, Bordeaux, Port de la Lune, Bordeaux Centre, "
+],
+"Grosse Cloche, Bordeaux": [
+44.8354468,
+-0.5713586,
+"Grosse Cloche, Rue Saint-James, Bordeaux, Port de la Lune, Bordeaux Ce"
+],
+"Pont de pierre, Bordeaux": [
+44.8384221,
+-0.5628416,
+"Pont de Pierre, Rue Sem, Bastide Niel, La Bastide, Bordeaux, Gironde, "
+],
+"Place de la Comédie, Bordeaux": [
+44.8427798,
+-0.5746757,
+"Place de la Comédie, Bordeaux, Port de la Lune, Bordeaux Centre, Borde"
+],
+"Saint-Émilion": [
+44.8931452,
+-0.1560662,
+"Saint-Émilion, Libourne, Gironde, Nouvelle-Aquitaine, France métropoli"
+],
+"Dune du Pilat": [
+44.5768426,
+-1.2246355,
+"Dune du Pilat, D 218, La Teste-de-Buch, Arcachon, Gironde, Nouvelle-Aq"
+],
+"Arcachon": [
+44.6616428,
+-1.1700018,
+"Arcachon, Gironde, Nouvelle-Aquitaine, France métropolitaine, 33120, F"
+],
+"Margaux, Gironde": [
+45.0463336,
+-0.6729117,
+"Margaux, Margaux-Cantenac, Lesparre-Médoc, Gironde, Nouvelle-Aquitaine"
+],
+"Citadelle de Blaye": [
+45.1290472,
+-0.665789,
+"Citadelle de Blaye, Chemin de la Porte Royale, Blaye, Gironde, Nouvell"
+],
+"Sauternes": [
+44.5327805,
+-0.341386,
+"Sauternes, Langon, Gironde, Nouvelle-Aquitaine, France métropolitaine,"
+],
+"Cap Ferret": [
+44.7951052,
+-1.1472098,
+"Lège-Cap-Ferret, Arcachon, Gironde, Nouvelle-Aquitaine, France métropo"
+],
+"Château de Roquetaillade": [
+44.4925734,
+-0.269711,
+"Château de Roquetaillade, D 223, Mazères, Langon, Gironde, Nouvelle-Aq"
+],
+"Temple Square": [
+40.7704116,
+-111.892534,
+"Temple Square, Salt Lake City, Salt Lake County, Utah, 84101, United S"
+],
+"Utah State Capitol": [
+40.7773958,
+-111.8882173,
+"Utah State Capitol Building, 350, State Street, Capitol Hill, Salt Lak"
+],
+"Natural History Museum of Utah": [
+40.7641107,
+-111.822614,
+"Natural History Museum Of Utah, 301, Wakara Way, Salt Lake City, Salt "
+],
+"Red Butte Garden": [
+40.7693478,
+-111.8206271,
+"Red Butte Garden and Arboretum, 300, Salt Lake City, Salt Lake County,"
+],
+"This Is the Place Heritage Park": [
+40.7540285,
+-111.8167209,
+"This is the Place Heritage Park, Salt Lake City, Salt Lake County, Uta"
+],
+"Liberty Park, Salt Lake City": [
+40.7454541,
+-111.8740313,
+"Liberty Park, Salt Lake City, Salt Lake County, Utah, United States"
+],
+"Cathedral of the Madeleine": [
+40.7698073,
+-111.8817253,
+"The Cathedral of the Madeleine, 309, South Temple, Central City, Salt "
+],
+"Gateway, Salt Lake City": [
+40.7678347,
+-111.9038429,
+"The Gateway Mall, Downtown, Salt Lake City, Salt Lake County, Utah, Un"
+],
+"Ensign Peak": [
+40.794374,
+-111.8906558,
+"Ensign Peak, Salt Lake City, Salt Lake County, Utah, 84416, United Sta"
+],
+"Clark Planetarium": [
+40.7667062,
+-111.9031435,
+"Clark Planetarium, 110, 400 West, Downtown, Salt Lake City, Salt Lake "
+],
+"Salt Lake City and County Building": [
+40.7595344,
+-111.8867969,
+"Salt Lake City and County Building, 451, State Street, Central City, S"
+],
+"Downtown Salt Lake City": [
+40.7629673,
+-111.9012339,
+"Downtown, Salt Lake City, Salt Lake County, Utah, United States"
+],
+"Park City, Utah": [
+40.6460921,
+-111.4979963,
+"Park City, Summit County, Utah, United States"
+],
+"Antelope Island State Park": [
+40.9724082,
+-112.2112426,
+"Antelope Island State Park, Davis County, Utah, United States"
+],
+"Timpanogos Cave National Monument": [
+40.4390202,
+-111.709404,
+"Timpanogos Cave National Monument, Utah County, Utah, United States"
+],
+"Bonneville Salt Flats": [
+40.7448014,
+-114.02374,
+"Bonneville Salt Flats, Dwight D. Eisenhower Highway, Wendover, Tooele "
+],
+"Ogden, Utah": [
+41.2230048,
+-111.9738464,
+"Ogden, Weber County, Utah, United States"
+],
+"Provo, Utah": [
+40.2337289,
+-111.6587085,
+"Provo, Utah County, Utah, United States"
+],
+"Bridal Veil Falls, Utah": [
+40.339141,
+-111.6020757,
+"Bridal Veil Falls, Utah County, Utah, United States"
+],
+"Golden Spike National Historical Park": [
+41.6188756,
+-112.5482756,
+"Golden Spike National Historical Park, Box Elder County, Utah, United "
+],
+"Heber City": [
+40.506463,
+-111.4132963,
+"Heber, Wasatch County, Utah, 84032, United States"
+],
+"Sundance Mountain Resort": [
+40.390898,
+-111.577661,
+"Sundance Mountain Resort, Novice Trail, Utah County, Utah, United Stat"
+],
+"Zuihoden": [
+38.2506487,
+140.8663906,
+"瑞鳳殿資料館, 琵琶首丁線, 大町二丁目, 大手町, 青葉区, 仙台市, 宮城県, 980-0805, 日本"
+],
+"Aoba Castle": [
+38.2526098,
+140.8559278,
+"仙台城, 八木山橋, 川内, 青葉区, 仙台市, 宮城県, 982-0837, 日本"
+],
+"Sendai Castle": [
+38.2526098,
+140.8559278,
+"仙台城, 八木山橋, 川内, 青葉区, 仙台市, 宮城県, 982-0837, 日本"
+],
+"Osaki Hachimangu": [
+38.2695621,
+140.8453983,
+"大崎八幡宮前, 宮脇通線, 国見三丁目, 国見, 青葉区, 仙台市, 宮城県, 980-0871, 日本"
+],
+"Jozenji-dori": [
+38.265015,
+140.8639735,
+"Volkswagen Jozenji, 定禅寺通, 国分町三丁目, 春日町, 青葉区, 仙台市, 宮城県, 980-0803, 日本"
+],
+"Sendai Mediatheque": [
+38.2655142,
+140.8655467,
+"せんだいメディアテーク, 1, 春日町, 青葉区, 仙台市, 宮城県, 980-0821, 日本"
+],
+"Sendai City Museum": [
+38.2559926,
+140.8568634,
+"仙台市博物館, 川内, 青葉区, 仙台市, 宮城県, 980-0862, 日本"
+],
+"Rinnoji, Sendai": [
+38.2810788,
+140.8578895,
+"輪王寺前, 通町中山線, 北山一丁目, 北山, 青葉区, 仙台市, 宮城県, 981-0931, 日本"
+],
+"Sendai Station": [
+38.2601,
+140.8822,
+"Sendai Station, Aoba-ku, Sendai, Miyagi (manual)"
+],
+"Akiu Great Falls": [
+38.2748826,
+140.6028212,
+"秋保大滝, 仙台市, 宮城県, 982-0244, 日本"
+],
+"Matsushima, Miyagi": [
+38.3801612,
+141.067129,
+"松島町, 宮城郡, 宮城県, 日本"
+],
+"Zuigan-ji": [
+38.3721758,
+141.0595579,
+"瑞巌寺, 赤沼松島線, 松島, 松島町, 宮城郡, 宮城県, 981-0213, 日本"
+],
+"Yamadera": [
+38.3095946,
+140.434729,
+"山寺, 山形市, 山形県, 999-3301, 日本"
+],
+"Zao Okama": [
+38.1364301,
+140.4495359,
+"御釜, 蔵王町, 刈田郡, 宮城県, 日本"
+],
+"Chuson-ji": [
+39.000941,
+141.1020699,
+"中尊寺, 三日町瀬原線, 平泉町, 西磐井郡, 021-4102, 日本"
+],
+"Hiraizumi": [
+38.9865464,
+141.1138244,
+"平泉町, 西磐井郡, 日本"
+],
+"Shiogama": [
+38.3143384,
+141.0218221,
+"塩竈市, 宮城県, 日本"
+],
+"Sendai Daikannon": [
+38.300502,
+140.8236337,
+"仙台大観音, 仙台市道 中山33号線, 南中山二丁目, 泉区, 仙台市, 宮城県, 981-3213, 日本"
+],
+"Ichibancho, Sendai": [
+38.2589178,
+140.8731069,
+"一番町, 青葉区, 仙台市, 宮城県, 日本"
+],
+"Akiu Onsen": [
+38.2287641,
+140.7183388,
+"秋保温泉郵便局, 3, 太白区, 仙台市, 宮城県, 982-0241, 日本"
+],
+"Sakunami Onsen": [
+38.333688,
+140.612672,
+"大江戸温泉物語Premium 仙台作並, 作並, 青葉区, 仙台市, 宮城県, 989-3431, 日本"
+],
+"Ginzan Onsen": [
+38.5704194,
+140.5300687,
+"銀山温泉 案内所, 母袋2号スノーシェッド, 尾花沢市, 山形県, 999-4333, 日本"
+],
+"鳴子峡": [
+38.7290016,
+140.6898481,
+"鳴子峡, 花渕山バイパス, 大崎市, 宮城県, 989-6825, 日本"
+],
+"大崎八幡宮": [
+38.2716378,
+140.8448528,
+"大崎八幡宮, 宮脇通線, 国見三丁目, 国見, 青葉区, 仙台市, 宮城県, 980-0871, 日本"
+],
+"輪王寺 仙台": [
+38.2832133,
+140.8587279,
+"輪王寺, 大衡仙台線（北山トンネル）, 北山一丁目, 北山, 青葉区, 仙台市, 宮城県, 981-0931, 日本"
+],
+"Yamadera Risshakuji": [
+38.3118627,
+140.4347915,
+"宝珠山立石寺, 山寺, 山形市, 山形県, 999-3301, 日本"
 ]
 }

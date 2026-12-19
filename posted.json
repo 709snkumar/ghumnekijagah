@@ -1207,5 +1207,61 @@
   "id": "nikko",
   "theme": "sakura",
   "style": "spokes"
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "2026-12-20T00:00:00+05:30",
+  "id": "bordeaux",
+  "theme": "royal",
+  "style": "near"
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "2026-12-20T03:00:00+05:30",
+  "id": "california",
+  "theme": "forest",
+  "style": "map"
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "2026-12-20T06:00:00+05:30",
+  "id": "lisbon",
+  "theme": "sunset",
+  "style": "map"
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "2026-12-20T09:00:00+05:30",
+  "id": "england",
+  "theme": "classic",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "2026-12-20T12:00:00+05:30",
+  "id": "hakone",
+  "theme": "ocean",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "2026-12-20T15:00:00+05:30",
+  "id": "losangeles",
+  "theme": "royal",
+  "style": "places"
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "2026-12-20T18:00:00+05:30",
+  "id": "milan",
+  "theme": "forest",
+  "style": "places"
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "2026-12-20T21:00:00+05:30",
+  "id": "philadelphia",
+  "theme": "classic",
+  "style": "spokes"
  }
 ]

@@ -196,7 +196,7 @@ def build_spokes(P):
         svg += (f'<path d="M{sx:.0f},{sy:.0f} C{mx:.0f},{sy:.0f} {mx:.0f},{ey:.0f} {ex:.0f},{ey:.0f}" stroke="var(--t1)" stroke-width="4" stroke-dasharray="3 10" stroke-linecap="round" fill="none"/>'
                 f'<circle cx="{ex:.0f}" cy="{ey:.0f}" r="8" fill="var(--t1)" stroke="#fff" stroke-width="3"/><circle cx="{sx:.0f}" cy="{sy:.0f}" r="7" fill="var(--t1)" stroke="#fff" stroke-width="3"/>')
         sub = c.get('sub') or dayt.get(c['day'], '')
-        lw = max(len(w) for w in c['name'].split()); nfs = min(25 if len(c['name']) <= 13 else 21 if len(c['name']) <= 18 else 18, int(150 / (lw * .6)))
+        lw = max(len(w) for w in c['name'].split()); nfs = min(25 if len(c['name']) <= 13 else 21 if len(c['name']) <= 18 else 18, int(150 / (lw * .68)))
         body += (f'<div class="a card" style="left:{x}px;top:{y:.0f}px;width:{CW}px;height:{ch:.0f}px">'
                  f'<div class="cph"><img src="/{c["photo"]}"><svg class="pin" width="30" height="40" viewBox="-17 -48 34 50"><path d="M0 0 C-4 -10 -17 -17 -17 -30 A17 17 0 1 1 17 -30 C17 -17 4 -10 0 0Z" fill="#e63946" stroke="#fff" stroke-width="3.5"/><circle cx="0" cy="-30" r="6" fill="#fff"/></svg></div>'
                  f'<div class="cnm" style="font-size:{nfs}px">{E(c["name"])}</div>'

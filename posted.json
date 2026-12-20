@@ -1263,5 +1263,61 @@
   "id": "philadelphia",
   "theme": "classic",
   "style": "spokes"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "2026-12-21T00:00:00+05:30",
+  "id": "bologna",
+  "theme": "sunset",
+  "style": "near"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "2026-12-21T03:00:00+05:30",
+  "id": "santafe",
+  "theme": "royal",
+  "style": "map"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "2026-12-21T06:00:00+05:30",
+  "id": "marseille",
+  "theme": "ocean",
+  "style": "places"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "2026-12-21T09:00:00+05:30",
+  "id": "nagasaki",
+  "theme": "sakura",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "2026-12-21T12:00:00+05:30",
+  "id": "munich",
+  "theme": "forest",
+  "style": "map"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "2026-12-21T15:00:00+05:30",
+  "id": "nashville",
+  "theme": "classic",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "2026-12-21T18:00:00+05:30",
+  "id": "prague",
+  "theme": "sunset",
+  "style": "places"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "2026-12-21T21:00:00+05:30",
+  "id": "newyork",
+  "theme": "classic",
+  "style": "itinerary"
  }
 ]

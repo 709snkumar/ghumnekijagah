@@ -5257,55 +5257,64 @@
     "name": "York Minster",
     "day": 1,
     "geo": "York Minster",
-    "photo": "photos/york-minster.jpg"
+    "photo": "photos/york-minster.jpg",
+    "blurb": "Vast Gothic cathedral, completed in 1472"
    },
    {
     "name": "Bootham Bar & Walls",
     "day": 1,
     "geo": "Bootham Bar, York",
-    "photo": "photos/bootham-bar.jpg"
+    "photo": "photos/bootham-bar.jpg",
+    "blurb": "Medieval gateway on the walkable city walls"
    },
    {
     "name": "Museum Gardens",
     "day": 1,
     "geo": "Museum Gardens, York",
-    "photo": "photos/museum-gardens.jpg"
+    "photo": "photos/museum-gardens.jpg",
+    "blurb": "Riverside gardens with the ruins of St Mary's Abbey"
    },
    {
     "name": "National Railway Museum",
     "day": 1,
     "geo": "National Railway Museum, York",
-    "photo": null
+    "photo": null,
+    "blurb": "Huge collection of historic locomotives and royal carriages"
    },
    {
     "name": "The Shambles",
     "day": 2,
     "geo": "The Shambles, York",
-    "photo": "photos/the-shambles.jpg"
+    "photo": "photos/the-shambles.jpg",
+    "blurb": "Narrow medieval street of overhanging timber-framed shops"
    },
    {
     "name": "Merchant Adventurers' Hall",
     "day": 2,
     "geo": "Merchant Adventurers' Hall, York",
-    "photo": null
+    "photo": null,
+    "blurb": "Timber-framed guildhall built in the 1350s"
    },
    {
     "name": "Jorvik Viking Centre",
     "day": 2,
     "geo": "Jorvik Viking Centre",
-    "photo": null
+    "photo": null,
+    "blurb": "Recreation of Viking-age York on the site of a dig"
    },
    {
     "name": "Clifford's Tower",
     "day": 2,
     "geo": "Clifford's Tower, York",
-    "photo": "photos/clifford-s-tower.jpg"
+    "photo": "photos/clifford-s-tower.jpg",
+    "blurb": "13th-century keep on a mound, once part of York Castle"
    },
    {
     "name": "York Castle Museum",
     "day": 2,
     "geo": "York Castle Museum",
-    "photo": "photos/york-castle-museum.jpg"
+    "photo": "photos/york-castle-museum.jpg",
+    "blurb": "Museum with a recreated Victorian street, Kirkgate"
    }
   ],
   "tags_all": "#York #England #YorkMinster #VisitYork #UK #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
@@ -5821,61 +5830,71 @@
     "name": "Christ Church",
     "day": 1,
     "geo": "Christ Church, Oxford",
-    "photo": "photos/christ-church-oxford.jpg"
+    "photo": "photos/christ-church-oxford.jpg",
+    "blurb": "College and cathedral beneath Wren's Tom Tower"
    },
    {
     "name": "Covered Market",
     "day": 1,
     "geo": "Covered Market, Oxford",
-    "photo": "photos/covered-market-oxford.jpg"
+    "photo": "photos/covered-market-oxford.jpg",
+    "blurb": "Historic indoor market, trading since 1774"
    },
    {
     "name": "Radcliffe Camera",
     "day": 1,
     "geo": "Radcliffe Camera",
-    "photo": "photos/radcliffe-camera.jpg"
+    "photo": "photos/radcliffe-camera.jpg",
+    "blurb": "Domed 18th-century library, an Oxford icon"
    },
    {
     "name": "Bodleian Library",
     "day": 1,
     "geo": "Bodleian Library",
-    "photo": "photos/bodleian-library.jpg"
+    "photo": "photos/bodleian-library.jpg",
+    "blurb": "One of Europe's oldest libraries, opened in 1602"
    },
    {
     "name": "Bridge of Sighs",
     "day": 1,
     "geo": "Bridge of Sighs, Oxford",
-    "photo": null
+    "photo": null,
+    "blurb": "Hertford College's skyway over New College Lane"
    },
    {
     "name": "Sheldonian Theatre",
     "day": 1,
     "geo": "Sheldonian Theatre",
-    "photo": "photos/sheldonian-theatre.jpg"
+    "photo": "photos/sheldonian-theatre.jpg",
+    "blurb": "Christopher Wren's ceremonial hall, completed in 1669"
    },
    {
     "name": "Ashmolean Museum",
     "day": 2,
     "geo": "Ashmolean Museum",
-    "photo": "photos/ashmolean-museum.jpg"
+    "photo": "photos/ashmolean-museum.jpg",
+    "blurb": "Founded in 1683, Britain's first public museum"
    },
    {
     "name": "Pitt Rivers Museum",
     "day": 2,
     "geo": "Pitt Rivers Museum",
-    "photo": "photos/pitt-rivers-museum.jpg"
+    "photo": "photos/pitt-rivers-museum.jpg",
+    "blurb": "Packed anthropology collection beside the natural history museum"
    },
    {
     "name": "Magdalen College",
     "day": 2,
     "geo": "Magdalen College, Oxford",
-    "photo": "photos/magdalen-college-oxford.jpg"
+    "photo": "photos/magdalen-college-oxford.jpg",
+    "blurb": "College with a deer park and riverside walks"
    },
    {
     "name": "Botanic Garden",
     "day": 2,
     "geo": "Oxford Botanic Garden",
-    "photo": "photos/university-of-oxford-botanic-garden.jpg"
+    "photo": "photos/university-of-oxford-botanic-garden.jpg",
+    "blurb": "Britain's oldest botanic garden, founded in 1621"
    }
   ],
   "tags_all": "#Oxford #England #VisitOxford #DreamingSpires #UK #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
@@ -10906,5 +10925,504 @@
    ]
   },
   "tags_all": "#Bordeaux #France #FranceTravel #Gironde #VisitBordeaux #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "bologna",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "sunset",
+  "flag": "🇮🇹",
+  "title": [
+   "Bologna In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Piazzas, Towers & Porticoes",
+  "hero": "photos/bologna.jpg",
+  "days": [
+   {
+    "t": "Piazza Maggiore & Towers",
+    "s": "Piazza Maggiore · San Petronio · Neptune Fountain · Archiginnasio · Two Towers"
+   },
+   {
+    "t": "Markets & University Quarter",
+    "s": "Quadrilatero · Santo Stefano · Palazzo Poggi · Pinacoteca"
+   },
+   {
+    "t": "San Domenico & San Luca",
+    "s": "San Domenico · Portico di San Luca · Madonna di San Luca"
+   }
+  ],
+  "tips": [
+   "<b>Walk:</b> about 40 km of porticoes keep you shaded in sun and rain",
+   "<b>Food:</b> try tagliatelle al ragù and mortadella in the Quadrilatero",
+   "<b>Towers:</b> check ahead whether the Asinelli tower is open to climb",
+   "<b>Hike:</b> wear good shoes for the long portico walk up to San Luca"
+  ],
+  "caption": "Bologna in 3 days 🇮🇹 Tourist map of Italy's red, learned city\n\nDay 1 – Piazza Maggiore & Towers: Piazza Maggiore, the Basilica di San Petronio, the Fountain of Neptune, the Archiginnasio and the Two Towers\nDay 2 – Markets & University Quarter: the Quadrilatero food lanes, the Santo Stefano 'Seven Churches', Palazzo Poggi and the Pinacoteca Nazionale\nDay 3 – San Domenico & San Luca: St Dominic's tomb at San Domenico, then the Portico di San Luca up to the hilltop sanctuary\n\nDid you know? The University of Bologna, traditionally dated to 1088, is often called the oldest university in the Western world, and the city's porticoes became a UNESCO World Heritage Site in 2021.\n\nTip: Modena, Ferrara, Ravenna and Parma are all easy day trips by train.\n\nSave this map for your Italy trip 💕",
+  "tags": "#Bologna #Italy #ItalyTravel #EmiliaRomagna #VisitBologna",
+  "stops": [
+   {
+    "name": "Piazza Maggiore",
+    "day": 1,
+    "geo": "Piazza Maggiore, Bologna",
+    "photo": "photos/piazza-maggiore.jpg",
+    "blurb": "Main square framed by medieval palaces and San Petronio"
+   },
+   {
+    "name": "Basilica di San Petronio",
+    "day": 1,
+    "geo": "Basilica di San Petronio, Bologna",
+    "photo": "photos/san-petronio-basilica.jpg",
+    "blurb": "Vast Gothic brick basilica with an unfinished facade"
+   },
+   {
+    "name": "Fountain of Neptune",
+    "day": 1,
+    "geo": "Fontana del Nettuno, Bologna",
+    "photo": "photos/fountain-of-neptune-bologna.jpg",
+    "blurb": "Giambologna's bronze Neptune, finished in the 1560s"
+   },
+   {
+    "name": "Archiginnasio",
+    "day": 1,
+    "geo": "Archiginnasio, Bologna",
+    "photo": null,
+    "blurb": "Old university seat with a wooden Anatomical Theatre"
+   },
+   {
+    "name": "Two Towers",
+    "day": 1,
+    "geo": "Torre degli Asinelli, Bologna",
+    "photo": "photos/two-towers-bologna.jpg",
+    "blurb": "Leaning medieval towers, Asinelli and Garisenda"
+   },
+   {
+    "name": "Quadrilatero",
+    "day": 2,
+    "geo": "Quadrilatero, Bologna",
+    "photo": null,
+    "blurb": "Medieval market lanes full of food stalls and delis"
+   },
+   {
+    "name": "Santo Stefano",
+    "day": 2,
+    "geo": "Basilica di Santo Stefano, Bologna",
+    "photo": "photos/santo-stefano-bologna.jpg",
+    "blurb": "Cluster of linked churches known as the Seven Churches"
+   },
+   {
+    "name": "Palazzo Poggi",
+    "day": 2,
+    "geo": "Palazzo Poggi, Bologna",
+    "photo": null,
+    "blurb": "University palace museum with science collections"
+   },
+   {
+    "name": "Pinacoteca Nazionale",
+    "day": 2,
+    "geo": "Pinacoteca Nazionale di Bologna",
+    "photo": "photos/pinacoteca-bologna.jpg",
+    "blurb": "Art gallery with Raphael's Ecstasy of St Cecilia"
+   },
+   {
+    "name": "Basilica di San Domenico",
+    "day": 3,
+    "geo": "Basilica di San Domenico, Bologna",
+    "photo": null,
+    "blurb": "Church with St Dominic's tomb and early Michelangelo statues"
+   },
+   {
+    "name": "Portico di San Luca",
+    "day": 3,
+    "geo": "Portico di San Luca, Bologna",
+    "photo": null,
+    "blurb": "Covered walkway of 666 arches climbing to San Luca"
+   },
+   {
+    "name": "Madonna di San Luca",
+    "day": 3,
+    "geo": "Santuario della Madonna di San Luca",
+    "photo": "photos/madonna-di-san-luca.jpg",
+    "blurb": "Hilltop sanctuary with wide views over Bologna"
+   }
+  ],
+  "nearby": {
+   "center": "Piazza Maggiore, Bologna",
+   "items": [
+    {
+     "name": "Modena",
+     "geo": "Modena",
+     "photo": "photos/modena-cathedral.jpg",
+     "blurb": "Romanesque cathedral and Ghirlandina tower, UNESCO listed"
+    },
+    {
+     "name": "Ferrara",
+     "geo": "Ferrara",
+     "photo": "photos/ferrara.jpg",
+     "blurb": "Renaissance city with the moated Castello Estense"
+    },
+    {
+     "name": "Ravenna",
+     "geo": "Ravenna",
+     "photo": "photos/ravenna.jpg",
+     "blurb": "Early Christian mosaics, UNESCO listed"
+    },
+    {
+     "name": "Dozza",
+     "geo": "Dozza",
+     "photo": "photos/dozza.jpg",
+     "blurb": "Hilltop village with painted walls and a castle"
+    },
+    {
+     "name": "Florence",
+     "geo": "Florence, Italy",
+     "photo": "photos/florence-cathedral.jpg",
+     "blurb": "Renaissance city of the Duomo, Uffizi and Ponte Vecchio"
+    },
+    {
+     "name": "Parma",
+     "geo": "Parma",
+     "photo": "photos/parma-cathedral.jpg",
+     "blurb": "Cathedral, baptistery and home of Parmigiano and prosciutto"
+    }
+   ],
+   "tips": [
+    "<b>Train:</b> Modena, Ferrara, Ravenna, Parma and Florence are all on the rail network",
+    "<b>Fast train:</b> high-speed trains reach Florence in under an hour",
+    "<b>Car:</b> a car or local bus is easiest for Dozza",
+    "<b>Food:</b> book a balsamic vinegar or Parmigiano tasting ahead"
+   ]
+  },
+  "tags_all": "#Bologna #Italy #ItalyTravel #EmiliaRomagna #VisitBologna #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "marseille",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "ocean",
+  "flag": "🇫🇷",
+  "title": [
+   "Marseille In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Old Port, Panier & Corniche",
+  "hero": "photos/notre-dame-de-la-garde.jpg",
+  "days": [
+   {
+    "t": "Vieux-Port & Le Panier",
+    "s": "Vieux-Port · Fort Saint-Jean · MuCEM · La Major · Le Panier"
+   },
+   {
+    "t": "Saint-Victor & the Corniche",
+    "s": "Abbaye Saint-Victor · Palais du Pharo · Vallon des Auffes · Notre-Dame de la Garde"
+   },
+   {
+    "t": "Château d'If & Longchamp",
+    "s": "Boat to the Château d'If · Palais Longchamp"
+   }
+  ],
+  "tips": [
+   "<b>Boat:</b> ferries to the Château d'If leave from the Vieux-Port",
+   "<b>Climb:</b> a bus or the little tourist train goes up to Notre-Dame de la Garde",
+   "<b>Food:</b> try bouillabaisse, the city's famous fish stew",
+   "<b>Walk:</b> stroll from the MuCEM up through Le Panier on foot"
+  ],
+  "caption": "Marseille in 3 days 🇫🇷 Tourist map of the Mediterranean port city\n\nDay 1 – Vieux-Port & Le Panier: the Old Port, Fort Saint-Jean, the MuCEM, the Cathédrale de la Major and the lanes of Le Panier\nDay 2 – Saint-Victor & the Corniche: the Abbaye Saint-Victor, the Palais du Pharo, the Vallon des Auffes and sunset at Notre-Dame de la Garde\nDay 3 – Château d'If & Longchamp: a boat to the island fortress of the Château d'If, then the fountains of the Palais Longchamp\n\nDid you know? Marseille was founded by Greek sailors around 600 BC, making it one of the oldest cities in France, and the Château d'If is the prison of The Count of Monte Cristo.\n\nTip: Cassis, the Calanques and Aix-en-Provence make great day trips.\n\nSave this map for your France trip 💕",
+  "tags": "#Marseille #France #FranceTravel #Provence #VisitMarseille",
+  "stops": [
+   {
+    "name": "Vieux-Port",
+    "day": 1,
+    "geo": "Vieux-Port de Marseille",
+    "photo": null,
+    "blurb": "Ancient harbour at the heart of the city, founded c. 600 BC"
+   },
+   {
+    "name": "Fort Saint-Jean",
+    "day": 1,
+    "geo": "Fort Saint-Jean, Marseille",
+    "photo": "photos/fort-saint-jean-marseille.jpg",
+    "blurb": "17th-century fort guarding the harbour entrance"
+   },
+   {
+    "name": "MuCEM",
+    "day": 1,
+    "geo": "MuCEM, Marseille",
+    "photo": "photos/mucem.jpg",
+    "blurb": "Museum of Mediterranean civilisations, opened in 2013"
+   },
+   {
+    "name": "Cathédrale de la Major",
+    "day": 1,
+    "geo": "Cathédrale de la Major, Marseille",
+    "photo": "photos/la-major-marseille.jpg",
+    "blurb": "Striped Byzantine-Revival cathedral beside the sea"
+   },
+   {
+    "name": "Le Panier",
+    "day": 1,
+    "geo": "Le Panier, Marseille",
+    "photo": null,
+    "blurb": "Oldest quarter, with steep lanes and street art"
+   },
+   {
+    "name": "Abbaye Saint-Victor",
+    "day": 2,
+    "geo": "Abbaye Saint-Victor, Marseille",
+    "photo": "photos/abbaye-saint-victor.jpg",
+    "blurb": "Fortified abbey church with ancient crypts"
+   },
+   {
+    "name": "Palais du Pharo",
+    "day": 2,
+    "geo": "Palais du Pharo, Marseille",
+    "photo": "photos/palais-du-pharo.jpg",
+    "blurb": "Palace built for Napoleon III above the harbour"
+   },
+   {
+    "name": "Vallon des Auffes",
+    "day": 2,
+    "geo": "Vallon des Auffes, Marseille",
+    "photo": "photos/vallon-des-auffes.jpg",
+    "blurb": "Tiny fishing port tucked under a road viaduct"
+   },
+   {
+    "name": "Notre-Dame de la Garde",
+    "day": 2,
+    "geo": "Notre-Dame de la Garde, Marseille",
+    "photo": "photos/notre-dame-de-la-garde.jpg",
+    "blurb": "Hilltop basilica crowned by a gilded Madonna"
+   },
+   {
+    "name": "Château d'If",
+    "day": 3,
+    "geo": "Château d'If",
+    "photo": "photos/chateau-d-if.jpg",
+    "blurb": "Island fortress made famous by The Count of Monte Cristo"
+   },
+   {
+    "name": "Palais Longchamp",
+    "day": 3,
+    "geo": "Palais Longchamp, Marseille",
+    "photo": "photos/palais-longchamp.jpg",
+    "blurb": "Fountain palace with art and natural history museums"
+   }
+  ],
+  "nearby": {
+   "center": "Vieux-Port de Marseille",
+   "items": [
+    {
+     "name": "Cassis",
+     "geo": "Cassis, Bouches-du-Rhône",
+     "photo": "photos/cassis.jpg",
+     "blurb": "Fishing port between the Calanques and Cap Canaille"
+    },
+    {
+     "name": "Calanque d'En-Vau",
+     "geo": "Calanque d'En-Vau",
+     "photo": "photos/calanque-en-vau.jpg",
+     "blurb": "Limestone inlet with turquoise water in the Calanques"
+    },
+    {
+     "name": "Aix-en-Provence",
+     "geo": "Aix-en-Provence",
+     "photo": "photos/aix-en-provence.jpg",
+     "blurb": "Elegant town of fountains, Cézanne's hometown"
+    },
+    {
+     "name": "Arles",
+     "geo": "Arles",
+     "photo": "photos/arles.jpg",
+     "blurb": "Roman arena and Van Gogh sites, UNESCO listed"
+    },
+    {
+     "name": "Avignon",
+     "geo": "Avignon",
+     "photo": "photos/avignon.jpg",
+     "blurb": "Papal city with the Palais des Papes, UNESCO listed"
+    },
+    {
+     "name": "Pont du Gard",
+     "geo": "Pont du Gard",
+     "photo": "photos/pont-du-gard.jpg",
+     "blurb": "Three-tier Roman aqueduct bridge, UNESCO listed"
+    },
+    {
+     "name": "Gordes",
+     "geo": "Gordes",
+     "photo": "photos/gordes.jpg",
+     "blurb": "Hilltop village of stone houses in the Luberon"
+    }
+   ],
+   "tips": [
+    "<b>Train:</b> Aix, Arles and Avignon are reachable by train from Saint-Charles",
+    "<b>Calanques:</b> reach En-Vau on foot from Cassis or on a boat trip",
+    "<b>Car:</b> a car is easiest for the Pont du Gard and Gordes",
+    "<b>Summer:</b> Calanques trails can close on high fire-risk days"
+   ]
+  },
+  "tags_all": "#Marseille #France #FranceTravel #Provence #VisitMarseille #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "santafe",
+  "region": "USA",
+  "kind": "city",
+  "theme": "royal",
+  "flag": "🇺🇸",
+  "title": [
+   "Santa Fe In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Plaza, Canyon Road & Railyard",
+  "hero": "photos/st-francis-cathedral-santa-fe.jpg",
+  "days": [
+   {
+    "t": "The Plaza & Downtown",
+    "s": "Santa Fe Plaza · Palace of the Governors · St. Francis Cathedral · Loretto Chapel · O'Keeffe Museum"
+   },
+   {
+    "t": "Capitol, Canyon Road & Museum Hill",
+    "s": "San Miguel Chapel · State Capitol · Canyon Road · Folk Art Museum"
+   },
+   {
+    "t": "Railyard & Meow Wolf",
+    "s": "Santa Fe Railyard · Meow Wolf"
+   }
+  ],
+  "tips": [
+   "<b>Altitude:</b> the city sits about 2,100 m high, so drink water and pace yourself",
+   "<b>Walk:</b> the Plaza, the cathedral and Canyon Road are all walkable",
+   "<b>Crafts:</b> Native American artisans sell jewellery under the Palace portal",
+   "<b>Tickets:</b> book Meow Wolf entry ahead"
+  ],
+  "caption": "Santa Fe in 3 days 🇺🇸 Tourist map of New Mexico's adobe capital\n\nDay 1 – The Plaza & Downtown: Santa Fe Plaza, the Palace of the Governors, the Cathedral Basilica of St. Francis of Assisi, the Loretto Chapel and the Georgia O'Keeffe Museum\nDay 2 – Capitol, Canyon Road & Museum Hill: San Miguel Chapel, the 'Roundhouse' State Capitol, the galleries of Canyon Road and the Museum of International Folk Art\nDay 3 – Railyard & Meow Wolf: the Santa Fe Railyard district, then the House of Eternal Return at Meow Wolf\n\nDid you know? Founded in 1610, Santa Fe is the oldest state capital in the United States, and at about 2,100 m it is also the highest.\n\nTip: Bandelier, Taos Pueblo and Ghost Ranch make great day trips.\n\nSave this map for your USA trip 💕",
+  "tags": "#SantaFe #NewMexico #USATravel #LandOfEnchantment #VisitSantaFe",
+  "stops": [
+   {
+    "name": "Santa Fe Plaza",
+    "day": 1,
+    "geo": "Santa Fe Plaza, New Mexico",
+    "photo": "photos/santa-fe-plaza.jpg",
+    "blurb": "Historic central plaza, the heart of the city since 1610"
+   },
+   {
+    "name": "Palace of the Governors",
+    "day": 1,
+    "geo": "Palace of the Governors, Santa Fe",
+    "photo": null,
+    "blurb": "Adobe palace from the early 1600s, now a history museum"
+   },
+   {
+    "name": "St. Francis Cathedral",
+    "day": 1,
+    "geo": "Cathedral Basilica of Saint Francis of Assisi",
+    "photo": "photos/st-francis-cathedral-santa-fe.jpg",
+    "blurb": "Romanesque Revival cathedral begun in 1869"
+   },
+   {
+    "name": "Loretto Chapel",
+    "day": 1,
+    "geo": "Loretto Chapel, Santa Fe",
+    "photo": "photos/loretto-chapel.jpg",
+    "blurb": "Gothic Revival chapel with a famous spiral staircase"
+   },
+   {
+    "name": "Georgia O'Keeffe Museum",
+    "day": 1,
+    "geo": "Georgia O'Keeffe Museum, Santa Fe",
+    "photo": null,
+    "blurb": "Museum devoted to the painter Georgia O'Keeffe"
+   },
+   {
+    "name": "San Miguel Chapel",
+    "day": 2,
+    "geo": "San Miguel Chapel, Santa Fe",
+    "photo": "photos/san-miguel-chapel.jpg",
+    "blurb": "Adobe mission church, one of the oldest in the US"
+   },
+   {
+    "name": "State Capitol",
+    "day": 2,
+    "geo": "New Mexico State Capitol",
+    "photo": "photos/nm-state-capitol.jpg",
+    "blurb": "Round capitol nicknamed the Roundhouse, full of art"
+   },
+   {
+    "name": "Canyon Road",
+    "day": 2,
+    "geo": "Canyon Road, Santa Fe",
+    "photo": "photos/canyon-road.jpg",
+    "blurb": "Adobe lane lined with art galleries and studios"
+   },
+   {
+    "name": "Folk Art Museum",
+    "day": 2,
+    "geo": "Museum of International Folk Art, Santa Fe",
+    "photo": null,
+    "blurb": "Large folk art collection on Museum Hill"
+   },
+   {
+    "name": "Santa Fe Railyard",
+    "day": 3,
+    "geo": "Santa Fe Railyard",
+    "photo": "photos/santa-fe-railyard.jpg",
+    "blurb": "Revived rail district with markets, galleries and a park"
+   },
+   {
+    "name": "Meow Wolf",
+    "day": 3,
+    "geo": "Meow Wolf Santa Fe",
+    "photo": "photos/meow-wolf-santa-fe.jpg",
+    "blurb": "Immersive art installation, the House of Eternal Return"
+   }
+  ],
+  "nearby": {
+   "center": "Santa Fe Plaza, New Mexico",
+   "items": [
+    {
+     "name": "Bandelier",
+     "geo": "Bandelier National Monument",
+     "photo": "photos/bandelier.jpg",
+     "blurb": "Cliff dwellings and ladders of the Ancestral Pueblo people"
+    },
+    {
+     "name": "Tent Rocks",
+     "geo": "Kasha-Katuwe Tent Rocks National Monument",
+     "photo": "photos/tent-rocks.jpg",
+     "blurb": "Cone-shaped rock formations of volcanic ash"
+    },
+    {
+     "name": "Ghost Ranch",
+     "geo": "Ghost Ranch, New Mexico",
+     "photo": "photos/ghost-ranch.jpg",
+     "blurb": "Red-rock cliffs painted by Georgia O'Keeffe"
+    },
+    {
+     "name": "Taos Pueblo",
+     "geo": "Taos Pueblo",
+     "photo": "photos/taos-pueblo.jpg",
+     "blurb": "Multi-storey adobe village, UNESCO listed"
+    },
+    {
+     "name": "Old Town Albuquerque",
+     "geo": "Old Town Albuquerque",
+     "photo": "photos/old-town-albuquerque.jpg",
+     "blurb": "Historic plaza founded in 1706, with adobe shops"
+    },
+    {
+     "name": "Sandia Peak Tramway",
+     "geo": "Sandia Peak Tramway",
+     "photo": "photos/sandia-tramway.jpg",
+     "blurb": "Long aerial tram climbing the Sandia Mountains"
+    }
+   ],
+   "tips": [
+    "<b>Car:</b> a car is easiest for most of these day trips",
+    "<b>High Road:</b> drive to Taos via the scenic High Road",
+    "<b>Rail Runner:</b> the Rail Runner train links Santa Fe and Albuquerque",
+    "<b>Check ahead:</b> Taos Pueblo and Tent Rocks can close at times"
+   ]
+  },
+  "tags_all": "#SantaFe #NewMexico #USATravel #LandOfEnchantment #VisitSantaFe #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  }
 ]

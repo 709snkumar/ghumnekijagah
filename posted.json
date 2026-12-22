@@ -1375,5 +1375,61 @@
   "id": "valencia",
   "theme": "ocean",
   "style": "map"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "2026-12-23T00:00:00+05:30",
+  "id": "bath",
+  "theme": "forest",
+  "style": "places"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "2026-12-23T03:00:00+05:30",
+  "id": "dublin",
+  "theme": "sunset",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "2026-12-23T06:00:00+05:30",
+  "id": "fukuoka",
+  "theme": "royal",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "2026-12-23T09:00:00+05:30",
+  "id": "dubrovnik",
+  "theme": "ocean",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "2026-12-23T12:00:00+05:30",
+  "id": "hiroshima",
+  "theme": "classic",
+  "style": "map"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "2026-12-23T15:00:00+05:30",
+  "id": "madrid",
+  "theme": "royal",
+  "style": "places"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "2026-12-23T18:00:00+05:30",
+  "id": "sanantonio",
+  "theme": "sunset",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "2026-12-23T21:00:00+05:30",
+  "id": "switzerland",
+  "theme": "forest",
+  "style": "map"
  }
 ]

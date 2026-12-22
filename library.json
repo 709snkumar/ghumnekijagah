@@ -1224,31 +1224,36 @@
     "name": "Waikiki Beach",
     "day": 1,
     "geo": "Waikiki Beach, Honolulu",
-    "photo": "photos/wp-waikiki.jpg"
+    "photo": "photos/wp-waikiki.jpg",
+    "blurb": "Famous beach strip with views of Diamond Head"
    },
    {
     "name": "Diamond Head",
     "day": 1,
     "geo": "Diamond Head State Monument",
-    "photo": "photos/wp-diamond-head-hawaii.jpg"
+    "photo": "photos/wp-diamond-head-hawaii.jpg",
+    "blurb": "Volcanic crater with a popular summit trail"
    },
    {
     "name": "Pearl Harbor",
     "day": 2,
     "geo": "Pearl Harbor National Memorial",
-    "photo": "photos/wp-pearl-harbor-national-memorial.jpg"
+    "photo": "photos/wp-pearl-harbor-national-memorial.jpg",
+    "blurb": "Site of the 1941 attack and the USS Arizona Memorial"
    },
    {
     "name": "ʻIolani Palace",
     "day": 2,
     "geo": "Iolani Palace, Honolulu",
-    "photo": "photos/wp-iolani-palace.jpg"
+    "photo": "photos/wp-iolani-palace.jpg",
+    "blurb": "Royal residence of Hawaii's last monarchs, built 1882"
    },
    {
     "name": "Hanauma Bay",
     "day": 3,
     "geo": "Hanauma Bay",
-    "photo": "photos/wp-hanauma-bay.jpg"
+    "photo": "photos/wp-hanauma-bay.jpg",
+    "blurb": "Protected bay in a volcanic cone, loved by snorkellers"
    },
    {
     "name": "Lanikai Beach",
@@ -1266,7 +1271,8 @@
     "name": "Waimea Bay",
     "day": 4,
     "geo": "Waimea Bay Beach Park",
-    "photo": "photos/wp-waimea-bay-hawaii.jpg"
+    "photo": "photos/wp-waimea-bay-hawaii.jpg",
+    "blurb": "North Shore bay known for big winter surf"
    },
    {
     "name": "Haleʻiwa",
@@ -4338,37 +4344,43 @@
     "name": "Independence Hall",
     "day": 1,
     "geo": "Independence Hall, Philadelphia",
-    "photo": "photos/independence-hall.jpg"
+    "photo": "photos/independence-hall.jpg",
+    "blurb": "Where the Declaration of Independence was adopted in 1776"
    },
    {
     "name": "Liberty Bell",
     "day": 1,
     "geo": "Liberty Bell Center",
-    "photo": "photos/liberty-bell.jpg"
+    "photo": "photos/liberty-bell.jpg",
+    "blurb": "Iconic cracked bell, a symbol of American freedom"
    },
    {
     "name": "Elfreth's Alley",
     "day": 1,
     "geo": "Elfreth's Alley",
-    "photo": "photos/elfreth-s-alley.jpg"
+    "photo": "photos/elfreth-s-alley.jpg",
+    "blurb": "One of the oldest continuously lived-in streets in the US"
    },
    {
     "name": "City Hall",
     "day": 2,
     "geo": "Philadelphia City Hall",
-    "photo": "photos/philadelphia-city-hall.jpg"
+    "photo": "photos/philadelphia-city-hall.jpg",
+    "blurb": "Grand 1901 building topped by a statue of William Penn"
    },
    {
     "name": "Reading Terminal Market",
     "day": 2,
     "geo": "Reading Terminal Market",
-    "photo": "photos/reading-terminal-market.jpg"
+    "photo": "photos/reading-terminal-market.jpg",
+    "blurb": "Historic indoor food market, open since 1893"
    },
    {
     "name": "Rittenhouse Square",
     "day": 2,
     "geo": "Rittenhouse Square",
-    "photo": "photos/rittenhouse-square.jpg"
+    "photo": "photos/rittenhouse-square.jpg",
+    "blurb": "Elegant leafy square, one of the city's original five"
    },
    {
     "name": "Art Museum",

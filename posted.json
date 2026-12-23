@@ -1431,5 +1431,61 @@
   "id": "switzerland",
   "theme": "forest",
   "style": "map"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "2026-12-24T00:00:00+05:30",
+  "id": "brighton",
+  "theme": "sunset",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "2026-12-24T03:00:00+05:30",
+  "id": "hakodate",
+  "theme": "sakura",
+  "style": "map"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "2026-12-24T06:00:00+05:30",
+  "id": "oslo",
+  "theme": "forest",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "2026-12-24T09:00:00+05:30",
+  "id": "charleston",
+  "theme": "ocean",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "2026-12-24T12:00:00+05:30",
+  "id": "brussels",
+  "theme": "classic",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "2026-12-24T15:00:00+05:30",
+  "id": "chicago",
+  "theme": "royal",
+  "style": "map"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "2026-12-24T18:00:00+05:30",
+  "id": "kobe",
+  "theme": "sakura",
+  "style": "places"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "2026-12-24T21:00:00+05:30",
+  "id": "oahu",
+  "theme": "classic",
+  "style": "places"
  }
 ]

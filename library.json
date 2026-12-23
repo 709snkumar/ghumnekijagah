@@ -3417,50 +3417,58 @@
     "name": "Atomic Bomb Dome",
     "day": 1,
     "geo": "Atomic Bomb Dome, Hiroshima",
-    "photo": "photos/hiroshima-peace-memorial.jpg"
+    "photo": "photos/hiroshima-peace-memorial.jpg",
+    "blurb": "UNESCO-listed ruin kept as a memorial to 1945"
    },
    {
     "name": "Peace Memorial Park",
     "day": 1,
     "geo": "Hiroshima Peace Memorial Park",
     "photo": null,
-    "side": "l"
+    "side": "l",
+    "blurb": "Riverside park of memorials and the Flame of Peace"
    },
    {
     "name": "Peace Memorial Museum",
     "day": 1,
     "geo": "Hiroshima Peace Memorial Museum",
-    "photo": null
+    "photo": null,
+    "blurb": "Museum telling the story of the city's 1945 bombing"
    },
    {
     "name": "Hondōri",
     "day": 1,
     "geo": "Hondori, Hiroshima",
-    "photo": null
+    "photo": null,
+    "blurb": "Covered shopping street in the city centre"
    },
    {
     "name": "Hiroshima Castle",
     "day": 2,
     "geo": "Hiroshima Castle",
-    "photo": "photos/hiroshima-castle.jpg"
+    "photo": "photos/hiroshima-castle.jpg",
+    "blurb": "Rebuilt castle keep surrounded by a moat"
    },
    {
     "name": "Shukkeien Garden",
     "day": 2,
     "geo": "Shukkeien, Hiroshima",
-    "photo": "photos/shukkei-en.jpg"
+    "photo": "photos/shukkei-en.jpg",
+    "blurb": "Landscape garden dating back to 1620"
    },
    {
     "name": "Mitaki-dera",
     "day": 2,
     "geo": "Mitaki-dera, Hiroshima",
-    "photo": "photos/mitaki-dera.jpg"
+    "photo": "photos/mitaki-dera.jpg",
+    "blurb": "Wooded temple with three small waterfalls"
    },
    {
     "name": "Okonomimura",
     "day": 2,
     "geo": "Okonomimura, Hiroshima",
-    "photo": null
+    "photo": null,
+    "blurb": "Building packed with Hiroshima-style okonomiyaki stalls"
    }
   ],
   "tags_all": "#Hiroshima #Miyajima #Japan #JapanTravel #Itsukushima #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
@@ -3736,49 +3744,57 @@
     "name": "Nara Park",
     "day": 1,
     "geo": "Nara Park",
-    "photo": "photos/wp-nara-park.jpg"
+    "photo": "photos/wp-nara-park.jpg",
+    "blurb": "Large park where hundreds of tame deer roam freely"
    },
    {
     "name": "Todai-ji",
     "day": 1,
     "geo": "Todai-ji, Nara",
-    "photo": "photos/t-dai-ji.jpg"
+    "photo": "photos/t-dai-ji.jpg",
+    "blurb": "UNESCO temple housing a giant bronze Buddha"
    },
    {
     "name": "Isuien Garden",
     "day": 1,
     "geo": "Isuien Garden, Nara",
-    "photo": null
+    "photo": null,
+    "blurb": "Traditional garden borrowing views of Todai-ji"
    },
    {
     "name": "Kasuga Taisha",
     "day": 2,
     "geo": "Kasuga Taisha, Nara",
-    "photo": "photos/kasuga-taisha.jpg"
+    "photo": "photos/kasuga-taisha.jpg",
+    "blurb": "Shinto shrine famous for its thousands of lanterns"
    },
    {
     "name": "Nara National Museum",
     "day": 2,
     "geo": "Nara National Museum",
-    "photo": null
+    "photo": null,
+    "blurb": "Museum of Japanese Buddhist art"
    },
    {
     "name": "Kofuku-ji",
     "day": 2,
     "geo": "Kofuku-ji, Nara",
-    "photo": null
+    "photo": null,
+    "blurb": "Historic temple with a tall five-storey pagoda"
    },
    {
     "name": "Sarusawa Pond",
     "day": 2,
     "geo": "Sarusawa Pond, Nara",
-    "photo": null
+    "photo": null,
+    "blurb": "Small pond reflecting the Kofuku-ji pagoda"
    },
    {
     "name": "Naramachi",
     "day": 2,
     "geo": "Naramachi, Nara",
-    "photo": null
+    "photo": null,
+    "blurb": "Old merchant quarter of wooden townhouses"
    }
   ],
   "tags_all": "#Nara #Japan #Todaiji #NaraDeer #JapanTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
@@ -11921,5 +11937,395 @@
    ]
   },
   "tags_all": "#SaltLakeCity #Utah #USATravel #VisitUtah #VisitSaltLake #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "oslo",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "forest",
+  "flag": "🇳🇴",
+  "title": [
+   "Oslo In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Fjord City, Museums & Parks",
+  "hero": "photos/oslo.jpg",
+  "days": [
+   {
+    "t": "Harbour & Fortress",
+    "s": "Opera House · MUNCH · Akershus Fortress · City Hall"
+   },
+   {
+    "t": "Palace, Art & Parks",
+    "s": "National Museum · Royal Palace · Vigeland Park · Holmenkollen"
+   },
+   {
+    "t": "Bygdøy Museums",
+    "s": "Norsk Folkemuseum · Fram Museum · Kon-Tiki Museum"
+   }
+  ],
+  "tips": [
+   "<b>Ferry:</b> in summer, boats cross the harbour to the Bygdøy museums",
+   "<b>Roof walk:</b> you can walk up onto the Opera House roof for free",
+   "<b>Transport:</b> one Ruter ticket covers metro, trams, buses and city ferries",
+   "<b>Holmenkollen:</b> take metro line 1 up the hill for views over the fjord"
+  ],
+  "caption": "Oslo in 3 days 🇳🇴 Tourist map of Norway's fjord-side capital\n\nDay 1 – Harbour & Fortress: the Oslo Opera House, the MUNCH museum, medieval Akershus Fortress and Oslo City Hall\nDay 2 – Palace, Art & Parks: the National Museum, the Royal Palace, Vigeland Park and the Holmenkollen ski jump\nDay 3 – Bygdøy Museums: the open-air Norsk Folkemuseum, the Fram Museum and the Kon-Tiki Museum\n\nDid you know? The Nobel Peace Prize is awarded every December in Oslo City Hall. Vigeland Park holds more than 200 sculptures by Gustav Vigeland.\n\nTip: Walk up the sloping marble roof of the Opera House for a free view over the Oslofjord.\n\nSave this map for your Norway trip 💚",
+  "tags": "#Oslo #Norway #VisitNorway #VisitOslo #Scandinavia #EuropeTravel",
+  "stops": [
+   {
+    "name": "Oslo Opera House",
+    "day": 1,
+    "geo": "Oslo Opera House",
+    "photo": "photos/oslo-opera-house.jpg",
+    "blurb": "Marble-roofed opera house on the fjord, opened in 2008"
+   },
+   {
+    "name": "MUNCH",
+    "day": 1,
+    "geo": "MUNCH, Oslo",
+    "photo": null,
+    "blurb": "Museum devoted to Edvard Munch, the painter of The Scream"
+   },
+   {
+    "name": "Akershus Fortress",
+    "day": 1,
+    "geo": "Akershus Fortress",
+    "photo": "photos/akershus-fortress.jpg",
+    "blurb": "Medieval castle and fortress above the harbour"
+   },
+   {
+    "name": "Oslo City Hall",
+    "day": 1,
+    "geo": "Oslo City Hall",
+    "photo": "photos/oslo-city-hall.jpg",
+    "blurb": "Twin-towered hall where the Nobel Peace Prize is awarded"
+   },
+   {
+    "name": "National Museum",
+    "day": 2,
+    "geo": "National Museum, Oslo",
+    "photo": "photos/national-museum-of-norway.jpg",
+    "blurb": "Norway's national collection of art, design and architecture"
+   },
+   {
+    "name": "Royal Palace",
+    "day": 2,
+    "geo": "Royal Palace, Oslo",
+    "photo": "photos/royal-palace-oslo.jpg",
+    "blurb": "Home of the Norwegian monarch, completed in 1849"
+   },
+   {
+    "name": "Vigeland Park",
+    "day": 2,
+    "geo": "Vigelandsparken, Oslo",
+    "photo": "photos/vigeland-installation.jpg",
+    "blurb": "Over 200 sculptures by Gustav Vigeland in Frogner Park"
+   },
+   {
+    "name": "Holmenkollen Ski Jump",
+    "day": 2,
+    "geo": "Holmenkollbakken",
+    "photo": null,
+    "blurb": "Famous ski jump with views over the city and fjord"
+   },
+   {
+    "name": "Norsk Folkemuseum",
+    "day": 3,
+    "geo": "Norsk Folkemuseum",
+    "photo": null,
+    "blurb": "Open-air museum of old Norwegian buildings and a stave church"
+   },
+   {
+    "name": "Fram Museum",
+    "day": 3,
+    "geo": "Frammuseet",
+    "photo": "photos/fram-museum.jpg",
+    "blurb": "Home of the polar ship Fram used by Nansen and Amundsen"
+   },
+   {
+    "name": "Kon-Tiki Museum",
+    "day": 3,
+    "geo": "Kon-Tiki Museum",
+    "photo": "photos/kon-tiki-museum.jpg",
+    "blurb": "Thor Heyerdahl's 1947 Pacific raft, Kon-Tiki"
+   }
+  ],
+  "tags_all": "#Oslo #Norway #VisitNorway #VisitOslo #Scandinavia #EuropeTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "brighton",
+  "region": "UK",
+  "kind": "city",
+  "theme": "sunset",
+  "flag": "🇬🇧",
+  "title": [
+   "Brighton In",
+   "2 Days"
+  ],
+  "ribbon": "Tourist Map · Piers, Pavilion & Lanes",
+  "hero": "photos/brighton.jpg",
+  "days": [
+   {
+    "t": "Seafront & Piers",
+    "s": "West Pier · Palace Pier · Sea Life · Volk's Railway · Marina"
+   },
+   {
+    "t": "Royal Brighton & Lanes",
+    "s": "Royal Pavilion · Dome · Museum · The Lanes · North Laine · Preston Park"
+   }
+  ],
+  "tips": [
+   "<b>Train:</b> fast trains link London and Brighton in about an hour",
+   "<b>Walk:</b> the centre, seafront and Lanes are easy to explore on foot",
+   "<b>Seafront:</b> Volk's Electric Railway runs in the warmer months",
+   "<b>Beach:</b> the beach is pebbles, so bring sturdy shoes"
+  ],
+  "caption": "Brighton in 2 days 🇬🇧 Tourist map of England's favourite seaside city\n\nDay 1 – Seafront & Piers: the West Pier ruins, Brighton Palace Pier, Sea Life Brighton, Volk's Electric Railway and Brighton Marina\nDay 2 – Royal Brighton & Lanes: the Royal Pavilion, Brighton Dome, Brighton Museum, The Lanes, North Laine and Preston Park\n\nDid you know? The Royal Pavilion was rebuilt in an Indian-inspired style for the Prince Regent, later King George IV, and finished in 1823. Volk's Electric Railway opened in 1883, making it one of the oldest electric railways still running.\n\nTip: The Seven Sisters cliffs and Beachy Head make a great half-day trip along the coast.\n\nSave this map for your England trip 🧡",
+  "tags": "#Brighton #England #UKTravel #VisitBrighton #VisitEngland #Seaside",
+  "stops": [
+   {
+    "name": "West Pier ruins",
+    "day": 1,
+    "geo": "West Pier, Brighton",
+    "photo": null,
+    "blurb": "Skeleton of a Victorian pier that opened in 1866"
+   },
+   {
+    "name": "Brighton Palace Pier",
+    "day": 1,
+    "geo": "Brighton Palace Pier",
+    "photo": "photos/brighton-palace-pier.jpg",
+    "blurb": "Classic pleasure pier with rides, opened in 1899"
+   },
+   {
+    "name": "Sea Life Brighton",
+    "day": 1,
+    "geo": "Sea Life Brighton",
+    "photo": null,
+    "blurb": "Aquarium in a Victorian building that opened in 1872"
+   },
+   {
+    "name": "Volk's Electric Railway",
+    "day": 1,
+    "geo": "Volk's Electric Railway",
+    "photo": "photos/volk-s-electric-railway.jpg",
+    "blurb": "Little seafront railway, running since 1883"
+   },
+   {
+    "name": "Brighton Marina",
+    "day": 1,
+    "geo": "Brighton Marina",
+    "photo": null,
+    "blurb": "Harbour with boats, cafés and a cliff-top walk"
+   },
+   {
+    "name": "Royal Pavilion",
+    "day": 2,
+    "geo": "Royal Pavilion, Brighton",
+    "photo": "photos/royal-pavilion.jpg",
+    "blurb": "Domed palace of George IV, finished in 1823"
+   },
+   {
+    "name": "Brighton Dome",
+    "day": 2,
+    "geo": "Brighton Dome",
+    "photo": null,
+    "blurb": "Arts venue in the Prince Regent's former riding stables"
+   },
+   {
+    "name": "Brighton Museum",
+    "day": 2,
+    "geo": "Brighton Museum & Art Gallery",
+    "photo": "photos/brighton-museum-art-gallery.jpg",
+    "blurb": "Art, fashion and local history in the Pavilion Gardens"
+   },
+   {
+    "name": "The Lanes",
+    "day": 2,
+    "geo": "The Lanes, Brighton",
+    "photo": null,
+    "blurb": "Maze of narrow old alleys full of small shops"
+   },
+   {
+    "name": "North Laine",
+    "day": 2,
+    "geo": "North Laine, Brighton",
+    "photo": "photos/north-laine.jpg",
+    "blurb": "Lively streets of indie shops, cafés and street art"
+   },
+   {
+    "name": "Preston Park",
+    "day": 2,
+    "geo": "Preston Park, Brighton",
+    "photo": null,
+    "blurb": "Large park with a rose garden and historic manor"
+   }
+  ],
+  "nearby": {
+   "center": "Brighton",
+   "items": [
+    {
+     "name": "Seven Sisters",
+     "geo": "Seven Sisters Country Park",
+     "photo": "photos/seven-sisters-sussex.jpg",
+     "blurb": "Row of white chalk cliffs on the South Downs coast"
+    },
+    {
+     "name": "Beachy Head",
+     "geo": "Beachy Head",
+     "photo": "photos/beachy-head.jpg",
+     "blurb": "Tall chalk headland with a red-and-white lighthouse"
+    },
+    {
+     "name": "Arundel Castle",
+     "geo": "Arundel Castle",
+     "photo": "photos/arundel-castle.jpg",
+     "blurb": "Grand castle above a pretty market town"
+    },
+    {
+     "name": "Chichester",
+     "geo": "Chichester Cathedral",
+     "photo": "photos/chichester-cathedral.jpg",
+     "blurb": "Cathedral city with a medieval spire"
+    },
+    {
+     "name": "Bodiam Castle",
+     "geo": "Bodiam Castle",
+     "photo": "photos/bodiam-castle.jpg",
+     "blurb": "Moated 14th-century castle in the countryside"
+    },
+    {
+     "name": "Hastings",
+     "geo": "Hastings Castle",
+     "photo": "photos/hastings-castle.jpg",
+     "blurb": "Old town and Norman castle ruins above the sea"
+    },
+    {
+     "name": "Rye",
+     "geo": "Rye, East Sussex",
+     "photo": "photos/rye-east-sussex.jpg",
+     "blurb": "Hilltop town of cobbled lanes and old houses"
+    }
+   ],
+   "tips": [
+    "<b>Car:</b> a car is easiest for the castles and the cliffs",
+    "<b>Bus:</b> coastal buses run from Brighton towards the Seven Sisters",
+    "<b>Train:</b> Arundel, Chichester, Hastings and Rye have stations",
+    "<b>Cliffs:</b> stay well back from the edge, the chalk can crumble"
+   ]
+  },
+  "tags_all": "#Brighton #England #UKTravel #VisitBrighton #VisitEngland #Seaside #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "hakodate",
+  "region": "Japan",
+  "kind": "city",
+  "theme": "sakura",
+  "flag": "🇯🇵",
+  "title": [
+   "Hakodate In",
+   "2 Days"
+  ],
+  "ribbon": "Tourist Map · Harbour, Hills & Star Fort",
+  "hero": "photos/mount-hakodate.jpg",
+  "days": [
+   {
+    "t": "Port & Motomachi",
+    "s": "Morning Market · Red Brick Warehouses · Hachimanzaka · Mount Hakodate"
+   },
+   {
+    "t": "Goryokaku & Yunokawa",
+    "s": "Goryokaku Fort · Goryokaku Tower · Yunokawa Onsen · Trappistine"
+   }
+  ],
+  "tips": [
+   "<b>Streetcar:</b> trams link the station, Motomachi, Goryokaku and Yunokawa",
+   "<b>Night view:</b> ride the ropeway up Mount Hakodate after sunset",
+   "<b>Breakfast:</b> try a seafood rice bowl at the Morning Market",
+   "<b>Shinkansen:</b> trains stop at Shin-Hakodate-Hokuto, then take the Hakodate Liner"
+  ],
+  "caption": "Hakodate in 2 days 🇯🇵 Tourist map of Hokkaido's historic port city\n\nDay 1 – Port & Motomachi: the Morning Market, the Kanemori Red Brick Warehouses, Hachimanzaka slope, the Orthodox Church, the Old Public Hall and the night view from Mount Hakodate\nDay 2 – Goryokaku & Yunokawa: star-shaped Goryokaku Fort, Goryokaku Tower, the rebuilt Magistrate's Office, Yunokawa Onsen and the Trappistine Convent\n\nDid you know? Hakodate was one of the first Japanese ports opened to foreign trade in 1859, which is why Motomachi is full of Western-style buildings. Goryokaku, a star-shaped fort, was completed in 1866.\n\nTip: Go up Mount Hakodate a little before sunset to see the city lights come on.\n\nSave this map for your Hokkaido trip 🌸",
+  "tags": "#Hakodate #Hokkaido #Japan #JapanTravel #VisitJapan #Goryokaku",
+  "stops": [
+   {
+    "name": "Morning Market",
+    "day": 1,
+    "geo": "Hakodate Morning Market",
+    "photo": null,
+    "blurb": "Busy market of crab, squid and seafood rice bowls"
+   },
+   {
+    "name": "Red Brick Warehouses",
+    "day": 1,
+    "geo": "Kanemori Red Brick Warehouse",
+    "photo": null,
+    "blurb": "Old harbour warehouses now full of shops and cafés"
+   },
+   {
+    "name": "Hachimanzaka",
+    "day": 1,
+    "geo": "Hachiman-zaka, Hakodate",
+    "photo": null,
+    "blurb": "Famous slope running straight down to the harbour"
+   },
+   {
+    "name": "Orthodox Church",
+    "day": 1,
+    "geo": "Hakodate Orthodox Church",
+    "photo": "photos/hakodate-orthodox-church.jpg",
+    "blurb": "White-walled Orthodox church, rebuilt in 1916"
+   },
+   {
+    "name": "Old Public Hall",
+    "day": 1,
+    "geo": "Old Public Hall of Hakodate Ward",
+    "photo": null,
+    "blurb": "Blue and yellow Western-style hall from 1910"
+   },
+   {
+    "name": "Old British Consulate",
+    "day": 1,
+    "geo": "Former British Consulate of Hakodate",
+    "photo": "photos/former-british-consulate-of-hakodate.jpg",
+    "blurb": "Former consulate building with a rose garden"
+   },
+   {
+    "name": "Mount Hakodate",
+    "day": 1,
+    "geo": "Mount Hakodate",
+    "photo": "photos/mount-hakodate.jpg",
+    "blurb": "Ropeway to a famous night view over the city"
+   },
+   {
+    "name": "Goryokaku Fort",
+    "day": 2,
+    "geo": "Hakodate Magistrate's Office",
+    "photo": "photos/gory-kaku.jpg",
+    "blurb": "Star-shaped Western-style fort completed in 1866"
+   },
+   {
+    "name": "Goryokaku Tower",
+    "day": 2,
+    "geo": "Goryokaku Tower",
+    "photo": null,
+    "blurb": "Observation tower looking down on the star fort"
+   },
+   {
+    "name": "Yunokawa Onsen",
+    "day": 2,
+    "geo": "Yunokawa Onsen, Hakodate",
+    "photo": null,
+    "blurb": "Hot spring resort area by the sea"
+   },
+   {
+    "name": "Trappistine Convent",
+    "day": 2,
+    "geo": "Trappistine Monastery Hakodate",
+    "photo": null,
+    "blurb": "Convent founded in 1898, known for its peaceful garden"
+   }
+  ],
+  "tags_all": "#Hakodate #Hokkaido #Japan #JapanTravel #VisitJapan #Goryokaku #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  }
 ]

@@ -1487,5 +1487,61 @@
   "id": "oahu",
   "theme": "classic",
   "style": "places"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "2026-12-25T00:00:00+05:30",
+  "id": "helsinki",
+  "theme": "ocean",
+  "style": "places"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "2026-12-25T03:00:00+05:30",
+  "id": "memphis",
+  "theme": "sunset",
+  "style": "map"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "2026-12-25T06:00:00+05:30",
+  "id": "mtfuji",
+  "theme": "sakura",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "2026-12-25T09:00:00+05:30",
+  "id": "rome",
+  "theme": "royal",
+  "style": "places"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "2026-12-25T12:00:00+05:30",
+  "id": "kyoto",
+  "theme": "forest",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "2026-12-25T15:00:00+05:30",
+  "id": "stockholm",
+  "theme": "classic",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "2026-12-25T18:00:00+05:30",
+  "id": "lasvegas",
+  "theme": "sunset",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "2026-12-25T21:00:00+05:30",
+  "id": "florence",
+  "theme": "forest",
+  "style": "map"
  }
 ]

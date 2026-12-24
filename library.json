@@ -1959,19 +1959,22 @@
     "name": "Van Gogh Museum",
     "day": 1,
     "geo": "Van Gogh Museum, Amsterdam",
-    "photo": null
+    "photo": null,
+    "blurb": "Home of the world's largest Van Gogh collection"
    },
    {
     "name": "Vondelpark",
     "day": 1,
     "geo": "Vondelpark, Amsterdam",
-    "photo": null
+    "photo": "photos/vondelpark.jpg",
+    "blurb": "Amsterdam's best-known park, opened in 1865"
    },
    {
     "name": "Anne Frank House",
     "day": 2,
     "geo": "Anne Frank House, Amsterdam",
-    "photo": null
+    "photo": "photos/anne-frank-house.jpg",
+    "blurb": "Canal house where Anne Frank hid during WWII"
    },
    {
     "name": "Royal Palace",
@@ -1984,19 +1987,22 @@
     "name": "Canal Ring",
     "day": 2,
     "geo": "Herengracht 476, Amsterdam",
-    "photo": null
+    "photo": null,
+    "blurb": "UNESCO-listed 17th-century ring of canals"
    },
    {
     "name": "Jordaan",
     "day": 2,
     "geo": "Noordermarkt, Amsterdam",
-    "photo": null
+    "photo": null,
+    "blurb": "Old neighbourhood of narrow streets and canals"
    },
    {
     "name": "A'DAM Lookout",
     "day": 3,
     "geo": "A'DAM Toren, Amsterdam",
-    "photo": null
+    "photo": null,
+    "blurb": "Observation deck across the IJ from Central Station"
    },
    {
     "name": "NEMO Science Museum",
@@ -2009,7 +2015,8 @@
     "name": "Albert Cuyp Market",
     "day": 3,
     "geo": "Albert Cuypmarkt, Amsterdam",
-    "photo": null
+    "photo": null,
+    "blurb": "Long-running daily street market in De Pijp"
    }
   ],
   "inset": {
@@ -4091,7 +4098,54 @@
     "blurb": "Former prison central to Ireland's independence story"
    }
   ],
-  "tags_all": "#Dublin #Ireland #VisitDublin #TrinityCollege #IrelandTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+  "tags_all": "#Dublin #Ireland #VisitDublin #TrinityCollege #IrelandTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "nearby": {
+   "center": "Dublin",
+   "items": [
+    {
+     "name": "Howth",
+     "geo": "Howth",
+     "photo": "photos/howth.jpg",
+     "blurb": "Fishing village with cliff walks on a peninsula"
+    },
+    {
+     "name": "Powerscourt",
+     "geo": "Powerscourt House",
+     "photo": "photos/powerscourt-estate.jpg",
+     "blurb": "Stately house famous for its formal gardens"
+    },
+    {
+     "name": "Glendalough",
+     "geo": "Glendalough",
+     "photo": "photos/glendalough.jpg",
+     "blurb": "Early monastic site founded by St Kevin in a glacial valley"
+    },
+    {
+     "name": "Newgrange",
+     "geo": "Newgrange",
+     "photo": "photos/newgrange.jpg",
+     "blurb": "Passage tomb from around 3200 BC, part of a UNESCO site"
+    },
+    {
+     "name": "Trim Castle",
+     "geo": "Trim Castle",
+     "photo": "photos/trim-castle.jpg",
+     "blurb": "One of Ireland's biggest Norman castles"
+    },
+    {
+     "name": "Kilkenny",
+     "geo": "Kilkenny Castle",
+     "photo": "photos/kilkenny-castle.jpg",
+     "blurb": "Medieval city with a castle above the River Nore"
+    }
+   ],
+   "tips": [
+    "<b>Tours:</b> day tours run from Dublin to Glendalough and Newgrange",
+    "<b>DART:</b> the coastal DART train runs from the city to Howth",
+    "<b>Newgrange:</b> visits start at the Brú na Bóinne Visitor Centre",
+    "<b>Train:</b> trains run from Dublin Heuston to Kilkenny"
+   ]
+  }
  },
  {
   "id": "budapest",
@@ -12327,5 +12381,339 @@
    }
   ],
   "tags_all": "#Hakodate #Hokkaido #Japan #JapanTravel #VisitJapan #Goryokaku #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "helsinki",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "ocean",
+  "flag": "🇫🇮",
+  "title": [
+   "Helsinki In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Harbour, Design & Sea Fortress",
+  "hero": "photos/helsinki-cathedral.jpg",
+  "days": [
+   {
+    "t": "Senate Square & Harbour",
+    "s": "Cathedral · Uspenski · Market Square · Old Market Hall · Esplanadi"
+   },
+   {
+    "t": "Sea Fortress & Art",
+    "s": "Suomenlinna · Ateneum · Oodi Library · Kiasma"
+   },
+   {
+    "t": "Rock Church & Islands",
+    "s": "Temppeliaukio Church · Sibelius Monument · Seurasaari"
+   }
+  ],
+  "tips": [
+   "<b>Ferry:</b> public ferries to Suomenlinna leave from Market Square all year",
+   "<b>Tram:</b> trams are the easiest way around the compact centre",
+   "<b>Sauna:</b> try a public sauna, a big part of Finnish life",
+   "<b>Summer:</b> June and July bring very long days and late sunsets"
+  ],
+  "caption": "Helsinki in 3 days 🇫🇮 Tourist map of Finland's seaside capital\n\nDay 1 – Senate Square & Harbour: Helsinki Cathedral, Uspenski Cathedral, Market Square, the Old Market Hall and Esplanadi Park\nDay 2 – Sea Fortress & Art: the Suomenlinna sea fortress, the Ateneum art museum, Oodi Central Library and Kiasma\nDay 3 – Rock Church & Islands: Temppeliaukio Church, the Sibelius Monument and the Seurasaari open-air museum\n\nDid you know? Suomenlinna, a sea fortress begun in 1748, has been a UNESCO World Heritage Site since 1991. Temppeliaukio Church was carved directly into solid rock and opened in 1969.\n\nTip: The Suomenlinna ferry from Market Square uses an ordinary public transport ticket.\n\nSave this map for your Finland trip 💙",
+  "tags": "#Helsinki #Finland #VisitFinland #VisitHelsinki #Nordic #EuropeTravel",
+  "stops": [
+   {
+    "name": "Helsinki Cathedral",
+    "day": 1,
+    "geo": "Helsinki Cathedral",
+    "photo": "photos/helsinki-cathedral.jpg",
+    "blurb": "White domed cathedral above Senate Square, completed in 1852"
+   },
+   {
+    "name": "Uspenski Cathedral",
+    "day": 1,
+    "geo": "Uspenski Cathedral",
+    "photo": "photos/uspenski-cathedral.jpg",
+    "blurb": "Red-brick Orthodox cathedral with golden domes, from 1868"
+   },
+   {
+    "name": "Market Square",
+    "day": 1,
+    "geo": "Market Square, Helsinki",
+    "photo": "photos/market-square-helsinki.jpg",
+    "blurb": "Harbourside market and the departure point for island ferries"
+   },
+   {
+    "name": "Old Market Hall",
+    "day": 1,
+    "geo": "Old Market Hall, Helsinki",
+    "photo": "photos/old-market-hall-helsinki.jpg",
+    "blurb": "Indoor food market by the harbour, opened in 1889"
+   },
+   {
+    "name": "Esplanadi Park",
+    "day": 1,
+    "geo": "Esplanadi, Helsinki",
+    "photo": null,
+    "blurb": "Leafy park boulevard lined with cafés and shops"
+   },
+   {
+    "name": "Suomenlinna",
+    "day": 2,
+    "geo": "Suomenlinna",
+    "photo": null,
+    "blurb": "UNESCO-listed 18th-century sea fortress on islands"
+   },
+   {
+    "name": "Ateneum",
+    "day": 2,
+    "geo": "Ateneum",
+    "photo": "photos/ateneum.jpg",
+    "blurb": "Art museum of the Finnish National Gallery"
+   },
+   {
+    "name": "Oodi Library",
+    "day": 2,
+    "geo": "Oodi Helsinki Central Library",
+    "photo": "photos/helsinki-central-library-oodi.jpg",
+    "blurb": "Striking wooden central library, opened in 2018"
+   },
+   {
+    "name": "Kiasma",
+    "day": 2,
+    "geo": "Kiasma",
+    "photo": "photos/kiasma.jpg",
+    "blurb": "Museum of contemporary art in a curving modern building"
+   },
+   {
+    "name": "Temppeliaukio Church",
+    "day": 3,
+    "geo": "Temppeliaukio Church",
+    "photo": "photos/temppeliaukio-church.jpg",
+    "blurb": "Church carved into solid rock, opened in 1969"
+   },
+   {
+    "name": "Sibelius Monument",
+    "day": 3,
+    "geo": "Sibelius Monument",
+    "photo": "photos/sibelius-monument.jpg",
+    "blurb": "Steel-pipe sculpture honouring composer Jean Sibelius"
+   },
+   {
+    "name": "Seurasaari",
+    "day": 3,
+    "geo": "Seurasaari Open-Air Museum",
+    "photo": null,
+    "blurb": "Island open-air museum of old Finnish wooden buildings"
+   }
+  ],
+  "tags_all": "#Helsinki #Finland #VisitFinland #VisitHelsinki #Nordic #EuropeTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "memphis",
+  "region": "USA",
+  "kind": "city",
+  "theme": "sunset",
+  "flag": "🇺🇸",
+  "title": [
+   "Memphis In",
+   "2 Days"
+  ],
+  "ribbon": "Tourist Map · Blues, Soul & Rock 'n' Roll",
+  "hero": "photos/memphis-tennessee.jpg",
+  "days": [
+   {
+    "t": "Downtown & the River",
+    "s": "Beale Street · Civil Rights Museum · Peabody · Pyramid · Mud Island"
+   },
+   {
+    "t": "Music Legends",
+    "s": "Sun Studio · Overton Park · Stax Museum · Graceland"
+   }
+  ],
+  "tips": [
+   "<b>Beale Street:</b> evenings are liveliest, with live blues in the clubs",
+   "<b>Graceland:</b> book a timed tour ahead in busy seasons",
+   "<b>Peabody:</b> the hotel's ducks march to the lobby fountain each morning",
+   "<b>Car:</b> Graceland and Stax are south of downtown, so plan a ride"
+  ],
+  "caption": "Memphis in 2 days 🇺🇸 Tourist map of the home of the blues\n\nDay 1 – Downtown & the River: Beale Street, the National Civil Rights Museum, the Peabody Hotel, the Memphis Pyramid and Mud Island River Park\nDay 2 – Music Legends: Sun Studio, Overton Park, the Stax Museum of American Soul Music and Graceland\n\nDid you know? The National Civil Rights Museum is built around the Lorraine Motel, where Dr Martin Luther King Jr. was assassinated in 1968. Graceland, Elvis Presley's home, opened to the public in 1982.\n\nTip: Book Graceland ahead and save the evening for live blues on Beale Street.\n\nSave this map for your USA road trip 🎸",
+  "tags": "#Memphis #Tennessee #USATravel #VisitMemphis #BealeStreet #MusicTravel",
+  "stops": [
+   {
+    "name": "Beale Street",
+    "day": 1,
+    "geo": "Beale Street, Memphis",
+    "photo": "photos/beale-street.jpg",
+    "blurb": "Historic street of blues clubs and live music"
+   },
+   {
+    "name": "Civil Rights Museum",
+    "day": 1,
+    "geo": "National Civil Rights Museum",
+    "photo": null,
+    "blurb": "Museum at the Lorraine Motel, where Dr King was killed in 1968"
+   },
+   {
+    "name": "The Peabody",
+    "day": 1,
+    "geo": "The Peabody Memphis",
+    "photo": null,
+    "blurb": "Grand hotel famous for its daily duck march"
+   },
+   {
+    "name": "Memphis Pyramid",
+    "day": 1,
+    "geo": "Memphis Pyramid",
+    "photo": "photos/memphis-pyramid.jpg",
+    "blurb": "Giant pyramid by the Mississippi, opened in 1991"
+   },
+   {
+    "name": "Mud Island",
+    "day": 1,
+    "geo": "Mud Island, Memphis",
+    "photo": null,
+    "blurb": "River park with a walk-through model of the Mississippi"
+   },
+   {
+    "name": "Sun Studio",
+    "day": 2,
+    "geo": "706 Union Avenue, Memphis",
+    "photo": "photos/sun-studio.jpg",
+    "blurb": "Recording studio opened in 1950, a birthplace of rock 'n' roll"
+   },
+   {
+    "name": "Overton Park",
+    "day": 2,
+    "geo": "Overton Park, Memphis",
+    "photo": null,
+    "blurb": "Large park with old forest and the Memphis Zoo"
+   },
+   {
+    "name": "Stax Museum",
+    "day": 2,
+    "geo": "Stax Museum of American Soul Music",
+    "photo": "photos/stax-museum-of-american-soul-music.jpg",
+    "blurb": "Soul music museum on the site of Stax Records"
+   },
+   {
+    "name": "Graceland",
+    "day": 2,
+    "geo": "Graceland",
+    "photo": "photos/graceland.jpg",
+    "blurb": "Elvis Presley's mansion, open to visitors since 1982"
+   }
+  ],
+  "tags_all": "#Memphis #Tennessee #USATravel #VisitMemphis #BealeStreet #MusicTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "mtfuji",
+  "region": "Japan",
+  "kind": "city",
+  "theme": "sakura",
+  "flag": "🇯🇵",
+  "title": [
+   "Mt Fuji In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · The Fuji Five Lakes",
+  "hero": "photos/mount-fuji.jpg",
+  "days": [
+   {
+    "t": "Lake Kawaguchi",
+    "s": "Chureito Pagoda · Ropeway · Lakeshore · Oishi Park · Kubota Museum"
+   },
+   {
+    "t": "Western Lakes & Caves",
+    "s": "Lake Saiko · Iyashi no Sato · Wind Cave · Ice Cave"
+   },
+   {
+    "t": "Springs & Lake Yamanaka",
+    "s": "Oshino Hakkai · Lake Yamanaka"
+   }
+  ],
+  "tips": [
+   "<b>Bus:</b> direct highway buses run from Shinjuku to Kawaguchiko",
+   "<b>Lakes:</b> sightseeing bus loops link the lakes and main sights",
+   "<b>Views:</b> Fuji is often clearest early in the morning and in winter",
+   "<b>Pagoda:</b> the climb to Chureito Pagoda is nearly 400 steps"
+  ],
+  "caption": "Mt Fuji in 3 days 🇯🇵 Tourist map of the Fuji Five Lakes\n\nDay 1 – Lake Kawaguchi: Chureito Pagoda, the Mt Fuji Panoramic Ropeway, the lakeshore, Oishi Park and the Itchiku Kubota Art Museum\nDay 2 – Western Lakes & Caves: Lake Saiko, the thatched village of Saiko Iyashi no Sato, Fugaku Wind Cave and Narusawa Ice Cave\nDay 3 – Springs & Lake Yamanaka: the spring-fed ponds of Oshino Hakkai and Lake Yamanaka\n\nDid you know? Mount Fuji is 3,776 m tall, the highest mountain in Japan, and became a UNESCO World Heritage Site in 2013. The ponds of Oshino Hakkai are fed by snowmelt that filters through Fuji's volcanic rock.\n\nTip: Stay the night by Lake Kawaguchi so you can catch Fuji in the clear early-morning light.\n\nSave this map for your Japan trip 🗻",
+  "tags": "#MtFuji #Fujisan #Kawaguchiko #Japan #JapanTravel #VisitJapan",
+  "stops": [
+   {
+    "name": "Chureito Pagoda",
+    "day": 1,
+    "geo": "Chureito Pagoda",
+    "photo": null,
+    "blurb": "Five-storey pagoda with a classic view of Mount Fuji"
+   },
+   {
+    "name": "Panoramic Ropeway",
+    "day": 1,
+    "geo": "Kachi Kachi Ropeway",
+    "photo": null,
+    "blurb": "Cable car up Mt Tenjo for views of the lake and Fuji"
+   },
+   {
+    "name": "Lake Kawaguchi",
+    "day": 1,
+    "geo": "Lake Kawaguchi",
+    "photo": "photos/fujikawaguchiko.jpg",
+    "blurb": "Best-known of the Fuji Five Lakes, ringed by hills"
+   },
+   {
+    "name": "Oishi Park",
+    "day": 1,
+    "geo": "Oishi Park, Fujikawaguchiko",
+    "photo": null,
+    "blurb": "Lakeside flower park facing Mount Fuji"
+   },
+   {
+    "name": "Itchiku Kubota Art Museum",
+    "day": 1,
+    "geo": "Itchiku Kubota Art Museum",
+    "photo": "photos/itchiku-kubota-art-museum.jpg",
+    "blurb": "Museum of Itchiku Kubota's hand-dyed kimono art"
+   },
+   {
+    "name": "Lake Saiko",
+    "day": 2,
+    "geo": "Lake Sai",
+    "photo": "photos/lake-sai.jpg",
+    "blurb": "Quiet forest lake with mirror-like views of Fuji"
+   },
+   {
+    "name": "Iyashi no Sato",
+    "day": 2,
+    "geo": "Saiko Iyashi no Sato Nenba",
+    "photo": null,
+    "blurb": "Village of thatched-roof houses by Lake Saiko"
+   },
+   {
+    "name": "Fugaku Wind Cave",
+    "day": 2,
+    "geo": "Fugaku Wind Cave",
+    "photo": null,
+    "blurb": "Lava cave formed by an ancient eruption of Fuji"
+   },
+   {
+    "name": "Narusawa Ice Cave",
+    "day": 2,
+    "geo": "Narusawa Ice Cave",
+    "photo": null,
+    "blurb": "Lava cave where ice stays frozen through the year"
+   },
+   {
+    "name": "Oshino Hakkai",
+    "day": 3,
+    "geo": "Oshino Hakkai",
+    "photo": null,
+    "blurb": "Eight clear spring-fed ponds in a farming village"
+   },
+   {
+    "name": "Lake Yamanaka",
+    "day": 3,
+    "geo": "Lake Yamanaka",
+    "photo": null,
+    "blurb": "Largest of the Fuji Five Lakes, popular for boating"
+   }
+  ],
+  "tags_all": "#MtFuji #Fujisan #Kawaguchiko #Japan #JapanTravel #VisitJapan #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  }
 ]

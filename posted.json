@@ -1543,5 +1543,61 @@
   "id": "florence",
   "theme": "forest",
   "style": "map"
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "2026-12-26T00:00:00+05:30",
+  "id": "italy",
+  "theme": "ocean",
+  "style": "map"
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "2026-12-26T03:00:00+05:30",
+  "id": "nara",
+  "theme": "classic",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "2026-12-26T06:00:00+05:30",
+  "id": "lucerne",
+  "theme": "royal",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "2026-12-26T09:00:00+05:30",
+  "id": "savannah",
+  "theme": "sunset",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "2026-12-26T12:00:00+05:30",
+  "id": "salzburg",
+  "theme": "forest",
+  "style": "places"
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "2026-12-26T15:00:00+05:30",
+  "id": "takayama",
+  "theme": "royal",
+  "style": "map"
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "2026-12-26T18:00:00+05:30",
+  "id": "bruges",
+  "theme": "forest",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "2026-12-26T21:00:00+05:30",
+  "id": "kamakura",
+  "theme": "sakura",
+  "style": "map"
  }
 ]

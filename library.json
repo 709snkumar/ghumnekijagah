@@ -4818,55 +4818,64 @@
     "name": "Clock Tower",
     "day": 1,
     "geo": "Sapporo Clock Tower",
-    "photo": "photos/sapporo-clock-tower.jpg"
+    "photo": "photos/sapporo-clock-tower.jpg",
+    "blurb": "Wooden clock tower from 1878, a symbol of the city"
    },
    {
     "name": "Odori Park",
     "day": 1,
     "geo": "Odori Park, Sapporo",
-    "photo": "photos/d-ri-park.jpg"
+    "photo": "photos/d-ri-park.jpg",
+    "blurb": "Long green park through the centre, home of the Snow Festival"
    },
    {
     "name": "Sapporo TV Tower",
     "day": 1,
     "geo": "Sapporo TV Tower",
-    "photo": "photos/sapporo-tv-tower.jpg"
+    "photo": "photos/sapporo-tv-tower.jpg",
+    "blurb": "Steel tower with an observation deck over Odori Park"
    },
    {
     "name": "Nijo Market",
     "day": 1,
     "geo": "Nijo Market, Sapporo",
-    "photo": null
+    "photo": null,
+    "blurb": "Busy seafood market known for crab and fresh sea urchin"
    },
    {
     "name": "Hokkaido Shrine",
     "day": 2,
     "geo": "北海道神宮, 札幌市",
-    "photo": "photos/hokkaido-shrine.jpg"
+    "photo": "photos/hokkaido-shrine.jpg",
+    "blurb": "Main Shinto shrine of Hokkaido in leafy Maruyama Park"
    },
    {
     "name": "Shiroi Koibito Park",
     "day": 2,
     "geo": "Shiroi Koibito Park",
-    "photo": null
+    "photo": null,
+    "blurb": "Chocolate factory with a theme-park style garden"
    },
    {
     "name": "Sapporo Beer Museum",
     "day": 3,
     "geo": "Sapporo Beer Museum",
-    "photo": "photos/sapporo-beer-museum.jpg"
+    "photo": "photos/sapporo-beer-museum.jpg",
+    "blurb": "Red-brick former brewery that tells the story of local beer"
    },
    {
     "name": "Mount Moiwa",
     "day": 3,
     "geo": "Mount Moiwa",
-    "photo": "photos/mount-moiwa.jpg"
+    "photo": "photos/mount-moiwa.jpg",
+    "blurb": "Ropeway up to wide night views over the city"
    },
    {
     "name": "Susukino",
     "day": 3,
     "geo": "Susukino, Sapporo",
-    "photo": "photos/susukino.jpg"
+    "photo": "photos/susukino.jpg",
+    "blurb": "Neon-lit nightlife district famous for ramen alleys"
    }
   ],
   "tags_all": "#Sapporo #Hokkaido #Japan #VisitJapan #SnowFestival #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
@@ -5450,55 +5459,64 @@
     "name": "Welcome Sign",
     "day": 1,
     "geo": "Welcome to Fabulous Las Vegas sign",
-    "photo": "photos/welcome-to-fabulous-las-vegas-sign.jpg"
+    "photo": "photos/welcome-to-fabulous-las-vegas-sign.jpg",
+    "blurb": "Classic neon sign from 1959 at the south end of the Strip"
    },
    {
     "name": "Bellagio Fountains",
     "day": 1,
     "geo": "Bellagio, Las Vegas",
-    "photo": null
+    "photo": null,
+    "blurb": "Musical fountain shows on a lake in front of the Bellagio"
    },
    {
     "name": "Caesars Palace",
     "day": 1,
     "geo": "Caesars Palace, Las Vegas",
-    "photo": null
+    "photo": null,
+    "blurb": "Roman-themed resort with grand statues and shops"
    },
    {
     "name": "The Venetian",
     "day": 2,
     "geo": "The Venetian, Las Vegas",
-    "photo": "photos/the-venetian-las-vegas.jpg"
+    "photo": "photos/the-venetian-las-vegas.jpg",
+    "blurb": "Resort with indoor canals and gondola rides"
    },
    {
     "name": "Sphere",
     "day": 2,
     "geo": "Sphere, Las Vegas",
-    "photo": "photos/sphere-venue.jpg"
+    "photo": "photos/sphere-venue.jpg",
+    "blurb": "Giant spherical venue with an LED-covered outer shell"
    },
    {
     "name": "High Roller",
     "day": 2,
     "geo": "High Roller, Las Vegas",
-    "photo": "photos/high-roller-ferris-wheel.jpg"
+    "photo": "photos/high-roller-ferris-wheel.jpg",
+    "blurb": "Huge observation wheel with views along the Strip"
    },
    {
     "name": "Fremont Street",
     "day": 3,
     "geo": "Fremont Street Experience",
-    "photo": "photos/fremont-street-experience.jpg"
+    "photo": "photos/fremont-street-experience.jpg",
+    "blurb": "Downtown street under a vast LED canopy light show"
    },
    {
     "name": "Mob Museum",
     "day": 3,
     "geo": "The Mob Museum, Las Vegas",
-    "photo": "photos/mob-museum.jpg"
+    "photo": "photos/mob-museum.jpg",
+    "blurb": "Museum of organized crime in a historic 1930s courthouse"
    },
    {
     "name": "Neon Museum",
     "day": 3,
     "geo": "Neon Museum",
-    "photo": null
+    "photo": null,
+    "blurb": "Outdoor collection of old Las Vegas neon signs"
    }
   ],
   "inset": {
@@ -5656,7 +5674,7 @@
     "name": "Church of Our Lady",
     "day": 2,
     "geo": "Church of Our Lady, Bruges",
-    "photo": null
+    "photo": "photos/bruges.jpg"
    },
    {
     "name": "Begijnhof",

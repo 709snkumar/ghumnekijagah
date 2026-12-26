@@ -24,7 +24,8 @@ channel id `6b08606e8541f09ecbb21957`). 8 posts per day, every 3 hours, Asia/Kol
 5. `git add -A && git commit -m "Posters <date>" && git -c push.negotiate=true push origin travel-posters`
 6. Check each `url` in posts.json returns HTTP 200 (curl -sI). Then for each post call Buffer `create_post`:
    channelId above, schedulingType `automatic`, mode `customScheduled`, dueAt = `slot`,
-   text = `text`, assets = [{image:{url, metadata:{altText: alt}}}], metadata.facebook.type = `post`.
+   text = `text`, assets = [{image:{id, metadata:{altText: alt}}}] (first `upload_asset` with the raw `url` to get the asset id),
+   metadata.facebook.type = `post`.
    Before creating, `list_posts` (status scheduled) for that channel and skip slots that already have a post,
    so a re-run never double-posts. Never schedule a slot that is already in the past.
 
@@ -34,6 +35,8 @@ channel id `6b08606e8541f09ecbb21957`). 8 posts per day, every 3 hours, Asia/Kol
   {"name", "geo", "photo", "blurb"}], "tips": [4 x "<b>Label:</b> text"]}`. Geocode + check each item and LOOK at
   each photo, same rules as stops. Pick places roughly 20-200 km away that are real day trips. km is computed.
 - Also backfill 2 existing destinations per day (blurbs and/or nearby), so more of the library can use these layouts.
+
+- Wikipedia/Wikimedia often answers 429 to this IP: retry each title with ~20 s waits (fetch_photo prints FAIL on 429).
 
 ## Adding a destination (library.json entry)
 Regions: USA, UK, Europe, Japan (rich-country travel only). Pick famous, well-photographed places not yet in

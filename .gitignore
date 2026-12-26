@@ -5,3 +5,4 @@ tm/maps/
 tm/*.html
 tm/_*.png
 __pycache__/
+.cap*.txt

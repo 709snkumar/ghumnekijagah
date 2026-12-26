@@ -3652,61 +3652,71 @@
     "name": "Jackson Square",
     "day": 1,
     "geo": "Jackson Square, New Orleans",
-    "photo": "photos/jackson-square-new-orleans.jpg"
+    "photo": "photos/jackson-square-new-orleans.jpg",
+    "blurb": "Historic square in the French Quarter with street artists"
    },
    {
     "name": "St. Louis Cathedral",
     "day": 1,
     "geo": "St. Louis Cathedral, New Orleans",
-    "photo": "photos/st-louis-cathedral-new-orleans.jpg"
+    "photo": "photos/st-louis-cathedral-new-orleans.jpg",
+    "blurb": "One of the oldest cathedrals in the USA, facing Jackson Square"
    },
    {
     "name": "Café du Monde",
     "day": 1,
     "geo": "Cafe du Monde, New Orleans",
-    "photo": "photos/caf-du-monde.jpg"
+    "photo": "photos/caf-du-monde.jpg",
+    "blurb": "Classic coffee stand famous for beignets and café au lait"
    },
    {
     "name": "French Market",
     "day": 1,
     "geo": "French Market, New Orleans",
-    "photo": null
+    "photo": null,
+    "blurb": "Riverside market stalls dating back to the 18th century"
    },
    {
     "name": "National WWII Museum",
     "day": 2,
     "geo": "The National WWII Museum, New Orleans",
-    "photo": null
+    "photo": null,
+    "blurb": "Large museum on the American experience of World War II"
    },
    {
     "name": "Bourbon Street",
     "day": 2,
     "geo": "Bourbon Street, New Orleans",
-    "photo": "photos/bourbon-street.jpg"
+    "photo": "photos/bourbon-street.jpg",
+    "blurb": "Lively French Quarter street of bars and music"
    },
    {
     "name": "Frenchmen Street",
     "day": 2,
     "geo": "Frenchmen Street, New Orleans",
-    "photo": null
+    "photo": null,
+    "blurb": "Locals' favourite strip of live jazz clubs"
    },
    {
     "name": "Lafayette Cemetery No. 1",
     "day": 3,
     "geo": "Lafayette Cemetery No. 1, New Orleans",
-    "photo": "photos/lafayette-cemetery-no-1.jpg"
+    "photo": "photos/lafayette-cemetery-no-1.jpg",
+    "blurb": "Garden District cemetery of above-ground tombs, from 1833"
    },
    {
     "name": "Audubon Park",
     "day": 3,
     "geo": "Audubon Park, New Orleans",
-    "photo": null
+    "photo": null,
+    "blurb": "Uptown park with oak trees, lagoons and the Audubon Zoo"
    },
    {
     "name": "City Park",
     "day": 4,
     "geo": "City Park, New Orleans",
-    "photo": null
+    "photo": null,
+    "blurb": "Huge park with old live oaks and the art museum"
    }
   ],
   "tags_all": "#NewOrleans #NOLA #FrenchQuarter #Louisiana #USATravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
@@ -4514,43 +4524,50 @@
     "name": "Kanazawa Castle",
     "day": 1,
     "geo": "Kanazawa Castle",
-    "photo": "photos/kanazawa-castle.jpg"
+    "photo": "photos/kanazawa-castle.jpg",
+    "blurb": "Former seat of the Maeda clan, with rebuilt turrets and gates"
    },
    {
     "name": "Kenroku-en",
     "day": 1,
     "geo": "Kenroku-en",
-    "photo": "photos/kenroku-en.jpg"
+    "photo": "photos/kenroku-en.jpg",
+    "blurb": "One of Japan's three great gardens, beside the castle"
    },
    {
     "name": "21st Century Museum",
     "day": 1,
     "geo": "21st Century Museum of Contemporary Art, Kanazawa",
-    "photo": "photos/21st-century-museum-of-contemporary-art-kanazawa.jpg"
+    "photo": "photos/21st-century-museum-of-contemporary-art-kanazawa.jpg",
+    "blurb": "Round glass art museum opened in 2004"
    },
    {
     "name": "Higashi Chaya",
     "day": 2,
     "geo": "Higashi Chaya District",
-    "photo": null
+    "photo": null,
+    "blurb": "Old teahouse district of wooden machiya and gold-leaf shops"
    },
    {
     "name": "Oyama Shrine",
     "day": 3,
     "geo": "Oyama Shrine, Kanazawa",
-    "photo": null
+    "photo": null,
+    "blurb": "Shrine with a striking stained-glass gate tower"
    },
    {
     "name": "Nagamachi",
     "day": 3,
     "geo": "Nagamachi, Kanazawa",
-    "photo": null
+    "photo": null,
+    "blurb": "Former samurai quarter of earthen walls and canals"
    },
    {
     "name": "Myoryu-ji",
     "day": 3,
     "geo": "Myoryuji, Kanazawa",
-    "photo": null
+    "photo": null,
+    "blurb": "The \"Ninja Temple\", full of hidden stairs and traps"
    }
   ],
   "tags_all": "#Kanazawa #Japan #Kenrokuen #Ishikawa #JapanTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
@@ -12733,5 +12750,324 @@
    }
   ],
   "tags_all": "#MtFuji #Fujisan #Kawaguchiko #Japan #JapanTravel #VisitJapan #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "stlouis",
+  "region": "USA",
+  "kind": "city",
+  "theme": "classic",
+  "flag": "🇺🇸",
+  "title": [
+   "St. Louis In",
+   "2 Days"
+  ],
+  "ribbon": "Tourist Map · Gateway to the West",
+  "hero": "photos/gateway-arch.jpg",
+  "days": [
+   {
+    "t": "Arch & Downtown",
+    "s": "Gateway Arch · Old Courthouse · City Museum · Union Station · Brewery"
+   },
+   {
+    "t": "Forest Park & Gardens",
+    "s": "Forest Park · Art Museum · Zoo · Cathedral Basilica · Botanical Garden"
+   }
+  ],
+  "tips": [
+   "<b>Gateway Arch:</b> book the tram to the top ahead on busy days",
+   "<b>Forest Park:</b> the zoo and art museum sit close together in the park",
+   "<b>City Museum:</b> wear comfy clothes, it is built for climbing",
+   "<b>Getting around:</b> the MetroLink train links downtown and Forest Park"
+  ],
+  "caption": "St. Louis in 2 days 🇺🇸 Tourist map of the Gateway to the West\n\nDay 1 – Arch & Downtown: the Gateway Arch, the Old Courthouse, City Museum, St. Louis Union Station and the Anheuser-Busch Brewery\nDay 2 – Forest Park & Gardens: Forest Park, the Saint Louis Art Museum, the Saint Louis Zoo, the Cathedral Basilica and the Missouri Botanical Garden\n\nDid you know? The Gateway Arch, completed in 1965, is 630 feet (192 m) tall. Forest Park hosted the 1904 World's Fair, and the art museum's main building was built for it.\n\nTip: Ride to the top of the Arch early, then spend the afternoon in Forest Park.\n\nSave this map for your USA trip and tag who you'd go with 🏙️",
+  "tags": "#StLouis #Missouri #USATravel #GatewayArch #ExploreStLouis #CityBreak",
+  "stops": [
+   {
+    "name": "Gateway Arch",
+    "day": 1,
+    "geo": "Gateway Arch",
+    "photo": "photos/gateway-arch.jpg",
+    "blurb": "Stainless-steel arch on the Mississippi, completed in 1965"
+   },
+   {
+    "name": "Old Courthouse",
+    "day": 1,
+    "geo": "Old Courthouse, St. Louis",
+    "photo": "photos/old-courthouse-st-louis.jpg",
+    "blurb": "Domed courthouse where the Dred Scott case was first heard"
+   },
+   {
+    "name": "City Museum",
+    "day": 1,
+    "geo": "City Museum, St. Louis",
+    "photo": null,
+    "blurb": "Playful museum of tunnels, slides and climbing in an old shoe factory"
+   },
+   {
+    "name": "Union Station",
+    "day": 1,
+    "geo": "Union Station, St. Louis",
+    "photo": "photos/st-louis-union-station.jpg",
+    "blurb": "Grand 1894 railway station with a restored Grand Hall"
+   },
+   {
+    "name": "Anheuser-Busch Brewery",
+    "day": 1,
+    "geo": "Anheuser-Busch Brewery, St. Louis",
+    "photo": "photos/anheuser-busch-brewery.jpg",
+    "blurb": "Historic brick brewery complex in the Soulard area"
+   },
+   {
+    "name": "Forest Park",
+    "day": 2,
+    "geo": "Forest Park, St. Louis",
+    "photo": "photos/forest-park-st-louis.jpg",
+    "blurb": "Huge city park that hosted the 1904 World's Fair"
+   },
+   {
+    "name": "Saint Louis Art Museum",
+    "day": 2,
+    "geo": "Saint Louis Art Museum",
+    "photo": "photos/saint-louis-art-museum.jpg",
+    "blurb": "Art museum in a building made for the 1904 World's Fair"
+   },
+   {
+    "name": "Saint Louis Zoo",
+    "day": 2,
+    "geo": "Saint Louis Zoo",
+    "photo": null,
+    "blurb": "Large zoo in Forest Park"
+   },
+   {
+    "name": "Cathedral Basilica",
+    "day": 2,
+    "geo": "Cathedral Basilica of Saint Louis",
+    "photo": "photos/cathedral-basilica-of-saint-louis.jpg",
+    "blurb": "Cathedral famous for its vast interior mosaics"
+   },
+   {
+    "name": "Botanical Garden",
+    "day": 2,
+    "geo": "Missouri Botanical Garden",
+    "photo": null,
+    "blurb": "Garden founded in 1859, one of the oldest in the USA"
+   }
+  ],
+  "tags_all": "#StLouis #Missouri #USATravel #GatewayArch #ExploreStLouis #CityBreak #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "tallinn",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "royal",
+  "flag": "🇪🇪",
+  "title": [
+   "Tallinn In",
+   "2 Days"
+  ],
+  "ribbon": "Tourist Map · Medieval Old Town by the Baltic",
+  "hero": "photos/tallinn-old-town.jpg",
+  "days": [
+   {
+    "t": "Lower Town & Toompea",
+    "s": "Town Hall · St. Olaf's · Viru Gate · Toompea · Nevsky Cathedral · Dome Church · Kiek in de Kök"
+   },
+   {
+    "t": "Kadriorg & the Seafront",
+    "s": "Kadriorg Palace · Kumu · Seaplane Harbour"
+   }
+  ],
+  "tips": [
+   "<b>Toompea:</b> the viewing platforms give the classic Old Town rooftop view",
+   "<b>Shoes:</b> the Old Town streets are steep cobblestones",
+   "<b>Kadriorg:</b> an easy tram ride east of the Old Town",
+   "<b>Day trip:</b> ferries cross to Helsinki in a few hours"
+  ],
+  "caption": "Tallinn in 2 days 🇪🇪 Tourist map of Estonia's medieval capital\n\nDay 1 – Lower Town & Toompea: Town Hall Square, St. Olaf's Church, the Viru Gate, Toompea Castle, Alexander Nevsky Cathedral, St. Mary's Cathedral and Kiek in de Kök\nDay 2 – Kadriorg & the Seafront: Kadriorg Palace, the Kumu Art Museum and the Seaplane Harbour\n\nDid you know? Tallinn's Old Town has been a UNESCO World Heritage Site since 1997. Kadriorg Palace was commissioned by Peter the Great in 1718.\n\nTip: Climb up to Toompea for the views, then wander down through the Lower Town.\n\nSave this map for your Europe trip and tag who you'd go with 🏰",
+  "tags": "#Tallinn #Estonia #VisitEstonia #EuropeTravel #OldTown #BalticTravel",
+  "stops": [
+   {
+    "name": "Town Hall Square",
+    "day": 1,
+    "geo": "Tallinn Town Hall",
+    "photo": "photos/tallinn-town-hall.jpg",
+    "blurb": "Medieval square below one of Europe's oldest surviving town halls"
+   },
+   {
+    "name": "St. Olaf's Church",
+    "day": 1,
+    "geo": "St. Olaf's Church, Tallinn",
+    "photo": "photos/st-olaf-s-church-tallinn.jpg",
+    "blurb": "Gothic church with a tall spire and tower viewpoint"
+   },
+   {
+    "name": "Viru Gate",
+    "day": 1,
+    "geo": "Viru Gate, Tallinn",
+    "photo": null,
+    "blurb": "Twin medieval towers at the entrance to the Old Town"
+   },
+   {
+    "name": "Toompea Castle",
+    "day": 1,
+    "geo": "Toompea Castle",
+    "photo": "photos/toompea-castle.jpg",
+    "blurb": "Hilltop castle, today home of Estonia's parliament"
+   },
+   {
+    "name": "Alexander Nevsky Cathedral",
+    "day": 1,
+    "geo": "Alexander Nevsky Cathedral, Tallinn",
+    "photo": "photos/alexander-nevsky-cathedral-tallinn.jpg",
+    "blurb": "Onion-domed Orthodox cathedral completed in 1900"
+   },
+   {
+    "name": "St. Mary's Cathedral",
+    "day": 1,
+    "geo": "St. Mary's Cathedral, Tallinn",
+    "photo": null,
+    "blurb": "The Dome Church, one of the oldest churches in Tallinn"
+   },
+   {
+    "name": "Kiek in de Kök",
+    "day": 1,
+    "geo": "Kiek in de Kök",
+    "photo": "photos/kiek-in-de-k-k.jpg",
+    "blurb": "Medieval cannon tower with tunnels beneath the bastions"
+   },
+   {
+    "name": "Kadriorg Palace",
+    "day": 2,
+    "geo": "Kadriorg Palace",
+    "photo": "photos/kadriorg-palace.jpg",
+    "blurb": "Baroque palace Peter the Great built for Catherine I, from 1718"
+   },
+   {
+    "name": "Kumu Art Museum",
+    "day": 2,
+    "geo": "Kumu Art Museum, Tallinn",
+    "photo": "photos/kumu-museum.jpg",
+    "blurb": "Main building of the Art Museum of Estonia, opened in 2006"
+   },
+   {
+    "name": "Seaplane Harbour",
+    "day": 2,
+    "geo": "Seaplane Harbour, Tallinn",
+    "photo": "photos/seaplane-harbour.jpg",
+    "blurb": "Maritime museum in historic seaplane hangars"
+   }
+  ],
+  "tags_all": "#Tallinn #Estonia #VisitEstonia #EuropeTravel #OldTown #BalticTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "manchester",
+  "region": "UK",
+  "kind": "city",
+  "theme": "forest",
+  "flag": "🇬🇧",
+  "title": [
+   "Manchester In",
+   "2 Days"
+  ],
+  "ribbon": "Tourist Map · Libraries, Museums & Football",
+  "hero": "photos/manchester.jpg",
+  "days": [
+   {
+    "t": "City Centre",
+    "s": "Town Hall · Central Library · John Rylands · Cathedral · Northern Quarter · Art Gallery"
+   },
+   {
+    "t": "Castlefield & Quays",
+    "s": "Castlefield · Science and Industry Museum · Manchester Museum · Old Trafford · IWM North"
+   }
+  ],
+  "tips": [
+   "<b>Free entry:</b> many of the city's big museums are free to visit",
+   "<b>Old Trafford:</b> book stadium tours ahead, especially on match weeks",
+   "<b>Trams:</b> the Metrolink runs out to Old Trafford and Salford Quays",
+   "<b>Weather:</b> pack a light rain jacket, whatever the season"
+  ],
+  "caption": "Manchester in 2 days 🇬🇧 Tourist map of England's northern powerhouse\n\nDay 1 – City Centre: Manchester Town Hall, Central Library, the John Rylands Library, Manchester Cathedral, the Northern Quarter and Manchester Art Gallery\nDay 2 – Castlefield & Quays: Castlefield, the Science and Industry Museum, Manchester Museum, Old Trafford and IWM North\n\nDid you know? The Science and Industry Museum includes Liverpool Road station, opened in 1830 on the Liverpool and Manchester Railway. The John Rylands Library opened in 1900.\n\nTip: Spend your first day on foot in the compact centre, then take the tram to the Quays.\n\nSave this map for your UK trip and tag who you'd go with ⚽",
+  "tags": "#Manchester #England #UKTravel #VisitManchester #CityBreak #VisitBritain",
+  "stops": [
+   {
+    "name": "Manchester Town Hall",
+    "day": 1,
+    "geo": "Manchester Town Hall",
+    "photo": "photos/manchester-town-hall.jpg",
+    "blurb": "Victorian Gothic town hall by Alfred Waterhouse, completed 1877"
+   },
+   {
+    "name": "Central Library",
+    "day": 1,
+    "geo": "Manchester Central Library",
+    "photo": null,
+    "blurb": "Round domed library on St Peter's Square, opened in 1934"
+   },
+   {
+    "name": "John Rylands Library",
+    "day": 1,
+    "geo": "John Rylands Library",
+    "photo": "photos/john-rylands-library.jpg",
+    "blurb": "Neo-Gothic library with a cathedral-like reading room, from 1900"
+   },
+   {
+    "name": "Manchester Cathedral",
+    "day": 1,
+    "geo": "Manchester Cathedral",
+    "photo": "photos/manchester-cathedral.jpg",
+    "blurb": "Medieval cathedral in the old heart of the city"
+   },
+   {
+    "name": "Northern Quarter",
+    "day": 1,
+    "geo": "Northern Quarter, Manchester",
+    "photo": "photos/northern-quarter-manchester.jpg",
+    "blurb": "Creative district of street art, cafés and record shops"
+   },
+   {
+    "name": "Manchester Art Gallery",
+    "day": 1,
+    "geo": "Manchester Art Gallery",
+    "photo": "photos/manchester-art-gallery.jpg",
+    "blurb": "Public gallery known for its Pre-Raphaelite paintings"
+   },
+   {
+    "name": "Castlefield",
+    "day": 2,
+    "geo": "Castlefield, Manchester",
+    "photo": null,
+    "blurb": "Canals, viaducts and the site of a Roman fort"
+   },
+   {
+    "name": "Science and Industry Museum",
+    "day": 2,
+    "geo": "Science and Industry Museum, Manchester",
+    "photo": null,
+    "blurb": "Museum at Liverpool Road, a railway station opened in 1830"
+   },
+   {
+    "name": "Manchester Museum",
+    "day": 2,
+    "geo": "Manchester Museum",
+    "photo": "photos/manchester-museum.jpg",
+    "blurb": "University museum of natural history and archaeology"
+   },
+   {
+    "name": "Old Trafford",
+    "day": 2,
+    "geo": "Old Trafford",
+    "photo": "photos/old-trafford.jpg",
+    "blurb": "Manchester United's stadium since 1910"
+   },
+   {
+    "name": "IWM North",
+    "day": 2,
+    "geo": "Imperial War Museum North",
+    "photo": null,
+    "blurb": "War museum in a striking building at Salford Quays"
+   }
+  ],
+  "tags_all": "#Manchester #England #UKTravel #VisitManchester #CityBreak #VisitBritain #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  }
 ]

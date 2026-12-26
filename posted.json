@@ -1599,5 +1599,61 @@
   "id": "kamakura",
   "theme": "sakura",
   "style": "map"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "2026-12-27T00:00:00+05:30",
+  "id": "manchester",
+  "theme": "forest",
+  "style": "map"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "2026-12-27T03:00:00+05:30",
+  "id": "stlouis",
+  "theme": "classic",
+  "style": "places"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "2026-12-27T06:00:00+05:30",
+  "id": "tallinn",
+  "theme": "royal",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "2026-12-27T09:00:00+05:30",
+  "id": "nagoya",
+  "theme": "sunset",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "2026-12-27T12:00:00+05:30",
+  "id": "hamburg",
+  "theme": "royal",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "2026-12-27T15:00:00+05:30",
+  "id": "neworleans",
+  "theme": "ocean",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "2026-12-27T18:00:00+05:30",
+  "id": "lyon",
+  "theme": "forest",
+  "style": "places"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "2026-12-27T21:00:00+05:30",
+  "id": "york",
+  "theme": "sunset",
+  "style": "map"
  }
 ]

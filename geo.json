@@ -2159,7 +2159,6 @@
 18.0542148,
 "Stockholms stadshus, 1, Hantverkargatan, Kungsholmen, Kungsholmens sta"
 ],
-"Roman Baths, Abbey Church Yard, Bath, England": null,
 "Roman Baths, Bath (UK)": [
 51.38112,
 -2.35966,
@@ -2465,7 +2464,6 @@
 3.2247854,
 "Belfort, Hallen, Steenstraatkwartier, Brugge-Centrum, Brugge, West-Vla"
 ],
-"Jeruzalemkerk, Brugge": null,
 "Torre dos Clérigos, Porto": [
 41.1456547,
 -8.6146275,
@@ -2636,7 +2634,6 @@
 -8.608065,
 "Mosteiro da Serra do Pilar, Largo de Aviz, Santa Marinha, Vila Nova de"
 ],
-"St Mary the Virgin, High Street, Oxford": null,
 "Española Way, Miami Beach": [
 25.7868602,
 -80.1329696,
@@ -2727,7 +2724,6 @@
 10.9607635,
 "Schloss Linderhof, 232/E4, Ettaler Forst, Landkreis Garmisch-Partenkir"
 ],
-"Herrenchiemsee Palace": null,
 "Arakurayama Sengen Park": [
 35.5004871,
 138.80082,
@@ -2738,7 +2734,6 @@
 19.9360223,
 "Zamek Królewski na Wawelu, Dziedziniec Arkadowy, Stare Miasto, Kraków,"
 ],
-"Main Market Square, Kraków": null,
 "St. Mary's Basilica, Kraków": [
 50.0616547,
 19.9394485,
@@ -2839,7 +2834,6 @@
 7.2374765,
 "Promenade des Anglais, Fabron, Nice, Alpes-Maritimes, Provence-Alpes-C"
 ],
-"Castle Hill, Nice": null,
 "Cours Saleya, Nice": [
 43.6956096,
 7.2751036,
@@ -2855,9 +2849,6 @@
 7.2759743,
 "Musée Matisse, 164, Avenue des Arènes de Cimiez, Valrose, Cimiez, Nice"
 ],
-"Marc Chagall National Museum": null,
-"Nice Cathedral": null,
-"Russian Orthodox Cathedral, Nice": null,
 "Port Lympia, Nice": [
 43.6941576,
 7.2845515,
@@ -2953,7 +2944,6 @@
 20.9880739,
 "Tarnów, województwo małopolskie, Polska"
 ],
-"Niedzica Castle": null,
 "Chocholów": [
 49.3717987,
 19.8163026,
@@ -2984,7 +2974,6 @@
 0.4065503,
 "Newmarket, West Suffolk, Suffolk, England, United Kingdom"
 ],
-"Imperial War Museum Duxford": null,
 "Lavenham": [
 52.1100356,
 0.7978942,
@@ -3375,7 +3364,6 @@
 -0.3752809,
 "Plaça de la Mare de Déu, Ciutat Vella, València, Comarca de València, "
 ],
-"L'Oceanogràfic, Valencia": null,
 "Platja de la Malvarrosa": [
 39.4793904,
 -0.3237202,
@@ -3406,8 +3394,6 @@
 -86.7842374,
 "Tennessee State Capitol, 600, Nashville, Davidson County, Middle Tenne"
 ],
-"Parthenon, Centennial Park, Nashville": null,
-"Grand Ole Opry House": null,
 "Bridgestone Arena": [
 36.1589806,
 -86.7783819,
@@ -3453,8 +3439,6 @@
 129.8785403,
 "めがね橋 (賑橋), 袋橋, 東古川町, 長崎市, 長崎県, 850-8685, 日本"
 ],
-"Nagasaki Shinchi Chinatown": null,
-"Mount Inasa, Nagasaki": null,
 "Sofukuji, Nagasaki": [
 32.7412516,
 129.8825023,
@@ -3495,7 +3479,6 @@
 129.8801025,
 "眼鏡橋, 魚の町, 長崎市, 長崎県, 850-8685, 日本"
 ],
-"Lower Broadway, Nashville": null,
 "Broadway, Nashville": [
 36.161,
 -86.7768,
@@ -3546,7 +3529,6 @@
 18.1115678,
 "Dubrovnik Cable Car, Maestra Đela Jusića, Gradski kotar Ploče iza Grad"
 ],
-"Old Port, Dubrovnik": null,
 "Banje Beach": [
 42.6416106,
 18.1163775,
@@ -3662,13 +3644,11 @@
 130.4056216,
 "中洲, 博多区, 福岡市, 福岡県, 810-0801, 日本"
 ],
-"Tochoji": null,
 "Dazaifu Tenmangu": [
 33.5194494,
 130.5344619,
 "Dazaifu Tenmangu Information Center, 太宰府天満宮参道, 宰府二丁目, 白川, 太宰府市, 福岡県, 8"
 ],
-"Shofukuji, Fukuoka": null,
 "Hakata Station": [
 33.5900413,
 130.4199026,
@@ -3679,7 +3659,6 @@
 17.9408418,
 "Franjevački samostan, 1, Obala I. Kuljevana, Lopud, Grad Dubrovnik, Du"
 ],
-"Gradska luka, Dubrovnik": null,
 "La Villita, San Antonio": [
 29.4216783,
 -98.488836,
@@ -3695,7 +3674,6 @@
 130.4142019,
 "聖福寺, 博多停車場線, 博多駅前二丁目, 冷泉町, 博多区, 福岡市, 福岡県, 812-0025, 日本"
 ],
-"Mala Braća, Dubrovnik": null,
 "San Antonio River Walk, Downtown": [
 29.4237,
 -98.4884,
@@ -3776,7 +3754,6 @@
 4.4789547,
 "Sint-Romboutskathedraal, Nieuwwerk, Mechelen Centrum, Mechelen, Antwer"
 ],
-"Butte du Lion, Waterloo": null,
 "Collégiale Notre-Dame de Dinant": [
 50.2611,
 4.9124059,
@@ -3917,7 +3894,6 @@
 -81.0965569,
 "Forsyth Park, Savannah Historic District, Savannah, Chatham County, Ge"
 ],
-"Cathedral Basilica of St. John the Baptist, Savannah": null,
 "Chippewa Square, Savannah": [
 32.0758391,
 -81.0931361,
@@ -4063,8 +4039,6 @@
 8.3112262,
 "Bourbaki Panorama, Löwenplatz, Hochwacht, Altstadt, Luzern, 6004, Schw"
 ],
-"Higashiyama Walking Course, Takayama": null,
-"Shoren-ji, Takayama": null,
 "Takayama Station": [
 36.141126,
 137.2512848,
@@ -4625,8 +4599,6 @@
 23.7259471,
 "Πλατεία Μοναστηρακίου, Monastiràki, Πλάκα, 1η Κοινότητα Αθηνών, Αθήνα,"
 ],
-"Mount Lycabettus": null,
-"Temple of Poseidon, Sounion": null,
 "Corinth Canal": [
 37.9341193,
 22.9846912,
@@ -7121,5 +7093,235 @@
 59.4517197,
 24.7384401,
 "Lennusadam, 6, Vesilennuki, Krulli kvartal, Kalamaja, Põhja-Tallinna l"
+],
+"Goldenes Dachl, Innsbruck": [
+47.2685675,
+11.3932752,
+"Goldenes Dachl, Herzog-Friedrich-Straße, Altstadt, Innenstadt, Innsbru"
+],
+"Stadtturm, Innsbruck": [
+47.2682283,
+11.3934472,
+"Stadtturm, 21, Herzog-Friedrich-Straße, Altstadt, Innenstadt, Innsbruc"
+],
+"Hofburg, Innsbruck": [
+47.2691806,
+11.3947088,
+"Hofburg, 1, Rennweg, Innenstadt, Innsbruck, Tirol, 6020, Österreich"
+],
+"Hofkirche, Innsbruck": [
+47.2682057,
+11.3952622,
+"Hofkirche (Schwarzmanderkirche), Franziskanerplatz, Innenstadt, Innsbr"
+],
+"Annasäule, Innsbruck": [
+47.2656731,
+11.3941984,
+"Annasäule, Maria-Theresien-Straße, Innenstadt, Innsbruck, Tirol, 6020,"
+],
+"Hungerburgbahn, Innsbruck": [
+47.2747346,
+11.3968345,
+"Hungerburgbahn, Tschurtschenthalerstraße, Saggen, Innsbruck, Tirol, 60"
+],
+"Alpenzoo, Innsbruck": [
+47.2817268,
+11.3975706,
+"Alpenzoo, 37, Weiherburggasse, Hötting, Innsbruck, Tirol, 6020, Österr"
+],
+"Bergisel Sprungschanze, Innsbruck": [
+47.2471876,
+11.3997701,
+"Bergisel-Sprungschanze, Bergiseltunnel, Wilten, Innsbruck, Tirol, 6020"
+],
+"Schloss Ambras, Innsbruck": [
+47.2566433,
+11.4351989,
+"Schloss Ambras, Schloßstraße, Amras, Innsbruck, Tirol, 6020, Österreic"
+],
+"Basilika Wilten, Innsbruck": [
+47.2540877,
+11.3983153,
+"Basilika Wilten, Leopoldstraße, Wilten, Innsbruck, Tirol, 6020, Österr"
+],
+"Achensee": [
+47.4629762,
+11.7090897,
+"Achensee, Pertisau, Eben am Achensee, Bezirk Schwaz, Tirol, Österreich"
+],
+"Rattenberg, Tirol": [
+47.4398841,
+11.8941106,
+"Rattenberg, Bezirk Kufstein, Tirol, 6240, Österreich"
+],
+"Kitzbühel": [
+47.4463585,
+12.3911473,
+"Kitzbühel, Bezirk Kitzbühel, Tirol, Österreich"
+],
+"Schloss Neuschwanstein": [
+47.5575522,
+10.7496959,
+"Schloss Neuschwanstein, Neuschwansteinstraße, Hohenschwangau, Schwanga"
+],
+"Krimmler Wasserfälle": [
+47.2083756,
+12.1702241,
+"Krimmler Wasserfälle, Wasserfallweg, Krimml, Bezirk Zell am See, Salzb"
+],
+"Stubaier Gletscher": [
+46.9918843,
+11.1172229,
+"Stubaier Gletscher, Neustift im Stubaital, Bezirk Innsbruck-Land, Tiro"
+],
+"Swarovski Kristallwelten, Wattens": [
+47.2947079,
+11.6011599,
+"Swarovski Kristallwelten, 1, Kristallweltenstraße, Wattens, Bezirk Inn"
+],
+"Sengan-en, Kagoshima": [
+31.6166224,
+130.5766252,
+"仙巌園, 上本町磯線, 吉野町, 吉野, 鹿児島市, 鹿児島県, 892-8677, 日本"
+],
+"Shoko Shuseikan, Kagoshima": [
+31.6173467,
+130.5763195,
+"尚古集成館本館, 1, 吉野町, 吉野, 鹿児島市, 鹿児島県, 892-0871, 日本"
+],
+"Kagoshima City Aquarium": [
+31.5960239,
+130.5647697,
+"かごしま水族館, 鹿児島港臨港道路, 小川町, 中央, 鹿児島市, 鹿児島県, 892-8677, 日本"
+],
+"Terukuni Shrine, Kagoshima": [
+31.594481,
+130.5505934,
+"照国神社, 国道225号, 山下町, 中央, 鹿児島市, 鹿児島県, 892-8677, 日本"
+],
+"Reimeikan, Kagoshima": [
+31.5986273,
+130.5545189,
+"鹿児島県歴史資料センター黎明館, 2, 城山町, 中央, 鹿児島市, 鹿児島県, 892-0853, 日本"
+],
+"Tenmonkan, Kagoshima": [
+31.5902868,
+130.5546068,
+"天文館, 鹿児島中央停車場線, 千日町, 中央, 鹿児島市, 鹿児島県, 892-8677, 日本"
+],
+"Saigo Takamori Statue, Kagoshima": [
+31.5950116,
+130.5537347,
+"西郷隆盛銅像前, 国道10号, 山下町, 中央, 鹿児島市, 鹿児島県, 892-8677, 日本"
+],
+"Kagoshima-Chuo Station": [
+31.5846568,
+130.5434963,
+"鹿児島中央駅バスターミナル, ナポリ通り, 中央町, 中央, 鹿児島市, 鹿児島県, 892-8677, 日本"
+],
+"Kirishima Jingu": [
+31.8186831,
+130.8365808,
+"霧島神宮, 犬飼霧島神宮停車場線, 霧島大窪, 霧島市, 鹿児島県, 899-4394, 日本"
+],
+"Ibusuki": [
+31.2527953,
+130.6333097,
+"指宿市, 鹿児島県, 日本"
+],
+"Lake Ikeda, Kagoshima": [
+31.2348718,
+130.5637577,
+"池田湖, 指宿市, 鹿児島県, 日本"
+],
+"Kumamoto Castle": [
+32.8052691,
+130.7054642,
+"熊本城, 中央区, 熊本市, 熊本県, 860-0002, 日本"
+],
+"Izumi, Kagoshima": [
+32.0903005,
+130.3531204,
+"出水市, 鹿児島県, 日本"
+],
+"城山展望台, 鹿児島市": [
+31.5962647,
+130.5500869,
+"城山展望台, 城山公園トンネル, 城山町, 中央, 鹿児島市, 鹿児島県, 892-8677, 日本"
+],
+"湯之平展望所": [
+31.5914885,
+130.6299765,
+"湯之平展望所, 国道224号, 桜島横山町, 鹿児島市, 鹿児島県, 892-8677, 日本"
+],
+"桜島ビジターセンター": [
+31.5908244,
+130.5941859,
+"桜島ビジターセンタ, 国道224号, 桜島横山町, 鹿児島市, 鹿児島県, 892-8677, 日本"
+],
+"えびの高原": [
+32.0422993,
+130.8159272,
+"えびの, えびの高原小田線, 栗下, えびの市, 宮崎県, 889-4306, 日本"
+],
+"知覧武家屋敷": [
+31.3796647,
+130.4481183,
+"知覧武家屋敷, 城山橋, 知覧町, 南九州市, 鹿児島県, 897-0392, 日本"
+],
+"開聞岳": [
+31.1799612,
+130.5284404,
+"開聞岳, 指宿市, 鹿児島県, 日本"
+],
+"Point State Park, Pittsburgh": [
+40.4415144,
+-80.0100858,
+"Point State Park, Downtown, Pittsburgh, Allegheny County, Pennsylvania"
+],
+"PPG Place, Pittsburgh": [
+40.4400104,
+-80.0037606,
+"One PPG Place, 1, Third Avenue, Firstside Historic District, Downtown,"
+],
+"Market Square, Pittsburgh": [
+40.4407333,
+-80.0025578,
+"Market Square, Fifth & Forbes, Downtown, Pittsburgh, Allegheny County,"
+],
+"Strip District, Pittsburgh": [
+40.453958,
+-79.9842195,
+"Strip District, Pittsburgh, Allegheny County, Pennsylvania, United Sta"
+],
+"Duquesne Incline, Pittsburgh": [
+40.439508,
+-80.0178665,
+"Duquesne Incline, West Carson Street, South Shore, Pittsburgh, Alleghe"
+],
+"Andy Warhol Museum, Pittsburgh": [
+40.4483725,
+-80.0025022,
+"The Andy Warhol Museum, 117, Sandusky Street, North Shore, Pittsburgh,"
+],
+"PNC Park, Pittsburgh": [
+40.4469258,
+-80.0056063,
+"PNC Park, North Shore Trail, North Shore, Pittsburgh, Allegheny County"
+],
+"Cathedral of Learning, Pittsburgh": [
+40.4442951,
+-79.953191,
+"Cathedral of Learning, 4200, Fifth Avenue, North Oakland, Pittsburgh, "
+],
+"Carnegie Museum of Natural History, Pittsburgh": [
+40.4430605,
+-79.9499422,
+"Carnegie Museum of Natural History, 4400, Forbes Avenue, North Oakland"
+],
+"Phipps Conservatory, Pittsburgh": [
+40.4388913,
+-79.9487114,
+"Phipps Conservatory, Panther Hollow Bike Lane, Squirrel Hill South, Pi"
 ]
 }

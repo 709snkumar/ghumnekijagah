@@ -1655,5 +1655,61 @@
   "id": "york",
   "theme": "sunset",
   "style": "map"
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "2026-12-29T00:00:00+05:30",
+  "id": "innsbruck",
+  "theme": "forest",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "2026-12-29T03:00:00+05:30",
+  "id": "kagoshima",
+  "theme": "sakura",
+  "style": "map"
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "2026-12-29T06:00:00+05:30",
+  "id": "pittsburgh",
+  "theme": "sunset",
+  "style": "places"
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "2026-12-29T09:00:00+05:30",
+  "id": "vienna",
+  "theme": "classic",
+  "style": "map"
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "2026-12-29T12:00:00+05:30",
+  "id": "austin",
+  "theme": "ocean",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "2026-12-29T15:00:00+05:30",
+  "id": "glasgow",
+  "theme": "royal",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "2026-12-29T18:00:00+05:30",
+  "id": "osaka",
+  "theme": "sakura",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "2026-12-29T21:00:00+05:30",
+  "id": "paris",
+  "theme": "sunset",
+  "style": "places"
  }
 ]

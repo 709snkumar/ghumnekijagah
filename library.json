@@ -5673,37 +5673,43 @@
     "name": "Markt",
     "day": 1,
     "geo": "Markt, Bruges",
-    "photo": "photos/markt-bruges.jpg"
+    "photo": "photos/markt-bruges.jpg",
+    "blurb": "Market square ringed by colourful gabled guild houses"
    },
    {
     "name": "Belfry of Bruges",
     "day": 1,
     "geo": "Belfort, Brugge",
-    "photo": "photos/belfry-of-bruges.jpg"
+    "photo": "photos/belfry-of-bruges.jpg",
+    "blurb": "Medieval bell tower with a carillon and city views"
    },
    {
     "name": "Basilica of the Holy Blood",
     "day": 1,
     "geo": "Basilica of the Holy Blood, Bruges",
-    "photo": "photos/basilica-of-the-holy-blood.jpg"
+    "photo": "photos/basilica-of-the-holy-blood.jpg",
+    "blurb": "Romanesque and Gothic chapel holding a revered relic"
    },
    {
     "name": "Church of Our Lady",
     "day": 2,
     "geo": "Church of Our Lady, Bruges",
-    "photo": "photos/bruges.jpg"
+    "photo": "photos/bruges.jpg",
+    "blurb": "Tall brick spire and Michelangelo's Madonna and Child"
    },
    {
     "name": "Begijnhof",
     "day": 2,
     "geo": "Begijnhof, Bruges",
-    "photo": null
+    "photo": null,
+    "blurb": "Peaceful whitewashed beguinage, UNESCO listed"
    },
    {
     "name": "Sint-Janshuis Windmill",
     "day": 2,
     "geo": "Sint-Janshuismolen, Bruges",
-    "photo": null
+    "photo": null,
+    "blurb": "Working 18th-century windmill on the old ramparts"
    }
   ],
   "tags_all": "#Bruges #Brugge #Belgium #VisitBruges #Europe #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
@@ -5744,43 +5750,50 @@
     "name": "Engaku-ji",
     "day": 1,
     "geo": "Engaku-ji",
-    "photo": "photos/engaku-ji.jpg"
+    "photo": "photos/engaku-ji.jpg",
+    "blurb": "Major Zen temple founded in 1282"
    },
    {
     "name": "Meigetsu-in",
     "day": 1,
     "geo": "Meigetsu-in",
-    "photo": "photos/meigetsu-in.jpg"
+    "photo": "photos/meigetsu-in.jpg",
+    "blurb": "Temple famed for hydrangeas and a round window"
    },
    {
     "name": "Kencho-ji",
     "day": 1,
     "geo": "Kencho-ji",
-    "photo": "photos/kench-ji.jpg"
+    "photo": "photos/kench-ji.jpg",
+    "blurb": "Kamakura's oldest Zen monastery, founded in 1253"
    },
    {
     "name": "Hachimangu Shrine",
     "day": 1,
     "geo": "Tsurugaoka Hachiman-gu",
-    "photo": null
+    "photo": null,
+    "blurb": "Tsurugaoka Hachimangu, the city's main shrine"
    },
    {
     "name": "Hokoku-ji",
     "day": 1,
     "geo": "Hokoku-ji, Kamakura",
-    "photo": "photos/h-koku-ji.jpg"
+    "photo": "photos/h-koku-ji.jpg",
+    "blurb": "Quiet Zen temple with a bamboo grove"
    },
    {
     "name": "Zeniarai Benten",
     "day": 2,
     "geo": "Zeniarai Benzaiten",
-    "photo": null
+    "photo": null,
+    "blurb": "Cave shrine where visitors wash their coins"
    },
    {
     "name": "Great Buddha (Kotoku-in)",
     "day": 2,
     "geo": "Kotoku-in",
-    "photo": "photos/k-toku-in.jpg"
+    "photo": "photos/k-toku-in.jpg",
+    "blurb": "Giant bronze Buddha cast in the 13th century"
    }
   ],
   "tags_all": "#Kamakura #Japan #GreatBuddha #Kanagawa #VisitJapan #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
@@ -13069,5 +13082,382 @@
    }
   ],
   "tags_all": "#Manchester #England #UKTravel #VisitManchester #CityBreak #VisitBritain #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "innsbruck",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "forest",
+  "flag": "🇦🇹",
+  "title": [
+   "Innsbruck In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Old Town, Alps & Imperial Palaces",
+  "hero": "photos/innsbruck.jpg",
+  "days": [
+   {
+    "t": "Old Town",
+    "s": "Golden Roof · City Tower · Hofburg · Court Church · St Anne's Column"
+   },
+   {
+    "t": "Nordkette & Alpine Zoo",
+    "s": "Hungerburg funicular · Alpine Zoo"
+   },
+   {
+    "t": "Bergisel & Ambras",
+    "s": "Wilten Basilica · Bergisel Ski Jump · Ambras Castle"
+   }
+  ],
+  "tips": [
+   "<b>Card:</b> the Innsbruck Card covers many sights and lifts",
+   "<b>View:</b> ride up the Nordkette for views over the city",
+   "<b>Walk:</b> the old town is compact and car-free",
+   "<b>Winter:</b> pack warm layers for the mountain stations"
+  ],
+  "caption": "Innsbruck in 3 days 🇦🇹 Tourist map of the Alpine capital of Tyrol\n\nDay 1 – Old Town: the Golden Roof, the City Tower, the Imperial Palace (Hofburg), the Court Church and St Anne's Column on Maria-Theresien-Strasse\nDay 2 – Nordkette & Alpine Zoo: take the Hungerburg funicular towards the Nordkette peaks, then visit the Alpine Zoo on the hillside\nDay 3 – Bergisel & Ambras: the Rococo Wilten Basilica, the Bergisel Ski Jump designed by Zaha Hadid, and Renaissance Ambras Castle\n\nDid you know? The Golden Roof was built around 1500 for Emperor Maximilian I and shines with gilded copper tiles. Innsbruck hosted the Winter Olympics twice, in 1964 and 1976.\n\nTip: Achensee, Rattenberg, Kitzbühel and even Neuschwanstein Castle make great day trips.\n\nSave this map for your Austria trip 💕",
+  "tags": "#Innsbruck #Austria #Tyrol #AustriaTravel #Alps",
+  "stops": [
+   {
+    "name": "Golden Roof",
+    "day": 1,
+    "geo": "Goldenes Dachl, Innsbruck",
+    "photo": "photos/goldenes-dachl.jpg",
+    "blurb": "Late-Gothic balcony roofed with gilded copper tiles"
+   },
+   {
+    "name": "City Tower",
+    "day": 1,
+    "geo": "Stadtturm, Innsbruck",
+    "photo": null,
+    "blurb": "Medieval tower with a viewing gallery over the old town"
+   },
+   {
+    "name": "Hofburg",
+    "day": 1,
+    "geo": "Hofburg, Innsbruck",
+    "photo": "photos/hofburg-innsbruck.jpg",
+    "blurb": "Habsburg imperial palace with grand state rooms"
+   },
+   {
+    "name": "Court Church",
+    "day": 1,
+    "geo": "Hofkirche, Innsbruck",
+    "photo": "photos/hofkirche-innsbruck.jpg",
+    "blurb": "Maximilian I's tomb ringed by larger-than-life bronze figures"
+   },
+   {
+    "name": "St Anne's Column",
+    "day": 1,
+    "geo": "Annasäule, Innsbruck",
+    "photo": null,
+    "blurb": "Baroque column on the main street, framed by the mountains"
+   },
+   {
+    "name": "Hungerburg Funicular",
+    "day": 2,
+    "geo": "Hungerburgbahn, Innsbruck",
+    "photo": null,
+    "blurb": "Funicular with Zaha Hadid stations, gateway to the Nordkette"
+   },
+   {
+    "name": "Alpine Zoo",
+    "day": 2,
+    "geo": "Alpenzoo, Innsbruck",
+    "photo": null,
+    "blurb": "Hillside zoo devoted to animals of the Alps"
+   },
+   {
+    "name": "Wilten Basilica",
+    "day": 3,
+    "geo": "Basilika Wilten, Innsbruck",
+    "photo": null,
+    "blurb": "Pastel Rococo basilica with a richly decorated interior"
+   },
+   {
+    "name": "Bergisel Ski Jump",
+    "day": 3,
+    "geo": "Bergisel Sprungschanze, Innsbruck",
+    "photo": "photos/bergisel-ski-jump.jpg",
+    "blurb": "Olympic ski jump by Zaha Hadid with a panoramic café"
+   },
+   {
+    "name": "Ambras Castle",
+    "day": 3,
+    "geo": "Schloss Ambras, Innsbruck",
+    "photo": "photos/ambras-castle.jpg",
+    "blurb": "Renaissance castle with a famed cabinet of curiosities"
+   }
+  ],
+  "nearby": {
+   "center": "Goldenes Dachl, Innsbruck",
+   "items": [
+    {
+     "name": "Achensee",
+     "geo": "Achensee",
+     "photo": "photos/achensee.jpg",
+     "blurb": "Tyrol's largest lake, ringed by mountains"
+    },
+    {
+     "name": "Rattenberg",
+     "geo": "Rattenberg, Tirol",
+     "photo": "photos/rattenberg.jpg",
+     "blurb": "Tiny medieval town known for glassmaking"
+    },
+    {
+     "name": "Kitzbühel",
+     "geo": "Kitzbühel",
+     "photo": "photos/kitzb-hel.jpg",
+     "blurb": "Famous ski town with a pretty walled centre"
+    },
+    {
+     "name": "Zugspitze",
+     "geo": "Zugspitze",
+     "photo": "photos/zugspitze.jpg",
+     "blurb": "Germany's highest peak, reached by cable car"
+    },
+    {
+     "name": "Neuschwanstein Castle",
+     "geo": "Schloss Neuschwanstein",
+     "photo": "photos/neuschwanstein-castle.jpg",
+     "blurb": "King Ludwig II's fairytale castle in Bavaria"
+    },
+    {
+     "name": "Krimml Waterfalls",
+     "geo": "Krimmler Wasserfälle",
+     "photo": "photos/krimml-waterfalls.jpg",
+     "blurb": "Tiered falls dropping about 380 m in total"
+    },
+    {
+     "name": "Linderhof Palace",
+     "geo": "Linderhof Palace",
+     "photo": "photos/linderhof-palace.jpg",
+     "blurb": "Ludwig II's smallest palace, with formal gardens"
+    }
+   ],
+   "tips": [
+    "<b>Train:</b> Rattenberg and Kitzbühel lie on the rail line east",
+    "<b>Car:</b> easiest for Achensee, Krimml and the Zugspitze",
+    "<b>Book ahead:</b> Neuschwanstein tours often sell out",
+    "<b>Check ahead:</b> some lifts and trails close between seasons"
+   ]
+  },
+  "tags_all": "#Innsbruck #Austria #Tyrol #AustriaTravel #Alps #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "kagoshima",
+  "region": "Japan",
+  "kind": "city",
+  "theme": "sakura",
+  "flag": "🇯🇵",
+  "title": [
+   "Kagoshima In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Sakurajima Volcano, Gardens & Samurai History",
+  "hero": "photos/sakurajima.jpg",
+  "days": [
+   {
+    "t": "Sengan-en Garden",
+    "s": "Sengan-en · Shoko Shuseikan Museum"
+   },
+   {
+    "t": "Sakurajima Volcano",
+    "s": "Aquarium · Ferry · Visitor Center · Yunohira Observatory"
+   },
+   {
+    "t": "Shiroyama & Downtown",
+    "s": "Shiroyama · Saigo Statue · Castle Ruins · Terukuni · Tenmonkan"
+   }
+  ],
+  "tips": [
+   "<b>Ferry:</b> boats to Sakurajima take about 15 minutes",
+   "<b>Ash:</b> carry a mask and umbrella on eruption days",
+   "<b>Eat:</b> try kurobuta black pork and Kagoshima ramen",
+   "<b>Bus:</b> loop buses link the main city sights"
+  ],
+  "caption": "Kagoshima in 3 days 🇯🇵 Tourist map of the volcano city of southern Kyushu\n\nDay 1 – Sengan-en Garden: the Shimadzu clan's seaside garden with Sakurajima as its backdrop, and the Shoko Shuseikan museum next door\nDay 2 – Sakurajima Volcano: the Kagoshima City Aquarium by the port, the short ferry ride, the Sakurajima Visitor Center and the Yunohira Observatory\nDay 3 – Shiroyama & Downtown: the Shiroyama Observatory, the Saigo Takamori statue, the Kagoshima Castle ruins, Terukuni Shrine and the Tenmonkan arcades\n\nDid you know? Sakurajima is one of Japan's most active volcanoes. It was an island until a huge eruption in 1914 joined it to the Osumi Peninsula. Sengan-en dates from 1658.\n\nTip: Chiran's samurai district, Ibusuki's sand baths and Kirishima Shrine are popular day trips.\n\nSave this map for your Japan trip 💕",
+  "tags": "#Kagoshima #Sakurajima #Kyushu #Japan #JapanTravel",
+  "stops": [
+   {
+    "name": "Sengan-en",
+    "day": 1,
+    "geo": "Sengan-en, Kagoshima",
+    "photo": "photos/sengan-en.jpg",
+    "blurb": "Shimadzu clan garden from 1658 facing Sakurajima"
+   },
+   {
+    "name": "Shoko Shuseikan",
+    "day": 1,
+    "geo": "Shoko Shuseikan, Kagoshima",
+    "photo": "photos/sh-ko-sh-seikan.jpg",
+    "blurb": "Stone factory museum, part of a UNESCO Meiji industry site"
+   },
+   {
+    "name": "City Aquarium",
+    "day": 2,
+    "geo": "Kagoshima City Aquarium",
+    "photo": null,
+    "blurb": "Aquarium by the ferry port with a whale shark tank"
+   },
+   {
+    "name": "Sakurajima",
+    "day": 2,
+    "geo": "桜島ビジターセンター",
+    "photo": "photos/sakurajima.jpg",
+    "blurb": "Smoking volcano a short ferry ride across the bay"
+   },
+   {
+    "name": "Yunohira Observatory",
+    "day": 2,
+    "geo": "湯之平展望所",
+    "photo": null,
+    "blurb": "Highest public viewpoint on Sakurajima's slopes"
+   },
+   {
+    "name": "Shiroyama Observatory",
+    "day": 3,
+    "geo": "城山展望台, 鹿児島市",
+    "photo": null,
+    "blurb": "Hilltop view over the city to the volcano"
+   },
+   {
+    "name": "Saigo Takamori Statue",
+    "day": 3,
+    "geo": "Saigo Takamori Statue, Kagoshima",
+    "photo": null,
+    "blurb": "Bronze statue of the famous Satsuma samurai"
+   },
+   {
+    "name": "Kagoshima Castle",
+    "day": 3,
+    "geo": "Reimeikan, Kagoshima",
+    "photo": "photos/kagoshima-castle.jpg",
+    "blurb": "Castle ruins with stone walls and a rebuilt gate"
+   },
+   {
+    "name": "Terukuni Shrine",
+    "day": 3,
+    "geo": "Terukuni Shrine, Kagoshima",
+    "photo": "photos/terukuni-shrine.jpg",
+    "blurb": "Shrine to the lord Shimadzu Nariakira with a giant torii"
+   },
+   {
+    "name": "Tenmonkan",
+    "day": 3,
+    "geo": "Tenmonkan, Kagoshima",
+    "photo": null,
+    "blurb": "Covered shopping arcades and the city's dining hub"
+   }
+  ],
+  "tags_all": "#Kagoshima #Sakurajima #Kyushu #Japan #JapanTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "pittsburgh",
+  "region": "USA",
+  "kind": "city",
+  "theme": "sunset",
+  "flag": "🇺🇸",
+  "title": [
+   "Pittsburgh In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Rivers, Bridges & Inclines",
+  "hero": "photos/point-state-park.jpg",
+  "days": [
+   {
+    "t": "Downtown & Strip",
+    "s": "Point State Park · PPG Place · Market Square · Strip District"
+   },
+   {
+    "t": "Incline & North Shore",
+    "s": "Duquesne Incline · PNC Park · Andy Warhol Museum"
+   },
+   {
+    "t": "Oakland",
+    "s": "Cathedral of Learning · Carnegie Museum · Phipps Conservatory"
+   }
+  ],
+  "tips": [
+   "<b>View:</b> ride an incline up Mount Washington at dusk",
+   "<b>Walk:</b> cross the yellow bridges to the North Shore",
+   "<b>Eat:</b> try a sandwich in the Strip District",
+   "<b>Bus:</b> frequent buses link Downtown and Oakland"
+  ],
+  "caption": "Pittsburgh in 3 days 🇺🇸 Tourist map of the City of Bridges\n\nDay 1 – Downtown & Strip: Point State Park where the rivers meet, the glass towers of PPG Place, Market Square and the food stalls of the Strip District\nDay 2 – Incline & North Shore: ride the Duquesne Incline for the skyline view, then PNC Park and the Andy Warhol Museum\nDay 3 – Oakland: the Cathedral of Learning, the Carnegie Museum of Natural History and Phipps Conservatory\n\nDid you know? Pittsburgh has more than 400 bridges. The Duquesne Incline has carried passengers up Mount Washington since 1877, and the Allegheny and Monongahela rivers meet at the Point to form the Ohio.\n\nTip: Frank Lloyd Wright's Fallingwater is a popular day trip southeast of the city.\n\nSave this map for your USA trip 💕",
+  "tags": "#Pittsburgh #Pennsylvania #USA #USATravel #CityOfBridges",
+  "stops": [
+   {
+    "name": "Point State Park",
+    "day": 1,
+    "geo": "Point State Park, Pittsburgh",
+    "photo": "photos/point-state-park.jpg",
+    "blurb": "Fountain park where three rivers meet"
+   },
+   {
+    "name": "PPG Place",
+    "day": 1,
+    "geo": "PPG Place, Pittsburgh",
+    "photo": "photos/ppg-place.jpg",
+    "blurb": "Neo-Gothic glass towers by Philip Johnson"
+   },
+   {
+    "name": "Market Square",
+    "day": 1,
+    "geo": "Market Square, Pittsburgh",
+    "photo": "photos/market-square-pittsburgh.jpg",
+    "blurb": "Lively downtown square with cafés and events"
+   },
+   {
+    "name": "Strip District",
+    "day": 1,
+    "geo": "Strip District, Pittsburgh",
+    "photo": null,
+    "blurb": "Historic market district full of food shops"
+   },
+   {
+    "name": "Duquesne Incline",
+    "day": 2,
+    "geo": "Duquesne Incline, Pittsburgh",
+    "photo": "photos/duquesne-incline.jpg",
+    "blurb": "Cable car from 1877 up Mount Washington"
+   },
+   {
+    "name": "PNC Park",
+    "day": 2,
+    "geo": "PNC Park, Pittsburgh",
+    "photo": "photos/pnc-park.jpg",
+    "blurb": "Riverside ballpark of the Pirates with skyline views"
+   },
+   {
+    "name": "Andy Warhol Museum",
+    "day": 2,
+    "geo": "Andy Warhol Museum, Pittsburgh",
+    "photo": "photos/andy-warhol-museum.jpg",
+    "blurb": "Seven floors devoted to the Pittsburgh-born Pop artist"
+   },
+   {
+    "name": "Cathedral of Learning",
+    "day": 3,
+    "geo": "Cathedral of Learning, Pittsburgh",
+    "photo": "photos/cathedral-of-learning.jpg",
+    "blurb": "42-storey Gothic tower with the Nationality Rooms"
+   },
+   {
+    "name": "Carnegie Museum",
+    "day": 3,
+    "geo": "Carnegie Museum of Natural History, Pittsburgh",
+    "photo": "photos/carnegie-museum-of-natural-history.jpg",
+    "blurb": "Natural history museum famed for its dinosaurs"
+   },
+   {
+    "name": "Phipps Conservatory",
+    "day": 3,
+    "geo": "Phipps Conservatory, Pittsburgh",
+    "photo": "photos/phipps-conservatory-and-botanical-gardens.jpg",
+    "blurb": "Victorian glasshouse gardens opened in 1893"
+   }
+  ],
+  "tags_all": "#Pittsburgh #Pennsylvania #USA #USATravel #CityOfBridges #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  }
 ]

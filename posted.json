@@ -1711,5 +1711,61 @@
   "id": "paris",
   "theme": "sunset",
   "style": "places"
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "2026-12-30T00:00:00+05:30",
+  "id": "baltimore",
+  "theme": "ocean",
+  "style": "near"
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "2026-12-30T03:00:00+05:30",
+  "id": "ljubljana",
+  "theme": "forest",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "2026-12-30T06:00:00+05:30",
+  "id": "naha",
+  "theme": "classic",
+  "style": "map"
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "2026-12-30T09:00:00+05:30",
+  "id": "sanfrancisco",
+  "theme": "sunset",
+  "style": "places"
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "2026-12-30T12:00:00+05:30",
+  "id": "scotland",
+  "theme": "royal",
+  "style": "map"
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "2026-12-30T15:00:00+05:30",
+  "id": "seville",
+  "theme": "classic",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "2026-12-30T18:00:00+05:30",
+  "id": "belfast",
+  "theme": "royal",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "2026-12-30T21:00:00+05:30",
+  "id": "zurich",
+  "theme": "forest",
+  "style": "places"
  }
 ]

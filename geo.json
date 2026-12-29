@@ -7323,5 +7323,336 @@
 40.4388913,
 -79.9487114,
 "Phipps Conservatory, Panther Hollow Bike Lane, Squirrel Hill South, Pi"
+],
+"Prešernov trg, Ljubljana": [
+46.0513764,
+14.5059895,
+"Prešernov trg, Ledina, Grajski grič, Četrtna skupnost Center, Ljubljan"
+],
+"Tromostovje, Ljubljana": [
+46.0511325,
+14.5062101,
+"Tromostovje, Hribarjevo nabrežje, Ledina, Grajski grič, Četrtna skupno"
+],
+"Zmajski most, Ljubljana": [
+46.0519324,
+14.5104135,
+"Zmajski most, Resljeva cesta, Ledina, Grajski grič, Četrtna skupnost C"
+],
+"Stolnica sv. Nikolaja, Ljubljana": [
+46.0507631,
+14.5082522,
+"Stolnica sv. Nikolaja, 1, Dolničarjeva ulica, Ledina, Grajski grič, Če"
+],
+"Osrednja tržnica, Ljubljana": null,
+"Ljubljanski grad": [
+46.0487819,
+14.5085383,
+"Ljubljanski grad, Razgledna steza, Žabjak, Grajski grič, Četrtna skupn"
+],
+"Čevljarski most, Ljubljana": [
+46.0484257,
+14.505592,
+"Čevljarski most, Žabjak, Grajski grič, Četrtna skupnost Center, Ljublj"
+],
+"Park Tivoli, Ljubljana": [
+46.0551457,
+14.4957283,
+"Park Tivoli, Četrtna skupnost Center, Ljubljana, Upravna Enota Ljublja"
+],
+"Narodna galerija, Ljubljana": [
+46.0540237,
+14.5002606,
+"Narodna galerija, 9, Puharjeva ulica, Grajski grič, Četrtna skupnost C"
+],
+"Metelkova, Ljubljana": [
+46.0569137,
+14.5169257,
+"Metelkova, Maistrova ulica, Tabor, Poljane, Četrtna skupnost Center, L"
+],
+"Blejsko jezero": [
+46.3639132,
+14.0938069,
+"Blejsko jezero, Bled, Slovenija"
+],
+"Bohinjsko jezero": [
+46.2822654,
+13.8645306,
+"Bohinjsko jezero, Ribčev Laz, Bohinj, 4265, Slovenija"
+],
+"Postojnska jama": [
+45.7827107,
+14.2038553,
+"Postojnska jama, Pot pastirčka Jakoba, Sovič, Veliki Otok, Postojna, 6"
+],
+"Predjamski grad": [
+45.8157344,
+14.1265916,
+"Predjamski grad, 1, Predjama, Pristava, Predjama, Postojna, 6230, Slov"
+],
+"Škocjanske jame": [
+45.6658589,
+13.9893738,
+"Škocjanske jame (izhod), Izhod / Exit 2-3, Škocjan, Matavun, Divača, U"
+],
+"Piran": [
+45.5284919,
+13.5684485,
+"Piran / Pirano, Upravna enota Piran / Unità amministrativa Pirano, 663"
+],
+"Soteska Vintgar": [
+46.3986176,
+14.0927488,
+"Soteska Vintgar, Podhom, Gorje, 4273, Slovenija"
+],
+"Inner Harbor, Baltimore": [
+39.2859597,
+-76.6120433,
+"Inner Harbor, Baltimore, Maryland, United States"
+],
+"National Aquarium, Baltimore": [
+39.2847578,
+-76.60769,
+"National Aquarium, 501, East Pratt Street, Inner Harbor, Baltimore, Ma"
+],
+"Fort McHenry": [
+39.2637084,
+-76.5803328,
+"Fort McHenry National Monument and Historic Shrine, Baltimore, Marylan"
+],
+"USS Constellation, Baltimore": [
+39.2855436,
+-76.6112038,
+"USS Constellation, 301, East Pratt Street, Inner Harbor, Baltimore, Ma"
+],
+"Fells Point, Baltimore": [
+39.2819893,
+-76.5929562,
+"Fells Point, South Broadway, Fell's Point, Baltimore, Maryland, 21231,"
+],
+"Washington Monument, Mount Vernon Place, Baltimore": [
+39.2974909,
+-76.6156536,
+"Washington Monument, 699, Washington Place, Mount Vernon, Sowebo, Balt"
+],
+"Walters Art Museum": [
+39.2970043,
+-76.616017,
+"Walters Art Museum, 600, North Charles Street, Mount Vernon, Sowebo, B"
+],
+"Oriole Park at Camden Yards": [
+39.2837383,
+-76.6216056,
+"Oriole Park at Camden Yards, Schaefer Circle, Sowebo, Baltimore, Maryl"
+],
+"American Visionary Art Museum": [
+39.2800554,
+-76.6068579,
+"American Visionary Art Museum, 800, Key Highway, Federal Hill, Baltimo"
+],
+"Federal Hill Park, Baltimore": [
+39.2796148,
+-76.6084642,
+"Federal Hill Park, Baltimore, Maryland, United States"
+],
+"B&O Railroad Museum": [
+39.2847498,
+-76.6334695,
+"National Museum of Railroad History & Innovation, 901, West Pratt Stre"
+],
+"Annapolis, Maryland": [
+38.9786401,
+-76.492786,
+"Annapolis, Anne Arundel County, Maryland, United States"
+],
+"Gettysburg, Pennsylvania": [
+39.8308973,
+-77.231012,
+"Gettysburg, Adams County, Pennsylvania, United States"
+],
+"Harpers Ferry, West Virginia": [
+39.323418,
+-77.7319766,
+"Harpers Ferry, Jefferson County, West Virginia, United States"
+],
+"Frederick, Maryland": [
+39.415779,
+-77.4127562,
+"Frederick, Frederick County, Maryland, United States"
+],
+"St. Michaels, Maryland": [
+38.7865839,
+-76.2244098,
+"Saint Michaels, Talbot County, Maryland, 21663, United States"
+],
+"Lincoln Memorial": [
+38.8892648,
+-77.0502109,
+"Lincoln Memorial, Ward 2, Washington, District of Columbia, United Sta"
+],
+"Havre de Grace, Maryland": [
+39.548827,
+-76.0898259,
+"Havre de Grace, Harford County, Maryland, 21078, United States"
+],
+"Vodnikov trg, Ljubljana": [
+46.05146,
+14.5090315,
+"Vodnikov trg, Ledina, Grajski grič, Četrtna skupnost Center, Ljubljana"
+],
+"Shurijo Castle": [
+26.2187798,
+127.7156795,
+"首里城前, 沖縄県道49号線, 首里真和志町一丁目, 首里池端町, 那覇市, 沖縄県, 900-8585, 日本"
+],
+"Shureimon": [
+26.2181477,
+127.7168902,
+"守礼門, 那覇市, 沖縄県, 903-0812, 日本"
+],
+"Kokusai-dori, Naha": [
+26.2171921,
+127.69101,
+"Kokusai Dori, 国際通り, 牧志二丁目, 牧志, 那覇市, 沖縄県, 900-8585, 日本"
+],
+"Tamaudun": [
+26.2181266,
+127.714654,
+"玉陵, 首里金城町一丁目, 首里池端町, 那覇市, 沖縄県, 903-0815, 日本"
+],
+"Fukushuen, Naha": [
+26.2177077,
+127.6760296,
+"福州園, 久米, 那覇市, 沖縄県, 900-8585, 日本"
+],
+"Shikinaen": [
+26.2053684,
+127.7147705,
+"識名園, 県道222号真地泉崎線, 識名四丁目, 識名, 那覇市, 沖縄県, 900-8585, 日本"
+],
+"Naminoue Shrine": [
+26.2205598,
+127.6711359,
+"波上宮, 11, 若狭一丁目, 若狭, 那覇市, 沖縄県, 900-0031, 日本"
+],
+"Makishi Public Market": [
+26.2145462,
+127.6882881,
+"第一牧志公設市場, 市場中央通り, 松尾二丁目, 松尾, 那覇市, 沖縄県, 900-8585, 日本"
+],
+"Tsuboya Yachimun Street": [
+26.2131559,
+127.6913663,
+"壺屋やちむん通り, 壺屋一丁目, 牧志, 那覇市, 沖縄県, 900-8585, 日本"
+],
+"Okinawa Prefectural Museum": [
+26.225817,
+127.6936316,
+"県立博物館前, 県道251号那覇宜野湾線, おもろまち二丁目, おもろまち, 那覇市, 沖縄県, 900-8585, 日本"
+],
+"Okinawa Churaumi Aquarium": [
+26.6943689,
+127.878038,
+"沖縄美ら海水族館, 石川, 本部町, 国頭郡, 沖縄県, 905-0206, 日本"
+],
+"Cape Manzamo": [
+26.4988199,
+127.85484,
+"万座毛, 恩納, 恩納村, 国頭郡, 沖縄県, 904-0411, 日本"
+],
+"Sefa-utaki": [
+26.1733584,
+127.827408,
+"斎場御嶽, 国道331号, 知念久手堅, 南城市, 沖縄県, 901-1511, 日本"
+],
+"Nakagusuku Castle": [
+26.2834,
+127.8009,
+"Nakagusuku Castle ruins (hand-set)"
+],
+"Katsuren Castle": [
+26.3308177,
+127.8785979,
+"勝連城跡, 勝連城跡ロード, 川田, うるま市, 沖縄県, 904-2292, 日本"
+],
+"American Village, Chatan": [
+26.3165214,
+127.7573637,
+"アメリカンビレッジ, 国道58号, 美浜二丁目, 美浜, 北谷町, 中頭郡, 沖縄県, 904-0115, 日本"
+],
+"Zamami Island": [
+26.2349547,
+127.3019123,
+"座間味島, 座間味村, 島尻郡, 沖縄県, 日本"
+],
+"Cape Hedo": [
+26.8719708,
+128.2656383,
+"辺戸岬, 国頭村, 国頭郡, 沖縄県, 905-1422, 日本"
+],
+"Kouri Bridge": [
+26.6866353,
+128.0173202,
+"古宇利大橋, 県道247号古宇利屋我地線, 運天原, 名護市, 沖縄県, 905-8540, 日本"
+],
+"St Andrews, Fife": [
+56.3403678,
+-2.795044,
+"St Andrews, Fife, Alba / Scotland, KY16 9NU, United Kingdom"
+],
+"Linlithgow Palace": [
+55.9787205,
+-3.6005574,
+"Linlithgow Palace, Kirkgate, Linlithgow, West Lothian, Alba / Scotland"
+],
+"North Berwick": [
+56.0581178,
+-2.7209129,
+"North Berwick, East Lothian, Alba / Scotland, EH39 4HE, United Kingdom"
+],
+"Loch Lomond": [
+56.1561963,
+-4.6563759,
+"Loch Lomond, Balmaha, Stirling, Alba / Scotland, United Kingdom"
+],
+"Forth Bridge": [
+55.9997834,
+-3.3882699,
+"Forth Bridge, Post Office Lane, North Queensferry, Fife, Alba / Scotla"
+],
+"Melrose Abbey": [
+55.5994775,
+-2.7181503,
+"Melrose Abbey, Friarshaugh, Melrose, Scottish Borders, Alba / Scotland"
+],
+"Himeji Castle": [
+34.8393313,
+134.69402,
+"姫路城, 68, 清水橋, 八代本町一丁目, 小利木町, 姫路市, 兵庫県, 670-0012, 日本"
+],
+"Amanohashidate": [
+35.5680023,
+135.1906382,
+"天橋立, 江尻, 宮津市, 京都府, 日本"
+],
+"Mount Koya": [
+34.2204635,
+135.5724124,
+"弁天岳, 高野町, 伊都郡, 和歌山県, 648-0211, 日本"
+],
+"Ise Grand Shrine": [
+34.4568901,
+136.722978,
+"伊勢神宮 内宮, 宇治館町, 伊勢市, 三重県, 516-0023, 日本"
+],
+"Miho Museum": [
+34.9149,
+136.0161311,
+"ミホミュージアム, 桐生辻線, 栗東市, 滋賀県, 日本"
+],
+"Royal Mile, Edinburgh": [
+55.9499402,
+-3.1892573,
+"High Street, Abbeyhill, Old Town, City of Edinburgh, Alba / Scotland, "
 ]
 }

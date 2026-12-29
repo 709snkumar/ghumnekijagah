@@ -1634,7 +1634,60 @@
    }
   ],
   "tags_all": "#Edinburgh #Scotland #VisitScotland #UKTravel #EdinburghCastle #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
-  "region": "UK"
+  "region": "UK",
+  "nearby": {
+   "center": "Edinburgh Castle",
+   "items": [
+    {
+     "name": "Linlithgow Palace",
+     "geo": "Linlithgow Palace",
+     "photo": "photos/linlithgow-palace.jpg",
+     "blurb": "Ruined royal palace, birthplace of Mary, Queen of Scots"
+    },
+    {
+     "name": "Falkirk Wheel",
+     "geo": "Falkirk Wheel",
+     "photo": "photos/falkirk-wheel.jpg",
+     "blurb": "Rotating boat lift linking two canals"
+    },
+    {
+     "name": "North Berwick",
+     "geo": "North Berwick",
+     "photo": "photos/north-berwick.jpg",
+     "blurb": "Seaside town with beaches and views of Bass Rock"
+    },
+    {
+     "name": "Stirling Castle",
+     "geo": "Stirling Castle",
+     "photo": "photos/stirling-castle.jpg",
+     "blurb": "Royal castle on a volcanic crag"
+    },
+    {
+     "name": "St Andrews",
+     "geo": "St Andrews, Fife",
+     "photo": "photos/st-andrews.jpg",
+     "blurb": "Historic university town and home of golf"
+    },
+    {
+     "name": "Melrose Abbey",
+     "geo": "Melrose Abbey",
+     "photo": "photos/melrose-abbey.jpg",
+     "blurb": "Gothic abbey ruins in the Scottish Borders"
+    },
+    {
+     "name": "Loch Lomond",
+     "geo": "Loch Lomond",
+     "photo": "photos/loch-lomond.jpg",
+     "blurb": "Large loch at the edge of the Highlands"
+    }
+   ],
+   "tips": [
+    "<b>Train:</b> fast trains run to Stirling, Linlithgow and North Berwick",
+    "<b>Combine:</b> Linlithgow, the Falkirk Wheel and Stirling fit one day",
+    "<b>Tours:</b> day tours cover Loch Lomond and the Borders",
+    "<b>Weather:</b> pack a waterproof whatever the season"
+   ]
+  }
  },
  {
   "theme": "forest",
@@ -2883,7 +2936,60 @@
    }
   ],
   "tags_all": "#Kyoto #Japan #JapanTravel #FushimiInari #VisitJapan #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
-  "region": "Japan"
+  "region": "Japan",
+  "nearby": {
+   "center": "Kiyomizu-dera",
+   "items": [
+    {
+     "name": "Miho Museum",
+     "geo": "Miho Museum",
+     "photo": "photos/miho-museum.jpg",
+     "blurb": "I. M. Pei-designed art museum in wooded hills"
+    },
+    {
+     "name": "Nara Park",
+     "geo": "Nara Park",
+     "photo": "photos/wp-nara-park.jpg",
+     "blurb": "Park of free-roaming deer near Todai-ji temple"
+    },
+    {
+     "name": "Hikone Castle",
+     "geo": "Hikone Castle",
+     "photo": "photos/hikone-castle.jpg",
+     "blurb": "Original Edo-period castle keep, a National Treasure"
+    },
+    {
+     "name": "Amanohashidate",
+     "geo": "Amanohashidate",
+     "photo": "photos/amanohashidate.jpg",
+     "blurb": "Pine-covered sandbar, one of Japan's three classic views"
+    },
+    {
+     "name": "Mount Koya",
+     "geo": "Mount Koya",
+     "photo": "photos/mount-k-ya.jpg",
+     "blurb": "Temple town and sacred Buddhist mountain"
+    },
+    {
+     "name": "Ise Grand Shrine",
+     "geo": "Ise Grand Shrine",
+     "photo": "photos/ise-grand-shrine.jpg",
+     "blurb": "One of the most sacred Shinto shrines in Japan"
+    },
+    {
+     "name": "Himeji Castle",
+     "geo": "Himeji Castle",
+     "photo": "photos/himeji-castle.jpg",
+     "blurb": "White castle, a UNESCO World Heritage Site"
+    }
+   ],
+   "tips": [
+    "<b>Train:</b> JR and private lines reach Nara, Hikone and Himeji",
+    "<b>Go early:</b> Nara Park and Himeji get busy by late morning",
+    "<b>Stay over:</b> Mount Koya temples offer overnight lodging",
+    "<b>Plan:</b> Amanohashidate and Ise need a full day"
+   ]
+  }
  },
  {
   "theme": "royal",
@@ -13459,5 +13565,469 @@
    }
   ],
   "tags_all": "#Pittsburgh #Pennsylvania #USA #USATravel #CityOfBridges #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "ljubljana",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "forest",
+  "flag": "🇸🇮",
+  "title": [
+   "Ljubljana In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Bridges, Castle & Green Old Town",
+  "hero": "photos/ljubljana.jpg",
+  "days": [
+   {
+    "t": "Old Town Bridges",
+    "s": "Prešeren Square · Triple Bridge · Dragon Bridge · Cathedral"
+   },
+   {
+    "t": "Castle & Market",
+    "s": "Central Market · Ljubljana Castle · Cobblers' Bridge"
+   },
+   {
+    "t": "Parks & Art",
+    "s": "Tivoli Park · National Gallery · Metelkova"
+   }
+  ],
+  "tips": [
+   "<b>Walk:</b> the old town centre is largely car-free",
+   "<b>View:</b> take the funicular up to Ljubljana Castle",
+   "<b>River:</b> a boat ride on the Ljubljanica shows the bridges",
+   "<b>Day trip:</b> Lake Bled is about an hour away"
+  ],
+  "caption": "Ljubljana in 3 days 🇸🇮 Tourist map of Slovenia's green little capital\n\nDay 1 – Old Town Bridges: Prešeren Square, Plečnik's Triple Bridge, the Dragon Bridge and St Nicholas Cathedral\nDay 2 – Castle & Market: Plečnik's riverside Central Market, the funicular up to Ljubljana Castle, then back down to Cobblers' Bridge\nDay 3 – Parks & Art: a stroll through Tivoli Park, the National Gallery of Slovenia and the street art of Metelkova\n\nDid you know? The Dragon Bridge opened in 1901, and the dragon is the symbol of the city. Architect Jože Plečnik's works in Ljubljana were listed as a UNESCO World Heritage Site in 2021.\n\nTip: Lake Bled, Postojna Cave and Predjama Castle are easy day trips from the city.\n\nSave this map for your Slovenia trip 💕",
+  "tags": "#Ljubljana #Slovenia #SloveniaTravel #Europe #EuropeTravel",
+  "stops": [
+   {
+    "name": "Prešeren Square",
+    "day": 1,
+    "geo": "Prešernov trg, Ljubljana",
+    "photo": "photos/pre-eren-square.jpg",
+    "blurb": "Main square with the pink Franciscan church and poet's statue"
+   },
+   {
+    "name": "Triple Bridge",
+    "day": 1,
+    "geo": "Tromostovje, Ljubljana",
+    "photo": "photos/triple-bridge.jpg",
+    "blurb": "Three bridges side by side, two added by Jože Plečnik"
+   },
+   {
+    "name": "Dragon Bridge",
+    "day": 1,
+    "geo": "Zmajski most, Ljubljana",
+    "photo": "photos/dragon-bridge-ljubljana.jpg",
+    "blurb": "Art Nouveau bridge from 1901 guarded by dragon statues"
+   },
+   {
+    "name": "Ljubljana Cathedral",
+    "day": 1,
+    "geo": "Stolnica sv. Nikolaja, Ljubljana",
+    "photo": "photos/ljubljana-cathedral.jpg",
+    "blurb": "Baroque St Nicholas Cathedral with a green dome"
+   },
+   {
+    "name": "Central Market",
+    "day": 2,
+    "geo": "Vodnikov trg, Ljubljana",
+    "photo": "photos/ljubljana-central-market.jpg",
+    "blurb": "Open-air market beside Plečnik's riverside colonnades"
+   },
+   {
+    "name": "Ljubljana Castle",
+    "day": 2,
+    "geo": "Ljubljanski grad",
+    "photo": null,
+    "blurb": "Hilltop castle reached by funicular, with views over the city"
+   },
+   {
+    "name": "Cobblers' Bridge",
+    "day": 2,
+    "geo": "Čevljarski most, Ljubljana",
+    "photo": "photos/cobblers-bridge.jpg",
+    "blurb": "Plečnik bridge lined with columns over the Ljubljanica"
+   },
+   {
+    "name": "Tivoli Park",
+    "day": 3,
+    "geo": "Park Tivoli, Ljubljana",
+    "photo": "photos/tivoli-park-ljubljana.jpg",
+    "blurb": "The city's largest park, with tree-lined promenades"
+   },
+   {
+    "name": "National Gallery",
+    "day": 3,
+    "geo": "Narodna galerija, Ljubljana",
+    "photo": "photos/national-gallery-of-slovenia.jpg",
+    "blurb": "Slovenian art from the Middle Ages to the 20th century"
+   },
+   {
+    "name": "Metelkova",
+    "day": 3,
+    "geo": "Metelkova, Ljubljana",
+    "photo": "photos/metelkova.jpg",
+    "blurb": "Former army barracks turned colourful alternative arts hub"
+   }
+  ],
+  "nearby": {
+   "center": "Prešernov trg, Ljubljana",
+   "items": [
+    {
+     "name": "Lake Bled",
+     "geo": "Blejsko jezero",
+     "photo": "photos/lake-bled.jpg",
+     "blurb": "Alpine lake with a church on its tiny island"
+    },
+    {
+     "name": "Lake Bohinj",
+     "geo": "Bohinjsko jezero",
+     "photo": "photos/lake-bohinj.jpg",
+     "blurb": "Slovenia's largest natural lake, in the Julian Alps"
+    },
+    {
+     "name": "Vintgar Gorge",
+     "geo": "Soteska Vintgar",
+     "photo": "photos/vintgar-gorge.jpg",
+     "blurb": "Wooden walkways above a clear river gorge"
+    },
+    {
+     "name": "Postojna Cave",
+     "geo": "Postojnska jama",
+     "photo": "photos/postojna-cave.jpg",
+     "blurb": "Vast cave system toured partly by underground train"
+    },
+    {
+     "name": "Predjama Castle",
+     "geo": "Predjamski grad",
+     "photo": "photos/predjama-castle.jpg",
+     "blurb": "Castle built into the mouth of a cliff cave"
+    },
+    {
+     "name": "Škocjan Caves",
+     "geo": "Škocjanske jame",
+     "photo": "photos/kocjan-caves.jpg",
+     "blurb": "UNESCO-listed caves with a huge underground canyon"
+    },
+    {
+     "name": "Piran",
+     "geo": "Piran",
+     "photo": "photos/piran.jpg",
+     "blurb": "Venetian-style old town on the Adriatic coast"
+    }
+   ],
+   "tips": [
+    "<b>Bus:</b> regular buses run to Bled and Bohinj",
+    "<b>Combine:</b> Postojna Cave and Predjama Castle fit in one day",
+    "<b>Book ahead:</b> cave tours run at set times",
+    "<b>Pack:</b> a warm layer, caves stay cool all year"
+   ]
+  },
+  "tags_all": "#Ljubljana #Slovenia #SloveniaTravel #Europe #EuropeTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "baltimore",
+  "region": "USA",
+  "kind": "city",
+  "theme": "ocean",
+  "flag": "🇺🇸",
+  "title": [
+   "Baltimore In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Harbor, History & Charm City",
+  "hero": "photos/inner-harbor.jpg",
+  "days": [
+   {
+    "t": "Inner Harbor",
+    "s": "Inner Harbor · National Aquarium · USS Constellation · Federal Hill · Visionary Art Museum"
+   },
+   {
+    "t": "Fort McHenry & Fells Point",
+    "s": "Fort McHenry · Fells Point"
+   },
+   {
+    "t": "Mount Vernon & Camden Yards",
+    "s": "Washington Monument · Walters Art Museum · Camden Yards"
+   }
+  ],
+  "tips": [
+   "<b>Water taxi:</b> hop between the harbor, Fells Point and Fort McHenry",
+   "<b>View:</b> climb Federal Hill for the skyline at sunset",
+   "<b>Eat:</b> try Maryland crab cakes by the water",
+   "<b>Book ahead:</b> aquarium tickets on busy weekends"
+  ],
+  "caption": "Baltimore in 3 days 🇺🇸 Tourist map of Charm City on the Chesapeake Bay\n\nDay 1 – Inner Harbor: the waterfront promenade, the National Aquarium, the historic USS Constellation, the view from Federal Hill and the American Visionary Art Museum\nDay 2 – Fort McHenry & Fells Point: the star-shaped fort of the national anthem, then the cobblestone streets of Fells Point\nDay 3 – Mount Vernon & Camden Yards: the Washington Monument, the Walters Art Museum and Oriole Park at Camden Yards\n\nDid you know? The bombardment of Fort McHenry in 1814 inspired Francis Scott Key to write \"The Star-Spangled Banner\". The USS Constellation, launched in 1854, is the last all-sail warship built by the US Navy.\n\nTip: Annapolis, Gettysburg and Washington, D.C. are popular day trips.\n\nSave this map for your USA trip 💕",
+  "tags": "#Baltimore #Maryland #USATravel #VisitMaryland #USA",
+  "stops": [
+   {
+    "name": "Inner Harbor",
+    "day": 1,
+    "geo": "Inner Harbor, Baltimore",
+    "photo": "photos/inner-harbor.jpg",
+    "blurb": "Waterfront promenade at the heart of the city"
+   },
+   {
+    "name": "National Aquarium",
+    "day": 1,
+    "geo": "National Aquarium, Baltimore",
+    "photo": "photos/national-aquarium-baltimore.jpg",
+    "blurb": "Large aquarium on the harbor piers, opened in 1981"
+   },
+   {
+    "name": "USS Constellation",
+    "day": 1,
+    "geo": "USS Constellation, Baltimore",
+    "photo": "photos/uss-constellation-1854.jpg",
+    "blurb": "Sail-powered warship from 1854, now a museum ship"
+   },
+   {
+    "name": "Federal Hill Park",
+    "day": 1,
+    "geo": "Federal Hill Park, Baltimore",
+    "photo": "photos/federal-hill-park.jpg",
+    "blurb": "Hilltop park with classic views over the harbor"
+   },
+   {
+    "name": "Visionary Art Museum",
+    "day": 1,
+    "geo": "American Visionary Art Museum",
+    "photo": "photos/american-visionary-art-museum.jpg",
+    "blurb": "Quirky museum of self-taught outsider art"
+   },
+   {
+    "name": "Fort McHenry",
+    "day": 2,
+    "geo": "Fort McHenry",
+    "photo": "photos/fort-mchenry.jpg",
+    "blurb": "Star-shaped fort linked to the national anthem"
+   },
+   {
+    "name": "Fells Point",
+    "day": 2,
+    "geo": "Fells Point, Baltimore",
+    "photo": "photos/fell-s-point-baltimore.jpg",
+    "blurb": "Historic waterfront district with cobblestone streets"
+   },
+   {
+    "name": "Washington Monument",
+    "day": 3,
+    "geo": "Washington Monument, Mount Vernon Place, Baltimore",
+    "photo": null,
+    "blurb": "Early 19th-century column honouring George Washington"
+   },
+   {
+    "name": "Walters Art Museum",
+    "day": 3,
+    "geo": "Walters Art Museum",
+    "photo": "photos/walters-art-museum.jpg",
+    "blurb": "Art collection spanning ancient Egypt to the 1900s"
+   },
+   {
+    "name": "Camden Yards",
+    "day": 3,
+    "geo": "Oriole Park at Camden Yards",
+    "photo": "photos/oriole-park-at-camden-yards.jpg",
+    "blurb": "Retro-style ballpark of the Orioles, opened in 1992"
+   }
+  ],
+  "nearby": {
+   "center": "Inner Harbor, Baltimore",
+   "items": [
+    {
+     "name": "Annapolis",
+     "geo": "Annapolis, Maryland",
+     "photo": "photos/annapolis-maryland.jpg",
+     "blurb": "Maryland's capital, home of the US Naval Academy"
+    },
+    {
+     "name": "Washington, D.C.",
+     "geo": "Lincoln Memorial",
+     "photo": "photos/wp-lincoln-memorial.jpg",
+     "blurb": "The National Mall, memorials and free museums"
+    },
+    {
+     "name": "Havre de Grace",
+     "geo": "Havre de Grace, Maryland",
+     "photo": "photos/havre-de-grace-maryland.jpg",
+     "blurb": "Small bayside town with a historic lighthouse"
+    },
+    {
+     "name": "Frederick",
+     "geo": "Frederick, Maryland",
+     "photo": "photos/frederick-maryland.jpg",
+     "blurb": "Historic downtown with church spires and shops"
+    },
+    {
+     "name": "St. Michaels",
+     "geo": "St. Michaels, Maryland",
+     "photo": "photos/st-michaels-maryland.jpg",
+     "blurb": "Chesapeake Bay harbor town with a maritime museum"
+    },
+    {
+     "name": "Gettysburg",
+     "geo": "Gettysburg, Pennsylvania",
+     "photo": "photos/gettysburg-national-military-park.jpg",
+     "blurb": "Civil War battlefield of 1863"
+    },
+    {
+     "name": "Harpers Ferry",
+     "geo": "Harpers Ferry, West Virginia",
+     "photo": "photos/harpers-ferry-national-historical-park.jpg",
+     "blurb": "Historic town where two rivers meet"
+    }
+   ],
+   "tips": [
+    "<b>Train:</b> frequent trains link Baltimore and Washington, D.C.",
+    "<b>Car:</b> easiest for Gettysburg, Harpers Ferry and St. Michaels",
+    "<b>Combine:</b> Frederick and Harpers Ferry fit in one day",
+    "<b>Wear:</b> good shoes for battlefield and town walks"
+   ]
+  },
+  "tags_all": "#Baltimore #Maryland #USATravel #VisitMaryland #USA #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "naha",
+  "region": "Japan",
+  "kind": "city",
+  "theme": "ocean",
+  "flag": "🇯🇵",
+  "title": [
+   "Naha In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Okinawa, Ryukyu Castles & Markets",
+  "hero": "photos/shureimon.jpg",
+  "days": [
+   {
+    "t": "Shuri & Ryukyu Kingdom",
+    "s": "Shuri Castle · Tamaudun · Shikinaen Garden"
+   },
+   {
+    "t": "Kokusai Street & Markets",
+    "s": "Kokusai Street · Makishi Market · Tsuboya · Prefectural Museum"
+   },
+   {
+    "t": "Shrine & Gardens",
+    "s": "Naminoue Shrine · Fukushuen Garden"
+   }
+  ],
+  "tips": [
+   "<b>Monorail:</b> the Yui Rail links the airport, Kokusai Street and Shuri",
+   "<b>Sun:</b> bring sunscreen and water all year round",
+   "<b>Eat:</b> try Okinawa soba and goya champuru",
+   "<b>Car:</b> rent one for the north of the island"
+  ],
+  "caption": "Naha in 3 days 🇯🇵 Tourist map of Okinawa's capital and the old Ryukyu Kingdom\n\nDay 1 – Shuri & Ryukyu Kingdom: the Shureimon gate and Shuri Castle, the royal mausoleum of Tamaudun and the Shikinaen royal garden\nDay 2 – Kokusai Street & Markets: shopping on Kokusai Street, lunch at the Makishi Public Market, the pottery lanes of Tsuboya and the Okinawa Prefectural Museum\nDay 3 – Shrine & Gardens: Naminoue Shrine on its cliff above the beach and the Chinese-style Fukushuen Garden\n\nDid you know? Shuri Castle, Tamaudun and Shikinaen are part of the Gusuku Sites of the Kingdom of Ryukyu, a UNESCO World Heritage Site since 2000. Tsuboya has been a pottery district since the 17th century.\n\nTip: rent a car for the Churaumi Aquarium, Cape Manzamo and the Kouri Bridge in the north.\n\nSave this map for your Japan trip 💕",
+  "tags": "#Naha #Okinawa #Japan #JapanTravel #OkinawaTravel",
+  "stops": [
+   {
+    "name": "Shuri Castle",
+    "day": 1,
+    "geo": "Shureimon",
+    "photo": "photos/shureimon.jpg",
+    "blurb": "Royal castle of the Ryukyu Kingdom, entered by the Shureimon gate"
+   },
+   {
+    "name": "Tamaudun",
+    "day": 1,
+    "geo": "Tamaudun",
+    "photo": "photos/tamaudun.jpg",
+    "blurb": "Stone royal mausoleum of the Ryukyu kings"
+   },
+   {
+    "name": "Shikinaen Garden",
+    "day": 1,
+    "geo": "Shikinaen",
+    "photo": "photos/shikina-en.jpg",
+    "blurb": "Royal villa garden with a pond and stone bridges"
+   },
+   {
+    "name": "Kokusai Street",
+    "day": 2,
+    "geo": "Kokusai-dori, Naha",
+    "photo": null,
+    "blurb": "Naha's lively main street of shops and restaurants"
+   },
+   {
+    "name": "Makishi Market",
+    "day": 2,
+    "geo": "Makishi Public Market",
+    "photo": null,
+    "blurb": "Public market famous for colourful local fish"
+   },
+   {
+    "name": "Tsuboya",
+    "day": 2,
+    "geo": "Tsuboya Yachimun Street",
+    "photo": null,
+    "blurb": "Stone-paved pottery lanes lined with kilns and shops"
+   },
+   {
+    "name": "Prefectural Museum",
+    "day": 2,
+    "geo": "Okinawa Prefectural Museum",
+    "photo": "photos/okinawa-prefectural-museum.jpg",
+    "blurb": "Museum of Okinawan history, culture and art"
+   },
+   {
+    "name": "Naminoue Shrine",
+    "day": 3,
+    "geo": "Naminoue Shrine",
+    "photo": "photos/naminoue-shrine.jpg",
+    "blurb": "Shinto shrine perched on a cliff above the sea"
+   },
+   {
+    "name": "Fukushuen Garden",
+    "day": 3,
+    "geo": "Fukushuen, Naha",
+    "photo": null,
+    "blurb": "Chinese-style garden with pavilions and waterfalls"
+   }
+  ],
+  "nearby": {
+   "center": "Kokusai-dori, Naha",
+   "items": [
+    {
+     "name": "Sefa-utaki",
+     "geo": "Sefa-utaki",
+     "photo": "photos/sefa-utaki.jpg",
+     "blurb": "Sacred Ryukyu worship site among forest rocks"
+    },
+    {
+     "name": "Nakagusuku Castle",
+     "geo": "Nakagusuku Castle",
+     "photo": "photos/nakagusuku-castle.jpg",
+     "blurb": "Hilltop Ryukyu castle ruins with curved stone walls"
+    },
+    {
+     "name": "Katsuren Castle",
+     "geo": "Katsuren Castle",
+     "photo": "photos/katsuren-castle.jpg",
+     "blurb": "Hilltop castle ruins with sweeping sea views"
+    },
+    {
+     "name": "Cape Manzamo",
+     "geo": "Cape Manzamo",
+     "photo": "photos/cape-manzamo.jpg",
+     "blurb": "Grassy cliff top with an elephant-trunk rock"
+    },
+    {
+     "name": "Cape Hedo",
+     "geo": "Cape Hedo",
+     "photo": "photos/cape-hedo.jpg",
+     "blurb": "Wild northern tip of Okinawa Island"
+    }
+   ],
+   "tips": [
+    "<b>Car:</b> the easiest way to explore the island",
+    "<b>Combine:</b> Manzamo, Churaumi and Kouri fit one long day north",
+    "<b>Ferry:</b> book Kerama ferries ahead in summer",
+    "<b>Weather:</b> check typhoon forecasts in late summer"
+   ]
+  },
+  "tags_all": "#Naha #Okinawa #Japan #JapanTravel #OkinawaTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  }
 ]

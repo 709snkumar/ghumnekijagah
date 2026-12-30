@@ -48,6 +48,7 @@ Copenhagen, Stockholm, Budapest, Hiroshima, Hokkaido, Nara...). Copy the shape o
 - `theme`: classic | sunset | ocean | sakura (Japan only) | royal | forest. `region`, `flag`, `title:[ "X In", "N Days"]`,
   `ribbon`, `hero` (photo path), `tips` (4 short lines, `<b>Label:</b> text`), `caption`, `tags`, `tags_all`
   (= tags + " #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap").
+- Optional `avoid_styles: ["map", ...]` stops a layout being picked for that entry (use when photos are too few for it).
 - Each stop: `name`, `day`, `geo` (exact key in geo.json), `photo` (`photos/<slug>.jpg` or null).
 Steps: `python3 tools/geocode.py "<query>" ...` → check every coordinate is really that place (fix by hand if
 not; Nominatim sometimes returns a county or another city). `python3 tools/fetch_photo.py "<Wikipedia title>" ...`

@@ -603,77 +603,88 @@
     "geo": "Milan, Italy",
     "day": 1,
     "daytxt": "Day 1",
-    "photo": "photos/eu-milan-duomo.jpg"
+    "photo": "photos/eu-milan-duomo.jpg",
+    "blurb": "Gothic Duomo and Leonardo's Last Supper"
    },
    {
     "name": "Lake Como",
     "geo": "Bellagio, Como",
     "day": 2,
     "daytxt": "Day 2",
-    "photo": "photos/eu-lake-como.jpg"
+    "photo": "photos/eu-lake-como.jpg",
+    "blurb": "Alpine lake lined with villas and pastel villages"
    },
    {
     "name": "Verona",
     "geo": "Verona, Italy",
     "day": 3,
     "daytxt": "Day 3",
-    "photo": "photos/eu-verona-arena.jpg"
+    "photo": "photos/eu-verona-arena.jpg",
+    "blurb": "Roman Arena and the city of Romeo and Juliet"
    },
    {
     "name": "Venice",
     "geo": "Venice, Italy",
     "day": 4,
     "daytxt": "Day 4–5",
-    "photo": "photos/eu-venice.jpg"
+    "photo": "photos/eu-venice.jpg",
+    "blurb": "Canal city built on islands in a lagoon"
    },
    {
     "name": "Florence",
     "geo": "Florence, Italy",
     "day": 6,
     "daytxt": "Day 6–7",
-    "photo": "photos/eu-florence-duomo.jpg"
+    "photo": "photos/eu-florence-duomo.jpg",
+    "blurb": "Renaissance art and Brunelleschi's cathedral dome"
    },
    {
     "name": "Pisa",
     "geo": "Pisa, Italy",
     "day": 8,
     "daytxt": "Day 8",
-    "photo": "photos/eu-leaning-tower-pisa.jpg"
+    "photo": "photos/eu-leaning-tower-pisa.jpg",
+    "blurb": "The famous Leaning Tower on the Field of Miracles"
    },
    {
     "name": "Cinque Terre",
     "geo": "Vernazza, Italy",
     "day": 8,
     "daytxt": "Day 8",
-    "photo": "photos/eu-cinque-terre.jpg"
+    "photo": "photos/eu-cinque-terre.jpg",
+    "blurb": "Five colourful cliffside villages on the coast"
    },
    {
     "name": "Siena",
     "geo": "Siena, Italy",
     "day": 9,
     "daytxt": "Day 9",
-    "photo": "photos/eu-siena-cathedral.jpg"
+    "photo": "photos/eu-siena-cathedral.jpg",
+    "blurb": "Medieval city around the shell-shaped Piazza del Campo"
    },
    {
     "name": "Rome",
     "geo": "Rome, Italy",
     "day": 10,
     "daytxt": "Day 10–12",
-    "photo": "photos/eu-rome-colosseum.jpg"
+    "photo": "photos/eu-rome-colosseum.jpg",
+    "blurb": "Colosseum, Roman Forum and the Vatican"
    },
    {
     "name": "Pompeii",
     "geo": "Pompeii archaeological park",
     "day": 13,
     "daytxt": "Day 13",
-    "photo": "photos/eu-pompei-ruins.jpg"
+    "photo": "photos/eu-pompei-ruins.jpg",
+    "blurb": "Roman city buried by Vesuvius in AD 79"
    },
    {
     "name": "Amalfi Coast",
     "geo": "Positano, Italy",
     "day": 14,
     "daytxt": "Day 14",
-    "photo": "photos/eu-positano.jpg"
+    "photo": "photos/eu-positano.jpg",
+    "blurb": "Cliffside towns above the Tyrrhenian Sea"
    }
   ],
   "days": [
@@ -2610,56 +2621,64 @@
     "day": 1,
     "geo": "Zürich",
     "photo": "photos/wp-z-rich.jpg",
-    "daytxt": "Day 1"
+    "daytxt": "Day 1",
+    "blurb": "Lakeside city with a medieval old town on the Limmat river"
    },
    {
     "name": "Lucerne",
     "day": 2,
     "geo": "Kapellbrücke, Luzern",
     "photo": "photos/wp-chapel-bridge.jpg",
-    "daytxt": "Day 2"
+    "daytxt": "Day 2",
+    "blurb": "Chapel Bridge, a 14th-century covered wooden bridge"
    },
    {
     "name": "Bern",
     "day": 3,
     "geo": "Bern",
     "photo": "photos/wp-zytglogge.jpg",
-    "daytxt": "Day 3"
+    "daytxt": "Day 3",
+    "blurb": "Capital with a UNESCO-listed old town and Zytglogge clock tower"
    },
    {
     "name": "Interlaken",
     "day": 3,
     "geo": "Interlaken",
     "photo": "photos/wp-interlaken.jpg",
-    "daytxt": "Day 3"
+    "daytxt": "Day 3",
+    "blurb": "Resort town between Lake Thun and Lake Brienz"
    },
    {
     "name": "Lauterbrunnen",
     "day": 4,
     "geo": "Lauterbrunnen",
     "photo": "photos/wp-lauterbrunnen.jpg",
-    "daytxt": "Day 4"
+    "daytxt": "Day 4",
+    "blurb": "Cliff-lined valley with Staubbach Falls"
    },
    {
     "name": "Zermatt",
     "day": 5,
     "geo": "Zermatt",
     "photo": "photos/wp-matterhorn.jpg",
-    "daytxt": "Day 5–6"
+    "daytxt": "Day 5–6",
+    "blurb": "Car-free village at the foot of the Matterhorn"
    },
    {
     "name": "Montreux",
     "day": 7,
     "geo": "Château de Chillon",
     "photo": "photos/wp-chillon-castle.jpg",
-    "daytxt": "Day 7"
+    "daytxt": "Day 7",
+    "blurb": "Lake Geneva town by the medieval Château de Chillon"
    },
    {
     "name": "Geneva",
     "day": 8,
     "geo": "Genève",
     "photo": "photos/wp-jet-d-eau.jpg",
-    "daytxt": "Day 8"
+    "daytxt": "Day 8",
+    "blurb": "Lakeside city with the Jet d'Eau fountain"
    }
   ],
   "route": [
@@ -14029,5 +14048,448 @@
    ]
   },
   "tags_all": "#Naha #Okinawa #Japan #JapanTravel #OkinawaTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "riga",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "royal",
+  "flag": "🇱🇻",
+  "title": [
+   "Riga In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Old Town, Spires & Art Nouveau",
+  "hero": "photos/riga.jpg",
+  "days": [
+   {
+    "t": "Old Town Squares",
+    "s": "House of the Blackheads · St Peter's Church · Riga Cathedral · Three Brothers"
+   },
+   {
+    "t": "Towers & Gates",
+    "s": "Riga Castle · Swedish Gate · Powder Tower · Freedom Monument"
+   },
+   {
+    "t": "Art Nouveau & Market",
+    "s": "Alberta Street · Bastion Hill · National Opera · Central Market"
+   }
+  ],
+  "tips": [
+   "<b>Walk:</b> the old town is compact and best explored on foot",
+   "<b>View:</b> St Peter's Church tower has a lift to a viewing deck",
+   "<b>Architecture:</b> look up on Alberta and Elizabetes streets",
+   "<b>Day trip:</b> the Jūrmala beaches are a short train ride away"
+  ],
+  "caption": "Riga in 3 days 🇱🇻 Tourist map of the Latvian capital\n\nDay 1 – Old Town Squares: the House of the Blackheads, St Peter's Church, Riga Cathedral and the Three Brothers houses\nDay 2 – Towers & Gates: Riga Castle, the Swedish Gate, the Powder Tower and the Freedom Monument\nDay 3 – Art Nouveau & Market: the façades of Alberta Street, Bastion Hill park, the National Opera and the Central Market in its old Zeppelin hangars\n\nDid you know? The historic centre of Riga is a UNESCO World Heritage Site, and the city has one of the largest collections of Art Nouveau buildings in Europe. The Freedom Monument was unveiled in 1935.\n\nTip: Sigulda, Turaida Castle and Rundāle Palace are easy day trips from the city.\n\nSave this map for your Latvia trip 💕",
+  "tags": "#Riga #Latvia #LatviaTravel #Baltics #Europe #EuropeTravel",
+  "stops": [
+   {
+    "name": "House of the Blackheads",
+    "day": 1,
+    "geo": "Melngalvju nams, Rīga",
+    "photo": "photos/house-of-the-blackheads-riga.jpg",
+    "blurb": "Ornate guild house on Town Hall Square, rebuilt in 1999"
+   },
+   {
+    "name": "St Peter's Church",
+    "day": 1,
+    "geo": "Rīgas Svētā Pētera baznīca",
+    "photo": "photos/st-peter-s-church-riga.jpg",
+    "blurb": "Gothic church whose tall spire overlooks the old town"
+   },
+   {
+    "name": "Riga Cathedral",
+    "day": 1,
+    "geo": "Rīgas Doms",
+    "photo": "photos/riga-cathedral.jpg",
+    "blurb": "Medieval cathedral famous for its huge pipe organ"
+   },
+   {
+    "name": "Three Brothers",
+    "day": 1,
+    "geo": "Trīs brāļi, Rīga",
+    "photo": null,
+    "blurb": "Three old houses side by side, the oldest from the 15th century"
+   },
+   {
+    "name": "Riga Castle",
+    "day": 2,
+    "geo": "Rīgas pils",
+    "photo": "photos/riga-castle.jpg",
+    "blurb": "Riverside castle, home of the President of Latvia"
+   },
+   {
+    "name": "Swedish Gate",
+    "day": 2,
+    "geo": "Zviedru vārti, Rīga",
+    "photo": null,
+    "blurb": "The only surviving gate of the old city walls"
+   },
+   {
+    "name": "Powder Tower",
+    "day": 2,
+    "geo": "Pulvertornis, Rīga",
+    "photo": "photos/powder-tower-riga.jpg",
+    "blurb": "Round tower left from the medieval fortifications"
+   },
+   {
+    "name": "Freedom Monument",
+    "day": 2,
+    "geo": "Brīvības piemineklis, Rīga",
+    "photo": "photos/freedom-monument-riga.jpg",
+    "blurb": "1935 monument topped by Liberty holding three stars"
+   },
+   {
+    "name": "Alberta Street",
+    "day": 3,
+    "geo": "Alberta iela, Rīga",
+    "photo": "photos/art-nouveau-architecture-in-riga.jpg",
+    "blurb": "Street lined with richly decorated Art Nouveau façades"
+   },
+   {
+    "name": "Bastion Hill",
+    "day": 3,
+    "geo": "Bastejkalns, Rīga",
+    "photo": null,
+    "blurb": "Canal-side park with a small hill and bridges"
+   },
+   {
+    "name": "National Opera",
+    "day": 3,
+    "geo": "Latvijas Nacionālā opera",
+    "photo": "photos/latvian-national-opera.jpg",
+    "blurb": "19th-century opera house beside the city canal park"
+   },
+   {
+    "name": "Central Market",
+    "day": 3,
+    "geo": "Rīgas Centrāltirgus",
+    "photo": "photos/riga-central-market.jpg",
+    "blurb": "Market halls built from old Zeppelin hangars"
+   }
+  ],
+  "tags_all": "#Riga #Latvia #LatviaTravel #Baltics #Europe #EuropeTravel #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "bristol",
+  "region": "UK",
+  "kind": "city",
+  "theme": "ocean",
+  "flag": "🇬🇧",
+  "title": [
+   "Bristol In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Harbourside, Brunel & Clifton",
+  "hero": "photos/bristol.jpg",
+  "days": [
+   {
+    "t": "Harbourside",
+    "s": "SS Great Britain · M Shed · Bristol Aquarium · Queen Square"
+   },
+   {
+    "t": "Old City & Hills",
+    "s": "St Nicholas Market · St Mary Redcliffe · Cathedral · Cabot Tower"
+   },
+   {
+    "t": "Clifton",
+    "s": "Wills Memorial Building · Museum · Royal York Crescent · Suspension Bridge"
+   }
+  ],
+  "tips": [
+   "<b>Ferry:</b> harbour ferries link the main waterfront sights",
+   "<b>View:</b> climb Cabot Tower on Brandon Hill for city views",
+   "<b>Walk:</b> Clifton is hilly, wear comfortable shoes",
+   "<b>Day trip:</b> Bath is a short train ride away"
+  ],
+  "caption": "Bristol in 3 days 🇬🇧 Tourist map of England's harbour city\n\nDay 1 – Harbourside: Brunel's SS Great Britain, the M Shed museum, the aquarium and Georgian Queen Square\nDay 2 – Old City & Hills: St Nicholas Market, St Mary Redcliffe, Bristol Cathedral and Cabot Tower on Brandon Hill\nDay 3 – Clifton: the Wills Memorial Building, Bristol Museum & Art Gallery, Royal York Crescent and the Clifton Suspension Bridge\n\nDid you know? The Clifton Suspension Bridge, designed by Isambard Kingdom Brunel, opened in 1864. His SS Great Britain was launched in Bristol in 1843.\n\nTip: Bath, Wells and Cheddar Gorge are easy day trips from the city.\n\nSave this map for your England trip 💕",
+  "tags": "#Bristol #England #UK #UKTravel #VisitEngland",
+  "stops": [
+   {
+    "name": "SS Great Britain",
+    "day": 1,
+    "geo": "SS Great Britain",
+    "photo": "photos/ss-great-britain.jpg",
+    "blurb": "Brunel's pioneering iron steamship, launched in 1843"
+   },
+   {
+    "name": "M Shed",
+    "day": 1,
+    "geo": "M Shed",
+    "photo": null,
+    "blurb": "Free museum of Bristol life in a harbourside transit shed"
+   },
+   {
+    "name": "Bristol Aquarium",
+    "day": 1,
+    "geo": "Bristol Aquarium",
+    "photo": null,
+    "blurb": "Harbourside aquarium with an underwater tunnel"
+   },
+   {
+    "name": "Queen Square",
+    "day": 1,
+    "geo": "Queen Square, Bristol",
+    "photo": "photos/queen-square-bristol.jpg",
+    "blurb": "Large Georgian square with tree-lined paths"
+   },
+   {
+    "name": "St Nicholas Market",
+    "day": 2,
+    "geo": "St Nicholas Market, Bristol",
+    "photo": null,
+    "blurb": "Historic covered market in the old Corn Exchange area"
+   },
+   {
+    "name": "St Mary Redcliffe",
+    "day": 2,
+    "geo": "St Mary Redcliffe",
+    "photo": null,
+    "blurb": "Grand Gothic parish church with a soaring spire"
+   },
+   {
+    "name": "Bristol Cathedral",
+    "day": 2,
+    "geo": "Bristol Cathedral",
+    "photo": "photos/bristol-cathedral.jpg",
+    "blurb": "Cathedral on College Green with a medieval hall church choir"
+   },
+   {
+    "name": "Cabot Tower",
+    "day": 2,
+    "geo": "Cabot Tower, Bristol",
+    "photo": null,
+    "blurb": "1890s tower on Brandon Hill with views over the city"
+   },
+   {
+    "name": "Wills Memorial Building",
+    "day": 3,
+    "geo": "Wills Memorial Building",
+    "photo": "photos/wills-memorial-building.jpg",
+    "blurb": "Neo-Gothic university tower at the top of Park Street"
+   },
+   {
+    "name": "Museum & Art Gallery",
+    "day": 3,
+    "geo": "Bristol Museum and Art Gallery",
+    "photo": "photos/bristol-museum-art-gallery.jpg",
+    "blurb": "Free museum of art, natural history and archaeology"
+   },
+   {
+    "name": "Royal York Crescent",
+    "day": 3,
+    "geo": "Royal York Crescent, Bristol",
+    "photo": "photos/royal-york-crescent.jpg",
+    "blurb": "Long Georgian terrace of pastel houses in Clifton"
+   },
+   {
+    "name": "Clifton Suspension Bridge",
+    "day": 3,
+    "geo": "Clifton Suspension Bridge",
+    "photo": null,
+    "blurb": "Brunel-designed bridge over the Avon Gorge, opened 1864"
+   }
+  ],
+  "nearby": {
+   "center": "Queen Square, Bristol",
+   "items": [
+    {
+     "name": "Bath",
+     "geo": "Bath Abbey",
+     "photo": "photos/bath-abbey.jpg",
+     "blurb": "Roman Baths, Bath Abbey and Georgian crescents"
+    },
+    {
+     "name": "Wells",
+     "geo": "Wells Cathedral",
+     "photo": "photos/wells-cathedral.jpg",
+     "blurb": "Small cathedral city with a famous Gothic west front"
+    },
+    {
+     "name": "Glastonbury Tor",
+     "geo": "Glastonbury Tor",
+     "photo": "photos/glastonbury-tor.jpg",
+     "blurb": "Hill crowned by the tower of St Michael's church"
+    },
+    {
+     "name": "Tintern Abbey",
+     "geo": "Tintern Abbey",
+     "photo": "photos/tintern-abbey.jpg",
+     "blurb": "Ruined Cistercian abbey in the Wye Valley, Wales"
+    },
+    {
+     "name": "Lacock",
+     "geo": "Lacock",
+     "photo": "photos/lacock.jpg",
+     "blurb": "National Trust village with a medieval abbey"
+    },
+    {
+     "name": "Castle Combe",
+     "geo": "Castle Combe",
+     "photo": "photos/castle-combe.jpg",
+     "blurb": "Cotswold village of honey-coloured stone cottages"
+    },
+    {
+     "name": "Stonehenge",
+     "geo": "Stonehenge",
+     "photo": "photos/stonehenge.jpg",
+     "blurb": "Prehistoric stone circle, a UNESCO World Heritage Site"
+    }
+   ],
+   "tips": [
+    "<b>Train:</b> Bath is a short, frequent train ride",
+    "<b>Car:</b> Wells and Glastonbury Tor pair well on one day",
+    "<b>Combine:</b> Lacock and Castle Combe are close to each other",
+    "<b>Walk:</b> wear sturdy shoes to climb Glastonbury Tor"
+   ]
+  },
+  "tags_all": "#Bristol #England #UK #UKTravel #VisitEngland #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "matsumoto",
+  "region": "Japan",
+  "kind": "city",
+  "theme": "sakura",
+  "flag": "🇯🇵",
+  "title": [
+   "Matsumoto In",
+   "2 Days"
+  ],
+  "ribbon": "Tourist Map · Crow Castle & Alpine Gateway",
+  "hero": "photos/matsumoto-castle.jpg",
+  "days": [
+   {
+    "t": "Castle Town",
+    "s": "Matsumoto Castle · Kaichi School · Nawate Street · Yohashira Shrine"
+   },
+   {
+    "t": "Old Streets & Art",
+    "s": "Nakamachi Street · Fukashi Shrine · City Museum of Art"
+   }
+  ],
+  "tips": [
+   "<b>Go early:</b> the castle keep gets busy, arrive at opening",
+   "<b>Shoes:</b> you take them off inside the castle keep",
+   "<b>Stairs:</b> the castle's inner stairs are very steep",
+   "<b>Day trip:</b> Kamikochi is a gateway to the Japanese Alps"
+  ],
+  "caption": "Matsumoto in 2 days 🇯🇵 Tourist map of the castle town of Nagano\n\nDay 1 – Castle Town: Matsumoto Castle, the Kaichi School, the frog-themed Nawate Street and Yohashira Shrine\nDay 2 – Old Streets & Art: the white storehouses of Nakamachi Street, Fukashi Shrine and Matsumoto City Museum of Art\n\nDid you know? Matsumoto Castle's main keep is one of Japan's few original surviving castle keeps and is a designated National Treasure. Its black walls give it the nickname 'Crow Castle'.\n\nTip: Kamikochi, Narai-juku and the Daio Wasabi Farm are easy day trips from the city.\n\nSave this map for your Japan trip 💕",
+  "tags": "#Matsumoto #Nagano #Japan #JapanTravel #VisitJapan",
+  "stops": [
+   {
+    "name": "Matsumoto Castle",
+    "day": 1,
+    "geo": "Matsumoto Castle",
+    "photo": "photos/matsumoto-castle.jpg",
+    "blurb": "Black-walled castle keep, a designated National Treasure"
+   },
+   {
+    "name": "Kaichi School",
+    "day": 1,
+    "geo": "Kaichi School",
+    "photo": "photos/kaichi-school.jpg",
+    "blurb": "1876 Western-style school building, now a museum"
+   },
+   {
+    "name": "Nawate Street",
+    "day": 1,
+    "geo": "Nawate Street, Matsumoto",
+    "photo": null,
+    "blurb": "Riverside lane of small shops with a frog theme"
+   },
+   {
+    "name": "Yohashira Shrine",
+    "day": 1,
+    "geo": "Yohashira Shrine",
+    "photo": null,
+    "blurb": "Shinto shrine beside Nawate Street"
+   },
+   {
+    "name": "Nakamachi Street",
+    "day": 2,
+    "geo": "Nakamachi, Matsumoto",
+    "photo": null,
+    "blurb": "Street of white-walled old storehouses"
+   },
+   {
+    "name": "Fukashi Shrine",
+    "day": 2,
+    "geo": "Fukashi Shrine",
+    "photo": null,
+    "blurb": "Local shrine dedicated to Sugawara no Michizane"
+   },
+   {
+    "name": "City Museum of Art",
+    "day": 2,
+    "geo": "Matsumoto City Museum of Art",
+    "photo": null,
+    "blurb": "Museum with works by Matsumoto-born Yayoi Kusama"
+   }
+  ],
+  "nearby": {
+   "center": "Matsumoto Castle",
+   "items": [
+    {
+     "name": "Kamikochi",
+     "geo": "Kamikochi",
+     "photo": "photos/kamikochi.jpg",
+     "blurb": "Alpine valley with river walks below high peaks"
+    },
+    {
+     "name": "Narai-juku",
+     "geo": "Narai-juku",
+     "photo": "photos/narai-juku.jpg",
+     "blurb": "Old post town on the Nakasendo with wooden inns"
+    },
+    {
+     "name": "Tsumago-juku",
+     "geo": "Tsumago-juku",
+     "photo": "photos/tsumago-juku.jpg",
+     "blurb": "Preserved Edo-period post town in the Kiso Valley"
+    },
+    {
+     "name": "Magome-juku",
+     "geo": "Magome-juku",
+     "photo": "photos/magome-juku.jpg",
+     "blurb": "Hillside post town at the start of the Nakasendo trail"
+    },
+    {
+     "name": "Daio Wasabi Farm",
+     "geo": "Daio Wasabi Farm",
+     "photo": "photos/dai-wasabi-farm.jpg",
+     "blurb": "Wasabi fields fed by clear spring water in Azumino"
+    },
+    {
+     "name": "Jigokudani Monkey Park",
+     "geo": "Jigokudani Monkey Park",
+     "photo": "photos/jigokudani-monkey-park.jpg",
+     "blurb": "Snow monkeys bathing in hot springs"
+    },
+    {
+     "name": "Zenko-ji",
+     "geo": "Zenko-ji",
+     "photo": "photos/zenk-ji.jpg",
+     "blurb": "Great Buddhist temple in the city of Nagano"
+    },
+    {
+     "name": "Suwa Taisha",
+     "geo": "Suwa Taisha Kamisha Honmiya",
+     "photo": "photos/suwa-grand-shrine.jpg",
+     "blurb": "One of Japan's oldest shrines, by Lake Suwa"
+    }
+   ],
+   "tips": [
+    "<b>Season:</b> the road into Kamikochi is closed in winter",
+    "<b>Walk:</b> Magome to Tsumago is a classic Nakasendo hike",
+    "<b>Train:</b> the JR Chuo Line runs to Narai-juku",
+    "<b>Book ahead:</b> buses to Kamikochi fill up in peak season"
+   ]
+  },
+  "tags_all": "#Matsumoto #Nagano #Japan #JapanTravel #VisitJapan #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
+  "avoid_styles": [
+   "map",
+   "itinerary"
+  ]
  }
 ]

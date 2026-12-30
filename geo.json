@@ -7654,5 +7654,275 @@
 55.9499402,
 -3.1892573,
 "High Street, Abbeyhill, Old Town, City of Edinburgh, Alba / Scotland, "
+],
+"Brīvības piemineklis, Rīga": [
+56.9515092,
+24.113378,
+"Brīvības piemineklis, Brīvības laukums, Centrs, Centra apkaime, Rīga, "
+],
+"Melngalvju nams, Rīga": [
+56.9471357,
+24.1069161,
+"Melngalvju nams, 7, Mazā Grēcinieku iela, Vecrīga, Latgales apkaime, R"
+],
+"Rīgas Doms": [
+56.9491082,
+24.104738,
+"Rīgas Doms, 6, Herdera laukums, Vecrīga, Latgales apkaime, Rīga, LV-10"
+],
+"Rīgas Svētā Pētera baznīca": [
+56.9475,
+24.1092,
+"St. Peter's Church, Skārņu iela 19, Vecrīga, Rīga (fixed by hand)"
+],
+"Trīs brāļi, Rīga": [
+56.9503492,
+24.1042906,
+"Trīs brāļi, Mazā Pils iela, Vecrīga, Latgales apkaime, Rīga, LV-1010, "
+],
+"Rīgas Centrāltirgus": [
+56.944,
+24.1167,
+"Rīgas Centrāltirgus, Nēģu iela 7, Rīga (fixed by hand)"
+],
+"Alberta iela, Rīga": [
+56.9590091,
+24.1098451,
+"Alberta iela, Centrs, Centra apkaime, Rīga, LV-1010, Latvija"
+],
+"Rīgas pils": [
+56.9510511,
+24.1009729,
+"Rīgas Pils, 3, Pils laukums, Vecrīga, Latgales apkaime, Rīga, LV-1050,"
+],
+"Zviedru vārti, Rīga": [
+56.9514451,
+24.1063783,
+"Zviedru vārti, 7/9, Torņa iela, Vecrīga, Latgales apkaime, Rīga, LV-10"
+],
+"Pulvertornis, Rīga": [
+56.9512224,
+24.1086779,
+"Pulvertornis, Smilšu iela, Vecrīga, Latgales apkaime, Rīga, LV-1050, L"
+],
+"Latvijas Nacionālā opera": [
+56.9493333,
+24.1143724,
+"Latvijas Nacionālā opera un balets, 3, Aspazijas bulvāris, Centrs, Cen"
+],
+"Bastejkalns, Rīga": [
+56.9518934,
+24.1103824,
+"Bastejkalns, Centrs, Centra apkaime, Rīga, LV-1050, Latvija"
+],
+"Doma laukums, Rīga": [
+56.9496496,
+24.1052324,
+"Doma laukums, Vecrīga, Latgales apkaime, Rīga, LV-1050, Latvija"
+],
+"Jūrmala": [
+56.9727164,
+23.7886979,
+"Jūrmala, Latvija"
+],
+"Siguldas pils": [
+57.1666229,
+24.849273,
+"Siguldas viduslaiku pils, Ainas iela, Sigulda, Siguldas novads, LV-215"
+],
+"Turaidas muzejrezervāts": [
+57.1866002,
+24.8516999,
+"Turaidas muzejrezervāts, Turaidas iela, Turaida, Krimuldas pagasts, Si"
+],
+"Rundāles pils": [
+56.4136549,
+24.0244312,
+"Rundāles pils, Pilsrundāle — Svitene — Klieņi, Pilsrundāle, Rundāles p"
+],
+"Cēsu pils": [
+57.3130726,
+25.2704464,
+"Cēsu pils komplekss, Draugu iela, Dubinska, Cēsis, Cēsu novads, LV-410"
+],
+"Ķemeru nacionālais parks": [
+56.9223389,
+23.4614086,
+"Ķemeru nacionālais parks, Latvija"
+],
+"Gūtmaņa ala": [
+57.1761968,
+24.8423603,
+"Gūtmaņa ala, Sigulda, Siguldas novads, LV-2150, Latvija"
+],
+"Clifton Suspension Bridge": [
+51.4549691,
+-2.6278068,
+"Clifton Suspension Bridge, Clifton Village, Hotwells, Bristol, City of"
+],
+"SS Great Britain": [
+51.4491391,
+-2.608328,
+"SS Great Britain, Brunel Square, Canon's Marsh, Spike Island, Bristol,"
+],
+"Bristol Cathedral": [
+51.4516837,
+-2.6006694,
+"Bristol Cathedral, College Green, Old City, Temple Quarter, City Centr"
+],
+"M Shed": [
+51.4473,
+-2.5978,
+"M Shed, Princes Wharf, Bristol (fixed by hand)"
+],
+"St Nicholas Market, Bristol": [
+51.4543268,
+-2.5930489,
+"Saint Nicholas Market, Temple Quarter, City Centre, Bristol, City of B"
+],
+"Cabot Tower, Bristol": [
+51.454029,
+-2.6068181,
+"Cabot Tower, Brandon Hill Lane, Cliftonwood, Spike Island, Bristol, Ci"
+],
+"Bristol Museum and Art Gallery": [
+51.456,
+-2.6055,
+"Bristol Museum & Art Gallery, Queen's Road, Bristol (fixed by hand)"
+],
+"St Mary Redcliffe": [
+51.4483207,
+-2.5896151,
+"St Mary Redcliffe, 12, Colston Parade, Temple Quarter, Redcliffe, Bris"
+],
+"Wills Memorial Building": [
+51.4563553,
+-2.604566,
+"Wills Memorial Building, Queen's Road, Tyndall's Park, City Centre, Br"
+],
+"Queen Square, Bristol": [
+51.4505208,
+-2.5946784,
+"Queen Square, Temple Quarter, City Centre, Bristol, City of Bristol, W"
+],
+"Royal York Crescent, Bristol": [
+51.4537859,
+-2.6211309,
+"Royal York Crescent, Clifton Village, Hotwells, Bristol, City of Brist"
+],
+"Bristol Aquarium": [
+51.4508753,
+-2.599203,
+"Bristol Aquarium, Anchor Road, Old City, Temple Quarter, City Centre, "
+],
+"Wells Cathedral": [
+51.2103879,
+-2.643538,
+"Wells Cathedral, Cathedral Green, Wells, Somerset, England, BA5 2UE, U"
+],
+"Cheddar Gorge": [
+51.2825942,
+-2.7656541,
+"Cheddar Gorge & Caves, Cliff Road, Cheddar, Somerset, England, BS27 3Q"
+],
+"Glastonbury Tor": [
+51.1441926,
+-2.7000374,
+"Glastonbury Tor, Wick, Glastonbury, Somerset, England, United Kingdom"
+],
+"Lacock": [
+51.4214178,
+-2.1193391,
+"Lacock, Wiltshire, England, United Kingdom"
+],
+"Castle Combe": [
+51.4933703,
+-2.2289671,
+"Castle Combe, Wiltshire, England, United Kingdom"
+],
+"Matsumoto Castle": [
+36.2386353,
+137.9688709,
+"松本城, あがたの森通り, 深志一丁目, 丸の内, 葭町, 松本市, 長野県, 390-8507, 日本"
+],
+"Nakamachi, Matsumoto": [
+36.2337986,
+137.9714588,
+"中町通り, 中央三丁目, 丸の内, 葭町, 松本市, 長野県, 390-0874, 日本"
+],
+"Nawate Street, Matsumoto": [
+36.2349,
+137.9718,
+"Nawate-dōri, Ōte, Matsumoto (fixed by hand)"
+],
+"Kaichi School": [
+36.2430494,
+137.9682435,
+"旧開智学校, あがたの森通り, 深志一丁目, 丸の内, 葭町, 松本市, 長野県, 390-8507, 日本"
+],
+"Matsumoto City Museum of Art": [
+36.2315567,
+137.9766471,
+"松本市美術館, あがたの森通り, 深志一丁目, 丸の内, 葭町, 松本市, 長野県, 390-0811, 日本"
+],
+"Yohashira Shrine": [
+36.2348929,
+137.970364,
+"四柱神社, あがたの森通り, 深志一丁目, 丸の内, 葭町, 松本市, 長野県, 390-8507, 日本"
+],
+"Japan Ukiyo-e Museum": [
+36.2318866,
+137.9345921,
+"日本浮世絵博物館, 国道158号, 渚一丁目, 大字宮渕, 松本市, 長野県, 390-0852, 日本"
+],
+"Alps Park, Matsumoto": [
+36.2629208,
+137.9540774,
+"Alps Park, 国道254号, 大字島内, 松本市, 長野県, 390-0861, 日本"
+],
+"Fukashi Shrine": [
+36.229769,
+137.973653,
+"深志神社, あがたの森通り, 深志一丁目, 丸の内, 葭町, 松本市, 長野県, 390-8507, 日本"
+],
+"Matsumoto Station": [
+36.2307332,
+137.9644409,
+"松本, 松本駅, 深志一丁目, 丸の内, 葭町, 松本市, 長野県, 390-0863, 日本"
+],
+"Kamikochi": [
+36.2462449,
+137.6355354,
+"上高地, 国道158号, 松本市, 長野県, 日本"
+],
+"Narai-juku": [
+35.9681408,
+137.8142586,
+"奈良井宿, 国道361号, 塩尻市, 木曽郡, 長野県, 399-6201, 日本"
+],
+"Tsumago-juku": [
+35.5769907,
+137.595421,
+"妻籠宿, 妻籠, 吾妻, 南木曽町, 木曽郡, 長野県, 399-5301, 日本"
+],
+"Daio Wasabi Farm": [
+36.3386266,
+137.9099429,
+"大王わさび農場, 松本糸魚川連絡道路;安曇野道路, 明科七貴, 安曇野市, 長野県, 399-7104, 日本"
+],
+"Jigokudani Monkey Park": [
+36.7328117,
+138.4623185,
+"地獄谷野猿公苑, 平穏, 山ノ内町, 下高井郡, 長野県, 381-0401, 日本"
+],
+"Zenko-ji": [
+36.6617,
+138.1876,
+"Zenkō-ji, Motoyoshi-chō, Nagano (fixed by hand)"
+],
+"Suwa Taisha Kamisha Honmiya": [
+35.99849,
+138.1190236,
+"諏訪大社上社本宮, 南町, 諏訪市, 長野県, 日本"
 ]
 }

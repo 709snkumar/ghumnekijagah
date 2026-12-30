@@ -1767,5 +1767,61 @@
   "id": "zurich",
   "theme": "forest",
   "style": "places"
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "2026-12-31T00:00:00+05:30",
+  "id": "bristol",
+  "theme": "ocean",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "2026-12-31T03:00:00+05:30",
+  "id": "matsumoto",
+  "theme": "sakura",
+  "style": "near"
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "2026-12-31T06:00:00+05:30",
+  "id": "riga",
+  "theme": "royal",
+  "style": "places"
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "2026-12-31T09:00:00+05:30",
+  "id": "boston",
+  "theme": "forest",
+  "style": "itinerary"
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "2026-12-31T12:00:00+05:30",
+  "id": "amsterdam",
+  "theme": "classic",
+  "style": "spokes"
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "2026-12-31T15:00:00+05:30",
+  "id": "edinburgh",
+  "theme": "ocean",
+  "style": "places"
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "2026-12-31T18:00:00+05:30",
+  "id": "athens",
+  "theme": "sunset",
+  "style": "map"
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "2026-12-31T21:00:00+05:30",
+  "id": "portland",
+  "theme": "classic",
+  "style": "map"
  }
 ]

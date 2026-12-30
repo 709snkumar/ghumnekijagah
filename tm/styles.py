@@ -33,6 +33,7 @@ def blurb_stops(P):
 
 
 def can(P, style):
+    if style in P.get('avoid_styles', []): return False   # per-entry opt-out (e.g. too few city photos for a map)
     if style == 'places': return len(blurb_stops(P)) >= 6
     if style == 'near': return len([x for x in (P.get('nearby') or {}).get('items', []) if os.path.exists(SP + x['photo'])]) >= 6
     if style == 'itinerary': return len(P['days']) <= 5

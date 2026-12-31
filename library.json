@@ -1363,49 +1363,56 @@
     "day": 1,
     "geo": "San Francisco, California",
     "photo": "photos/wp-golden-gate-bridge.jpg",
-    "daytxt": "Day 1–2"
+    "daytxt": "Day 1–2",
+    "blurb": "Golden Gate Bridge, cable cars and views of Alcatraz"
    },
    {
     "name": "Yosemite",
     "day": 3,
     "geo": "Yosemite Valley",
     "photo": "photos/wp-yosemite-valley.jpg",
-    "daytxt": "Day 3–4"
+    "daytxt": "Day 3–4",
+    "blurb": "Granite cliffs, giant sequoias and tall waterfalls"
    },
    {
     "name": "Monterey",
     "day": 5,
     "geo": "Monterey, California",
     "photo": "photos/wp-monterey-bay-aquarium.jpg",
-    "daytxt": "Day 5"
+    "daytxt": "Day 5",
+    "blurb": "Bay town known for Cannery Row and its aquarium"
    },
    {
     "name": "Big Sur",
     "day": 6,
     "geo": "Bixby Creek Bridge",
     "photo": "photos/wp-bixby-creek-bridge.jpg",
-    "daytxt": "Day 6"
+    "daytxt": "Day 6",
+    "blurb": "Dramatic coast road crossing Bixby Creek Bridge"
    },
    {
     "name": "Santa Barbara",
     "day": 7,
     "geo": "Santa Barbara, California",
     "photo": "photos/wp-mission-santa-barbara.jpg",
-    "daytxt": "Day 7"
+    "daytxt": "Day 7",
+    "blurb": "Spanish-style seaside city with a historic mission"
    },
    {
     "name": "Los Angeles",
     "day": 8,
     "geo": "Los Angeles, California",
     "photo": "photos/wp-hollywood-sign.jpg",
-    "daytxt": "Day 8–9"
+    "daytxt": "Day 8–9",
+    "blurb": "Hollywood, beaches and Griffith Observatory"
    },
    {
     "name": "San Diego",
     "day": 10,
     "geo": "San Diego, California",
     "photo": null,
-    "daytxt": "Day 10"
+    "daytxt": "Day 10",
+    "blurb": "Balboa Park, beaches and the Gaslamp Quarter"
    }
   ],
   "route": [
@@ -1899,63 +1906,72 @@
     "day": 1,
     "geo": "London",
     "photo": "photos/wp-palace-of-westminster.jpg",
-    "daytxt": "Day 1–2"
+    "daytxt": "Day 1–2",
+    "blurb": "Westminster, the Tower and world-class museums"
    },
    {
     "name": "Windsor Castle",
     "day": 3,
     "geo": "Windsor Castle",
     "photo": "photos/wp-windsor-castle.jpg",
-    "daytxt": "Day 3"
+    "daytxt": "Day 3",
+    "blurb": "One of the oldest royal residences still in use"
    },
    {
     "name": "Stonehenge",
     "day": 4,
     "geo": "Stonehenge",
     "photo": "photos/wp-stonehenge.jpg",
-    "daytxt": "Day 4"
+    "daytxt": "Day 4",
+    "blurb": "Prehistoric stone circle, a UNESCO World Heritage Site"
    },
    {
     "name": "Bath",
     "day": 4,
     "geo": "Bath, Somerset",
     "photo": "photos/wp-roman-baths-bath.jpg",
-    "daytxt": "Day 4"
+    "daytxt": "Day 4",
+    "blurb": "Roman Baths and Georgian crescents, a UNESCO city"
    },
    {
     "name": "Cotswolds",
     "day": 5,
     "geo": "Bibury",
     "photo": "photos/wp-bibury.jpg",
-    "daytxt": "Day 5"
+    "daytxt": "Day 5",
+    "blurb": "Honey-coloured stone villages such as Bibury"
    },
    {
     "name": "Oxford",
     "day": 6,
     "geo": "Oxford",
     "photo": "photos/wp-radcliffe-camera.jpg",
-    "daytxt": "Day 6"
+    "daytxt": "Day 6",
+    "blurb": "University city with the domed Radcliffe Camera"
    },
    {
     "name": "Stratford-upon-Avon",
     "day": 7,
     "geo": "Stratford-upon-Avon",
     "photo": null,
-    "daytxt": "Day 7"
+    "daytxt": "Day 7",
+    "blurb": "Shakespeare's birthplace on the River Avon"
    },
    {
     "name": "York",
     "day": 8,
     "geo": "York",
     "photo": "photos/wp-york-minster.jpg",
-    "daytxt": "Day 8–9"
+    "daytxt": "Day 8–9",
+    "blurb": "Medieval walls, the Shambles and York Minster"
    },
    {
     "name": "Lake District",
     "day": 10,
     "geo": "Bowness-on-Windermere",
     "photo": "photos/wp-windermere.jpg",
-    "daytxt": "Day 10"
+    "daytxt": "Day 10",
+    "blurb": "Lakes and fells, a UNESCO World Heritage Site"
    }
   ],
   "route": [
@@ -14491,5 +14507,497 @@
    "map",
    "itinerary"
   ]
+ },
+ {
+  "id": "bergen",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "forest",
+  "flag": "🇳🇴",
+  "title": [
+   "Bergen In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Bryggen, Mountains & Fjords",
+  "hero": "photos/bergen.jpg",
+  "days": [
+   {
+    "t": "Bryggen & Fortress",
+    "s": "Bryggen · St Mary's Church · Bergenhus · Haakon's Hall · Rosenkrantz Tower"
+   },
+   {
+    "t": "City & Mountains",
+    "s": "Fish Market · Cathedral · Fløibanen · KODE · Aquarium · Ulriken"
+   },
+   {
+    "t": "Grieg & Old Bergen",
+    "s": "Troldhaugen · Fantoft Stave Church · Old Bergen Museum"
+   }
+  ],
+  "tips": [
+   "<b>Funicular:</b> ride Fløibanen up and walk down through the forest",
+   "<b>Rain:</b> Bergen is famously wet, pack a waterproof jacket",
+   "<b>View:</b> the Ulriken cable car climbs the highest city mountain",
+   "<b>Day trip:</b> the Flåm Railway and fjord cruises are a train ride away"
+  ],
+  "caption": "Bergen in 3 days 🇳🇴 Tourist map of Norway's gateway to the fjords\n\nDay 1 – Bryggen & Fortress: the colourful Hanseatic wharf of Bryggen, St Mary's Church, Bergenhus Fortress, Haakon's Hall and the Rosenkrantz Tower\nDay 2 – City & Mountains: the Fish Market, Bergen Cathedral, the Fløibanen funicular, the KODE art museums, Bergen Aquarium and the Ulriken cable car\nDay 3 – Grieg & Old Bergen: Edvard Grieg's home at Troldhaugen, Fantoft Stave Church and the open-air Old Bergen Museum\n\nDid you know? Bryggen's wooden wharf buildings were added to the UNESCO World Heritage List in 1979. The composer Edvard Grieg was born in Bergen in 1843.\n\nTip: Ride the Fløibanen funicular up Mount Fløyen for the classic view over the harbour.\n\nSave this map for your Norway trip 💕",
+  "tags": "#Bergen #Norway #VisitNorway #Fjords #Scandinavia",
+  "stops": [
+   {
+    "name": "Bryggen",
+    "day": 1,
+    "geo": "Bryggen, Bergen",
+    "photo": "photos/bryggen.jpg",
+    "blurb": "Colourful Hanseatic wharf, a UNESCO World Heritage Site"
+   },
+   {
+    "name": "St Mary's Church",
+    "day": 1,
+    "geo": "St Mary's Church, Bergen",
+    "photo": "photos/st-mary-s-church-bergen.jpg",
+    "blurb": "12th-century Romanesque church, one of Bergen's oldest buildings"
+   },
+   {
+    "name": "Bergenhus Fortress",
+    "day": 1,
+    "geo": "Bergenhus Fortress",
+    "photo": "photos/bergenhus-fortress.jpg",
+    "blurb": "One of Norway's oldest and best-preserved fortresses"
+   },
+   {
+    "name": "Haakon's Hall",
+    "day": 1,
+    "geo": "Haakon's Hall",
+    "photo": null,
+    "blurb": "Medieval royal stone hall from the 13th century"
+   },
+   {
+    "name": "Rosenkrantz Tower",
+    "day": 1,
+    "geo": "Rosenkrantz Tower",
+    "photo": null,
+    "blurb": "Renaissance tower guarding the harbour entrance"
+   },
+   {
+    "name": "Fish Market",
+    "day": 2,
+    "geo": "Bergen Fish Market",
+    "photo": null,
+    "blurb": "Open-air harbourside fish and seafood market"
+   },
+   {
+    "name": "Bergen Cathedral",
+    "day": 2,
+    "geo": "Bergen domkirke",
+    "photo": null,
+    "blurb": "Medieval cathedral with a cannonball lodged in its wall"
+   },
+   {
+    "name": "Fløibanen",
+    "day": 2,
+    "geo": "Fløibanen",
+    "photo": "photos/fl-ibanen.jpg",
+    "blurb": "Funicular from the centre up to Mount Fløyen"
+   },
+   {
+    "name": "KODE",
+    "day": 2,
+    "geo": "KODE, Bergen",
+    "photo": null,
+    "blurb": "Art museums by the lake, with major works by Edvard Munch"
+   },
+   {
+    "name": "Bergen Aquarium",
+    "day": 2,
+    "geo": "Bergen Aquarium",
+    "photo": "photos/bergen-aquarium.jpg",
+    "blurb": "Aquarium on the Nordnes peninsula with seals and penguins"
+   },
+   {
+    "name": "Ulriken",
+    "day": 2,
+    "geo": "Ulriken",
+    "photo": "photos/ulriken.jpg",
+    "blurb": "Highest of Bergen's mountains, reached by cable car"
+   },
+   {
+    "name": "Troldhaugen",
+    "day": 3,
+    "geo": "Troldhaugen",
+    "photo": "photos/troldhaugen.jpg",
+    "blurb": "Edvard Grieg's lakeside villa, now a museum"
+   },
+   {
+    "name": "Fantoft Stave Church",
+    "day": 3,
+    "geo": "Fantoft stavkirke",
+    "photo": "photos/fantoft-stave-church.jpg",
+    "blurb": "Stave church moved here in 1883, rebuilt after a 1992 fire"
+   },
+   {
+    "name": "Old Bergen Museum",
+    "day": 3,
+    "geo": "Old Bergen Museum",
+    "photo": null,
+    "blurb": "Open-air museum of old wooden town houses"
+   }
+  ],
+  "nearby": {
+   "center": "Bryggen, Bergen",
+   "items": [
+    {
+     "name": "Flåm",
+     "geo": "Flåm",
+     "photo": "photos/fl-m.jpg",
+     "blurb": "Fjord village at the end of the scenic Flåm Railway"
+    },
+    {
+     "name": "Stegastein",
+     "geo": "Stegastein",
+     "photo": "photos/stegastein.jpg",
+     "blurb": "Viewing platform high above the Aurlandsfjord"
+    },
+    {
+     "name": "Gudvangen",
+     "geo": "Gudvangen",
+     "photo": "photos/gudvangen.jpg",
+     "blurb": "Village on the narrow, UNESCO-listed Nærøyfjord"
+    },
+    {
+     "name": "Steinsdalsfossen",
+     "geo": "Steinsdalsfossen",
+     "photo": "photos/steinsdalsfossen.jpg",
+     "blurb": "Waterfall with a path that runs behind the falling water"
+    },
+    {
+     "name": "Norheimsund",
+     "geo": "Norheimsund",
+     "photo": "photos/norheimsund.jpg",
+     "blurb": "Village on the shore of the Hardangerfjord"
+    },
+    {
+     "name": "Vøringsfossen",
+     "geo": "Vøringsfossen",
+     "photo": "photos/v-ringsfossen.jpg",
+     "blurb": "Tall waterfall plunging into the Måbødalen valley"
+    },
+    {
+     "name": "Lysøen",
+     "geo": "Lysøen",
+     "photo": "photos/lys-en.jpg",
+     "blurb": "Island summer villa of violinist Ole Bull"
+    }
+   ],
+   "tips": [
+    "<b>Train:</b> the Bergen Line runs to Voss and on to Myrdal for Flåm",
+    "<b>Boat:</b> fjord cruises sail the Nærøyfjord between Flåm and Gudvangen",
+    "<b>Combine:</b> Norheimsund and Steinsdalsfossen fit in one easy day",
+    "<b>Winter:</b> some mountain roads close in snow, check before driving"
+   ]
+  },
+  "tags_all": "#Bergen #Norway #VisitNorway #Fjords #Scandinavia #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "chester",
+  "region": "UK",
+  "kind": "city",
+  "theme": "royal",
+  "flag": "🇬🇧",
+  "title": [
+   "Chester In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Roman Walls, Rows & River Dee",
+  "hero": "photos/chester.jpg",
+  "days": [
+   {
+    "t": "Walls & Rows",
+    "s": "City Walls · Eastgate Clock · The Rows · Cathedral · King Charles Tower"
+   },
+   {
+    "t": "Romans & River",
+    "s": "Roman Amphitheatre · Grosvenor Park · The Groves · Old Dee Bridge"
+   },
+   {
+    "t": "Museum & Zoo",
+    "s": "Grosvenor Museum · Chester Racecourse · Chester Zoo"
+   }
+  ],
+  "tips": [
+   "<b>Walk:</b> a full loop of the city walls is about 2 miles",
+   "<b>Rows:</b> look up, the upper galleries hide more shops",
+   "<b>River:</b> boat trips on the Dee leave from The Groves",
+   "<b>Day trip:</b> North Wales and Liverpool are close by"
+  ],
+  "caption": "Chester in 3 days 🇬🇧 Tourist map of England's Roman walled city\n\nDay 1 – Walls & Rows: walk the city walls to the Eastgate Clock, browse the two-level medieval Rows, then Chester Cathedral and King Charles Tower\nDay 2 – Romans & River: the Roman Amphitheatre, Grosvenor Park, The Groves riverside and the Old Dee Bridge\nDay 3 – Museum & Zoo: the Grosvenor Museum, Chester Racecourse on the Roodee and Chester Zoo\n\nDid you know? Chester began as the Roman fortress of Deva in the 1st century AD. The Eastgate Clock was added to the walls in 1899 to mark Queen Victoria's Diamond Jubilee.\n\nTip: Walk the full loop of the city walls early in the day for quiet views over the rooftops.\n\nSave this map for your England trip 💕",
+  "tags": "#Chester #England #UK #UKTravel #VisitEngland",
+  "stops": [
+   {
+    "name": "City Walls",
+    "day": 1,
+    "geo": "Chester City Walls",
+    "photo": null,
+    "blurb": "Among the most complete old city walls in Britain"
+   },
+   {
+    "name": "Eastgate Clock",
+    "day": 1,
+    "geo": "Eastgate Clock, Chester",
+    "photo": "photos/eastgate-clock.jpg",
+    "blurb": "Ornate clock on the walls, added in 1899 for Victoria's jubilee"
+   },
+   {
+    "name": "The Rows",
+    "day": 1,
+    "geo": "Chester Rows",
+    "photo": "photos/chester-rows.jpg",
+    "blurb": "Medieval two-level shopping galleries along the main streets"
+   },
+   {
+    "name": "Chester Cathedral",
+    "day": 1,
+    "geo": "Chester Cathedral",
+    "photo": "photos/chester-cathedral.jpg",
+    "blurb": "Former Benedictine abbey church, a cathedral since 1541"
+   },
+   {
+    "name": "King Charles Tower",
+    "day": 1,
+    "geo": "King Charles Tower, Chester",
+    "photo": null,
+    "blurb": "Wall tower named after Charles I and the Civil War"
+   },
+   {
+    "name": "Roman Amphitheatre",
+    "day": 2,
+    "geo": "Chester Roman Amphitheatre",
+    "photo": "photos/chester-roman-amphitheatre.jpg",
+    "blurb": "One of the largest Roman amphitheatres found in Britain"
+   },
+   {
+    "name": "Grosvenor Park",
+    "day": 2,
+    "geo": "Grosvenor Park, Chester",
+    "photo": "photos/grosvenor-park-chester.jpg",
+    "blurb": "Victorian park with gardens above the River Dee"
+   },
+   {
+    "name": "The Groves",
+    "day": 2,
+    "geo": "The Groves, Chester",
+    "photo": null,
+    "blurb": "Riverside promenade with boat trips on the Dee"
+   },
+   {
+    "name": "Old Dee Bridge",
+    "day": 2,
+    "geo": "Old Dee Bridge",
+    "photo": "photos/old-dee-bridge.jpg",
+    "blurb": "Medieval sandstone bridge across the River Dee"
+   },
+   {
+    "name": "Grosvenor Museum",
+    "day": 3,
+    "geo": "Grosvenor Museum",
+    "photo": null,
+    "blurb": "Museum of Roman Chester, art and local history"
+   },
+   {
+    "name": "Chester Racecourse",
+    "day": 3,
+    "geo": "Chester Racecourse",
+    "photo": null,
+    "blurb": "The Roodee, one of the oldest racecourses still in use"
+   },
+   {
+    "name": "Chester Zoo",
+    "day": 3,
+    "geo": "Chester Zoo",
+    "photo": "photos/chester-zoo.jpg",
+    "blurb": "Large zoo with gardens, just north of the city"
+   }
+  ],
+  "nearby": {
+   "center": "Eastgate Clock, Chester",
+   "items": [
+    {
+     "name": "Liverpool",
+     "geo": "Royal Albert Dock, Liverpool",
+     "photo": "photos/royal-albert-dock-liverpool.jpg",
+     "blurb": "Historic Royal Albert Dock with museums and galleries"
+    },
+    {
+     "name": "Conwy Castle",
+     "geo": "Conwy Castle",
+     "photo": "photos/conwy-castle.jpg",
+     "blurb": "Edward I's 13th-century castle, part of a UNESCO site"
+    },
+    {
+     "name": "Pontcysyllte Aqueduct",
+     "geo": "Pontcysyllte Aqueduct",
+     "photo": "photos/pontcysyllte-aqueduct.jpg",
+     "blurb": "Thomas Telford's canal aqueduct, a UNESCO World Heritage Site"
+    },
+    {
+     "name": "Llangollen",
+     "geo": "Llangollen",
+     "photo": "photos/llangollen.jpg",
+     "blurb": "Welsh town on the River Dee with a steam railway"
+    },
+    {
+     "name": "Beeston Castle",
+     "geo": "Beeston Castle",
+     "photo": "photos/beeston-castle.jpg",
+     "blurb": "Ruined castle on a rocky crag with wide views"
+    },
+    {
+     "name": "Erddig",
+     "geo": "Erddig",
+     "photo": "photos/erddig.jpg",
+     "blurb": "Country house and gardens near Wrexham"
+    },
+    {
+     "name": "Little Moreton Hall",
+     "geo": "Little Moreton Hall",
+     "photo": "photos/little-moreton-hall.jpg",
+     "blurb": "Famous timber-framed Tudor manor house"
+    },
+    {
+     "name": "Bodnant Garden",
+     "geo": "Bodnant Garden",
+     "photo": "photos/bodnant-garden.jpg",
+     "blurb": "Celebrated garden in the Conwy Valley"
+    }
+   ],
+   "tips": [
+    "<b>Train:</b> Liverpool and Conwy are both easy train trips",
+    "<b>Combine:</b> Llangollen and the aqueduct fit in one day",
+    "<b>Heritage:</b> Erddig and Little Moreton Hall are National Trust houses",
+    "<b>Walk:</b> the aqueduct towpath is high and narrow, take care"
+   ]
+  },
+  "tags_all": "#Chester #England #UK #UKTravel #VisitEngland #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "houston",
+  "region": "USA",
+  "kind": "city",
+  "theme": "sunset",
+  "flag": "🇺🇸",
+  "title": [
+   "Houston In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Space City, Museums & Bayous",
+  "hero": "photos/houston.jpg",
+  "days": [
+   {
+    "t": "Downtown",
+    "s": "Discovery Green · City Hall · Sam Houston Park · Buffalo Bayou Park"
+   },
+   {
+    "t": "Museum District",
+    "s": "Fine Arts · Natural Science · Hermann Park · Zoo · Rothko Chapel · Menil"
+   },
+   {
+    "t": "Space City",
+    "s": "Space Center Houston · Kemah Boardwalk"
+   }
+  ],
+  "tips": [
+   "<b>Car:</b> sights are spread out, a car or rideshare helps",
+   "<b>Rail:</b> the METRORail Red Line links downtown and the Museum District",
+   "<b>Space:</b> allow most of a day for Space Center Houston",
+   "<b>Heat:</b> summers are hot and humid, plan indoor museum time"
+  ],
+  "caption": "Houston in 3 days 🇺🇸 Tourist map of Texas' Space City\n\nDay 1 – Downtown: Discovery Green, Houston City Hall, the historic homes of Sam Houston Park and the trails of Buffalo Bayou Park\nDay 2 – Museum District: the Museum of Fine Arts, the Houston Museum of Natural Science, Hermann Park and the Houston Zoo, then the Rothko Chapel and the Menil Collection\nDay 3 – Space City: Space Center Houston at NASA's Johnson Space Center, then sunset at the Kemah Boardwalk\n\nDid you know? Mission Control at NASA's Johnson Space Center in Houston has guided US human spaceflights since the mid-1960s. The Rothko Chapel opened in 1971.\n\nTip: The METRORail Red Line is an easy way between downtown and the Museum District.\n\nSave this map for your Texas trip 💕",
+  "tags": "#Houston #Texas #USA #USATravel #VisitTexas",
+  "stops": [
+   {
+    "name": "Discovery Green",
+    "day": 1,
+    "geo": "Discovery Green",
+    "photo": "photos/discovery-green.jpg",
+    "blurb": "Downtown park with lawns, a pond and year-round events"
+   },
+   {
+    "name": "Houston City Hall",
+    "day": 1,
+    "geo": "Houston City Hall",
+    "photo": "photos/houston-city-hall.jpg",
+    "blurb": "Art deco-style city hall completed in 1939"
+   },
+   {
+    "name": "Sam Houston Park",
+    "day": 1,
+    "geo": "Sam Houston Park",
+    "photo": "photos/sam-houston-park.jpg",
+    "blurb": "Park with restored historic homes below the skyline"
+   },
+   {
+    "name": "Buffalo Bayou Park",
+    "day": 1,
+    "geo": "Buffalo Bayou Park",
+    "photo": "photos/buffalo-bayou-park.jpg",
+    "blurb": "Bayou-side park with trails and skyline views"
+   },
+   {
+    "name": "Museum of Fine Arts",
+    "day": 2,
+    "geo": "Museum of Fine Arts, Houston",
+    "photo": "photos/museum-of-fine-arts-houston.jpg",
+    "blurb": "One of the largest art museums in the United States"
+   },
+   {
+    "name": "Natural Science Museum",
+    "day": 2,
+    "geo": "Houston Museum of Natural Science",
+    "photo": "photos/houston-museum-of-natural-science.jpg",
+    "blurb": "Science museum known for its dinosaur hall"
+   },
+   {
+    "name": "Hermann Park",
+    "day": 2,
+    "geo": "Hermann Park",
+    "photo": "photos/hermann-park.jpg",
+    "blurb": "Large city park with a reflecting pool and gardens"
+   },
+   {
+    "name": "Houston Zoo",
+    "day": 2,
+    "geo": "Houston Zoo",
+    "photo": "photos/houston-zoo.jpg",
+    "blurb": "Zoo set inside Hermann Park"
+   },
+   {
+    "name": "Rothko Chapel",
+    "day": 2,
+    "geo": "Rothko Chapel",
+    "photo": "photos/rothko-chapel.jpg",
+    "blurb": "Quiet chapel built around 14 paintings by Mark Rothko"
+   },
+   {
+    "name": "Menil Collection",
+    "day": 2,
+    "geo": "Menil Collection",
+    "photo": "photos/menil-collection.jpg",
+    "blurb": "Art museum in a Renzo Piano building in Montrose"
+   },
+   {
+    "name": "Space Center Houston",
+    "day": 3,
+    "geo": "Space Center Houston",
+    "photo": "photos/space-center-houston.jpg",
+    "blurb": "Visitor centre of NASA's Johnson Space Center"
+   },
+   {
+    "name": "Kemah Boardwalk",
+    "day": 3,
+    "geo": "Kemah Boardwalk",
+    "photo": null,
+    "blurb": "Waterfront boardwalk with rides and restaurants"
+   }
+  ],
+  "tags_all": "#Houston #Texas #USA #USATravel #VisitTexas #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  }
 ]

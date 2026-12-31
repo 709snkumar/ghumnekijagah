@@ -7924,5 +7924,368 @@
 35.99849,
 138.1190236,
 "諏訪大社上社本宮, 南町, 諏訪市, 長野県, 日本"
+],
+"Bryggen, Bergen": [
+60.3977257,
+5.3229328,
+"Bryggen, Skuteviken, Bergenhus, Bergen, Vestland, 5003, Norge"
+],
+"Bergen Fish Market": [
+60.3946308,
+5.3237097,
+"Fisketorget, Sentrum, Skuteviken, Bergenhus, Bergen, Vestland, 5013, N"
+],
+"Fløibanen": [
+60.39641,
+5.328564,
+"Fløibanen, nedre stasjon;Fløibanen, Vetrlidsallmenningen, Bryggen, Sku"
+],
+"Fløyen": [
+61.3784252,
+5.3697316,
+"Fløyen, Askvoll, Vestland, 6963, Norge"
+],
+"Bergenhus Fortress": [
+60.4001102,
+5.3178547,
+"Bergenhus festning, Skuteviken, Bergenhus, Bergen, Vestland, Norge"
+],
+"Rosenkrantz Tower": [
+60.3990154,
+5.318293,
+"Rosenkrantztårnet, Festningskaien, Bergenhus, Skuteviken, Bergenhus, B"
+],
+"Haakon's Hall": [
+60.3996797,
+5.3174296,
+"Håkonshallen, Slottsgården, Bergenhus, Skuteviken, Bergenhus, Bergen, "
+],
+"Bergen Cathedral": [
+40.953685,
+-74.0766649,
+"St. Mark's Syriac Orthodox Cathedral, Oxford Court, Paramus, Bergen Co"
+],
+"St Mary's Church, Bergen": [
+60.3989065,
+5.3234392,
+"Mariakirken, Dreggsallmenningen, Bryggen, Skuteviken, Bergenhus, Berge"
+],
+"KODE, Bergen": [
+60.3892,
+5.3291133,
+"Lysverket, Rasmus Meyers allé, Nygård, Skuteviken, Bergenhus, Bergen, "
+],
+"Troldhaugen": [
+60.319623,
+5.329455,
+"Edvard Grieg Museum Troldhaugen, Troldhaugvegen, Nesttun, Fana, Bergen"
+],
+"Ulriken": [
+60.3775029,
+5.3869233,
+"Ulriken, Bergen, Vestland, 5096, Norge"
+],
+"Old Bergen Museum": [
+60.417943,
+5.311142,
+"Gamle Bergen, Elsesro, Ytre Sandviken, Skuteviken, Bergenhus, Bergen, "
+],
+"Fantoft Stave Church": null,
+"Bergen Aquarium": [
+60.3996494,
+5.3037408,
+"Akvariet i Bergen, Nordnesgaten, Nordnes, Skuteviken, Bergenhus, Berge"
+],
+"Torgallmenningen": [
+60.3927607,
+5.3239028,
+"Torgallmenningen, Sentrum, Skuteviken, Bergenhus, Bergen, Vestland, No"
+],
+"Voss, Norway": [
+60.6837067,
+6.4079051,
+"Voss, Vestland, Norge"
+],
+"Flåm": [
+60.8629525,
+7.1131783,
+"Flåm, A-feltvegen, Fretheim, Flåm, Aurland, Vestland, 5743, Norge"
+],
+"Norheimsund": [
+60.3712494,
+6.145961,
+"Norheimsund, Kvam herad, Vestland, 5610, Norge"
+],
+"Steinsdalsfossen": [
+60.3707859,
+6.1028797,
+"Steinsdalsfossen, Øvsthus, Kvam herad, Vestland, 5600, Norge"
+],
+"Gudvangen": [
+60.8791085,
+6.8396298,
+"Gudvangen, Aurland, Vestland, 5747, Norge"
+],
+"Lysøen": [
+60.2133721,
+5.3631141,
+"Lysøya, Søvik, Bjørnafjorden, Vestland, Norge"
+],
+"Stegastein": [
+60.9086345,
+7.2117732,
+"Stegastein, Lunde, Aurlandsvangen, Aurland, Vestland, 5745, Norge"
+],
+"Vøringsfossen": [
+60.4270509,
+7.2508812,
+"Vøringsfossen, Eidfjord, Vestland, 5785, Norge"
+],
+"Fløyen, Bergen": [
+60.3944476,
+5.3428319,
+"Fløyen, Fløyfjellet, Skuteviken, Bergenhus, Bergen, Vestland, 5019, No"
+],
+"Bergen domkirke": [
+60.3938507,
+5.330955,
+"Bergen domkirke, Domkirkeplassen, Vågsbunnen, Skuteviken, Bergenhus, B"
+],
+"Fantoft stavkirke": [
+60.3393393,
+5.3533026,
+"Fantoft stavkirke, Birkelundsbakken, Paradis, Fantoft, Fana, Bergen, V"
+],
+"Fløysvingane": null,
+"Eastgate Clock, Chester": [
+53.1908747,
+-2.8888169,
+"Eastgate Clock, Eastgate Street, Newtown, City of Chester, Chester, Ch"
+],
+"Chester Rows": [
+53.1903142,
+-2.8916151,
+"Watergate Street Rows, Handbridge, City of Chester, Chester, Cheshire "
+],
+"Chester Roman Amphitheatre": [
+53.1893383,
+-2.8869827,
+"Roman Amphitheatre, Pepper Street, Handbridge, City of Chester, Cheste"
+],
+"Chester City Walls": [
+53.1909677,
+-2.8888687,
+"City Walls, Newtown, City of Chester, Chester, Cheshire West and Chest"
+],
+"Grosvenor Park, Chester": [
+53.1901375,
+-2.8813755,
+"Grosvenor Park, Newtown, City of Chester, Chester, Cheshire West and C"
+],
+"Grosvenor Museum": [
+53.1872351,
+-2.8922243,
+"Grosvenor Museum, 27, Grosvenor Street, Handbridge, City of Chester, C"
+],
+"Chester Castle": [
+53.1856516,
+-2.8921252,
+"Chester Castle, Chester, Cheshire West and Chester, England, United Ki"
+],
+"Old Dee Bridge": [
+53.1856149,
+-2.8887832,
+"Old Dee Bridge, Riverside Promenade, Handbridge, City of Chester, Ches"
+],
+"Chester Town Hall": [
+53.1917289,
+-2.8927535,
+"Chester Town Hall, Exchange Square, Newtown, City of Chester, Chester,"
+],
+"Chester Racecourse": [
+53.1870871,
+-2.8998021,
+"Chester Racecourse, Watergate Square, Handbridge, City of Chester, Che"
+],
+"Chester Zoo": [
+53.2262734,
+-2.8853096,
+"Chester Zoo, Oakfield Avenue, Upton Heath, Upton-by-Chester, Chester, "
+],
+"King Charles Tower, Chester": [
+53.1941743,
+-2.8904048,
+"King Charles Tower, City Walls, Newtown, City of Chester, Chester, Che"
+],
+"The Groves, Chester": [
+53.1881148,
+-2.8856134,
+"The Groves, Handbridge, City of Chester, Chester, Cheshire West and Ch"
+],
+"Conwy Castle": [
+53.2800318,
+-3.8255906,
+"Conwy Castle, West Barbican, Llandudno Junction, Conwy, Cymru / Wales,"
+],
+"Pontcysyllte Aqueduct": [
+52.9702404,
+-3.0878516,
+"Pontcysyllte Aqueduct, Llangollen Rural, Pontcysyllte, Wrexham, Cymru "
+],
+"Beeston Castle": [
+53.1287494,
+-2.6932179,
+"Beeston Castle, Chapel Lane, Beeston, Chester, Cheshire West and Chest"
+],
+"Erddig": [
+53.0292114,
+-3.0082392,
+"Erddig, Marchwiel, Wrexham, Cymru / Wales, LL13 0YT, United Kingdom"
+],
+"Little Moreton Hall": [
+53.127117,
+-2.2517052,
+"Little Moreton Hall, Odd Rode, Congleton, Cheshire East, England, CW12"
+],
+"Llangollen": [
+52.9694033,
+-3.1711111,
+"Llangollen, Denbighshire, Cymru / Wales, LL20 8PS, United Kingdom"
+],
+"Bodnant Garden": [
+53.2313807,
+-3.8008946,
+"Bodnant Garden, Eglwysbach, Eglwys-bach, Conwy, Cymru / Wales, United "
+],
+"Space Center Houston": [
+29.5513096,
+-95.0974022,
+"Space Center Houston, 1601, NASA Parkway, Houston, Harris County, Texa"
+],
+"Museum of Fine Arts, Houston": [
+29.7256347,
+-95.390414,
+"Museum of Fine Arts, Houston, Bissonnet Street, University Place, Hous"
+],
+"Houston Museum of Natural Science": [
+29.7221014,
+-95.3899037,
+"Houston Museum of Natural Science, 5555, Hermann Park Drive, Universit"
+],
+"Hermann Park": [
+29.7148176,
+-95.3849214,
+"Hermann Park, 1700, University Place, Houston, Harris County, Texas, 7"
+],
+"Houston Zoo": [
+29.7133325,
+-95.391588,
+"Houston Zoo, 6200, Hermann Park Drive, University Place, Houston, Harr"
+],
+"Rothko Chapel": [
+29.7376165,
+-95.3962018,
+"Rothko Chapel, 3900, Yupon Street, Mandell Place, Montrose, Houston, H"
+],
+"Menil Collection": [
+29.7373019,
+-95.398469,
+"Menil Collection, 1533, Sul Ross Street, Lancaster Place, Montrose, Ho"
+],
+"Buffalo Bayou Park": [
+29.761765,
+-95.3833345,
+"Buffalo Bayou Park, Fourth Ward, Houston, Harris County, Texas, United"
+],
+"Discovery Green": [
+29.7529407,
+-95.3596063,
+"Discovery Green, 1500, Downtown, Houston, Harris County, Texas, 77010,"
+],
+"Houston City Hall": [
+29.760179,
+-95.3693747,
+"Houston City Hall, 901, Bagby Street, Downtown, Houston, Harris County"
+],
+"Sam Houston Park": [
+29.7599273,
+-95.3717893,
+"Sam Houston Park, 1000, Downtown, Houston, Harris County, Texas, 77002"
+],
+"Minute Maid Park": [
+29.7572321,
+-95.3552344,
+"Daikin Park, 501, Crawford Street, Downtown, Houston, Harris County, T"
+],
+"The Galleria, Houston": [
+29.7379616,
+-95.4642783,
+"The Galleria, 5085, Westheimer Road, Uptown, Houston, Harris County, T"
+],
+"Williams Tower": [
+29.7372656,
+-95.4614323,
+"Williams Tower, Waterwall Drive, Uptown, Houston, Harris County, Texas"
+],
+"San Jacinto Monument": [
+29.7498288,
+-95.0807239,
+"San Jacinto Monument, Monument Circle, Channelview, Harris County, Tex"
+],
+"Battleship Texas": [
+30.5787359,
+-97.7722821,
+"Battleship Drive, Parkside at Mayfield Ranch, Williamson County, Texas"
+],
+"Galveston, Texas": [
+29.3872254,
+-94.992736,
+"Galveston County, Texas, United States"
+],
+"Kemah Boardwalk": [
+29.546962,
+-95.0179043,
+"Kemah Boardwalk, 215, Kipp Avenue, Kemah, Galveston County, Texas, 775"
+],
+"Brazos Bend State Park": [
+29.3787301,
+-95.603684,
+"Brazos Bend State Park, Alvin, Fort Bend County, Texas, United States"
+],
+"Sam Houston statue, Huntsville": [
+30.6611926,
+-95.510709,
+"Sam Houston Statue, I 45, Huntsville, Walker County, Texas, 77340, Uni"
+],
+"Moody Gardens": [
+49.2138595,
+-122.9266324,
+"Moody Gardens, Moody Park, New Westminster, Metro Vancouver Regional D"
+],
+"Jesse H. Jones Park": [
+30.0267996,
+-95.2961152,
+"Jesse Jones Park, 20634, Humble, Harris County, Texas, 77338, United S"
+],
+"Strand Historic District, Galveston": null,
+"Galveston Island Historic Pleasure Pier": [
+29.2866346,
+-94.7899403,
+"Galveston Island Historic Pleasure Pier, 2501, Seawall Boulevard, Galv"
+],
+"Washington-on-the-Brazos State Historic Site": [
+30.3277362,
+-96.1564758,
+"Washington-on-the-Brazos State Historic Site, 23400, Washington, Washi"
+],
+"Lake Conroe": [
+30.4625423,
+-95.588042,
+"Lake Conroe, Conroe, Montgomery County, Texas, United States"
+],
+"Bishop's Palace, Galveston": [
+29.3030768,
+-94.782143,
+"1892 Bishop's Palace, 1402, Broadway - Avenue J, Galveston, Galveston "
 ]
 }

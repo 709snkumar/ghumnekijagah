@@ -1823,5 +1823,61 @@
   "id": "portland",
   "theme": "classic",
   "style": "map"
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "2027-01-01T00:00:00+05:30",
+  "id": "bergen",
+  "theme": "forest",
+  "style": "near"
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "2027-01-01T03:00:00+05:30",
+  "id": "chester",
+  "theme": "royal",
+  "style": "places"
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "2027-01-01T06:00:00+05:30",
+  "id": "houston",
+  "theme": "sunset",
+  "style": "itinerary"
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "2027-01-01T09:00:00+05:30",
+  "id": "budapest",
+  "theme": "ocean",
+  "style": "places"
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "2027-01-01T12:00:00+05:30",
+  "id": "cambridge",
+  "theme": "classic",
+  "style": "map"
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "2027-01-01T15:00:00+05:30",
+  "id": "porto",
+  "theme": "royal",
+  "style": "spokes"
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "2027-01-01T18:00:00+05:30",
+  "id": "denver",
+  "theme": "sunset",
+  "style": "itinerary"
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "2027-01-01T21:00:00+05:30",
+  "id": "greece",
+  "theme": "forest",
+  "style": "map"
  }
 ]

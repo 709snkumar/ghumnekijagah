@@ -1,0 +1,400 @@
+{
+ "note": "Drafted 2027-01-02 run; geocoded and written but NOT in library.json because Wikipedia rate-limited photo downloads. Fetch the missing photos (fetch_photo.py with the Wikipedia titles), check them, set paths, then move these entries into library.json. dresden_nearby: nearby block for Dresden, 4 of 8 photos missing; add to the dresden entry once photos exist.",
+ "entries": [
+  {
+   "id": "inverness",
+   "region": "UK",
+   "kind": "city",
+   "theme": "forest",
+   "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+   "title": [
+    "Inverness In",
+    "3 Days"
+   ],
+   "ribbon": "Tourist Map · Capital of the Highlands",
+   "hero": "photos/inverness.jpg",
+   "days": [
+    {
+     "t": "Castle & Old Town",
+     "s": "Inverness Castle · Town House · Museum · Victorian Market · Old High Church"
+    },
+    {
+     "t": "River Ness",
+     "s": "St Andrew's Cathedral · Ness Islands · Botanic Gardens · Caledonian Canal"
+    },
+    {
+     "t": "Day Trip: Loch Ness",
+     "s": "Urquhart Castle on the shore of Loch Ness"
+    }
+   ],
+   "inset": {
+    "box": [
+     20,
+     470,
+     230,
+     720
+    ],
+    "name": "Loch Ness",
+    "sub": "Day 3 · about 30 min drive",
+    "photo": "photos/wp-urquhart-castle.jpg"
+   },
+   "tips": [
+    "<b>Walk:</b> the riverside path to the Ness Islands makes a short loop",
+    "<b>Loch Ness:</b> boat cruises leave from the canal",
+    "<b>History:</b> Culloden Battlefield is a short drive east",
+    "<b>Road trip:</b> Inverness is the start of the North Coast 500"
+   ],
+   "caption": "Inverness in 3 days 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Tourist map of the capital of the Scottish Highlands\n\nDay 1 – Castle & Old Town: Inverness Castle, the Town House, Inverness Museum, the Victorian Market and the Old High Church\nDay 2 – River Ness: St Andrew's Cathedral, the Ness Islands, the Botanic Gardens and the Caledonian Canal\nDay 3 – Day Trip: Loch Ness and the ruins of Urquhart Castle on its shore\n\nDid you know? The Caledonian Canal, engineered by Thomas Telford, opened in 1822 and links Inverness with Fort William. Urquhart Castle on Loch Ness dates back to at least the 13th century.\n\nTip: Walk the river path to the Ness Islands in the evening, then dinner back in town.\n\nSave this map for your Scotland trip 💕",
+   "tags": "#Inverness #Scotland #ScottishHighlands #UKTravel #VisitScotland",
+   "stops": [
+    {
+     "name": "Inverness Castle",
+     "day": 1,
+     "geo": "Inverness Castle",
+     "photo": null,
+     "blurb": "Red sandstone castle above the River Ness"
+    },
+    {
+     "name": "Town House",
+     "day": 1,
+     "geo": "Inverness Town House",
+     "photo": null,
+     "blurb": "Victorian Gothic civic building on the High Street"
+    },
+    {
+     "name": "Inverness Museum",
+     "day": 1,
+     "geo": "Inverness Museum",
+     "photo": null,
+     "blurb": "Highland history, archaeology and art"
+    },
+    {
+     "name": "Victorian Market",
+     "day": 1,
+     "geo": "Victorian Market, Inverness",
+     "photo": null,
+     "blurb": "Covered Victorian arcade in the city centre"
+    },
+    {
+     "name": "Old High Church",
+     "day": 1,
+     "geo": "Old High Church, Inverness",
+     "photo": null,
+     "blurb": "Historic church on one of the town's oldest sites"
+    },
+    {
+     "name": "St Andrew's Cathedral",
+     "day": 2,
+     "geo": "St Andrew's Cathedral, Inverness",
+     "photo": "photos/inverness-cathedral.jpg",
+     "blurb": "Scottish Episcopal cathedral on the riverbank"
+    },
+    {
+     "name": "Ness Islands",
+     "day": 2,
+     "geo": "Ness Islands, Inverness",
+     "photo": null,
+     "blurb": "Wooded river islands linked by footbridges"
+    },
+    {
+     "name": "Botanic Gardens",
+     "day": 2,
+     "geo": "Inverness Botanic Gardens",
+     "photo": null,
+     "blurb": "Tropical house and gardens at the Bught"
+    },
+    {
+     "name": "Caledonian Canal",
+     "day": 2,
+     "geo": "Muirtown Swing Bridge",
+     "photo": null,
+     "blurb": "Telford's canal linking Inverness and Fort William"
+    }
+   ],
+   "nearby": {
+    "center": "Inverness Castle",
+    "items": [
+     {
+      "name": "Urquhart Castle",
+      "geo": "Urquhart Castle",
+      "photo": "photos/wp-urquhart-castle.jpg",
+      "blurb": "Ruined castle on the shore of Loch Ness"
+     },
+     {
+      "name": "Fort Augustus",
+      "geo": "Fort Augustus",
+      "photo": null,
+      "blurb": "Canal village with locks at the end of Loch Ness"
+     },
+     {
+      "name": "Cawdor Castle",
+      "geo": "Cawdor Castle",
+      "photo": null,
+      "blurb": "Castle and gardens linked to the Thanes of Cawdor"
+     },
+     {
+      "name": "Fort George",
+      "geo": "Fort George, Ardersier",
+      "photo": null,
+      "blurb": "Huge 18th-century fortress on the Moray Firth"
+     },
+     {
+      "name": "Aviemore",
+      "geo": "Aviemore",
+      "photo": null,
+      "blurb": "Gateway to the Cairngorms National Park"
+     },
+     {
+      "name": "Dunrobin Castle",
+      "geo": "Dunrobin Castle",
+      "photo": null,
+      "blurb": "Fairy-tale castle with formal gardens"
+     },
+     {
+      "name": "Eilean Donan",
+      "geo": "Eilean Donan",
+      "photo": "photos/wp-eilean-donan.jpg",
+      "blurb": "Island castle where three sea lochs meet"
+     },
+     {
+      "name": "Nairn",
+      "geo": "Nairn, Highland",
+      "photo": null,
+      "blurb": "Seaside town with long sandy beaches"
+     }
+    ],
+    "tips": [
+     "<b>Drive:</b> a car makes the Highland castles much easier",
+     "<b>Combine:</b> Cawdor, Fort George and Nairn fit in one day",
+     "<b>Loch Ness:</b> Urquhart and Fort Augustus pair well",
+     "<b>Long day:</b> Eilean Donan is about 2 hours each way"
+    ]
+   },
+   "tags_all": "#Inverness #Scotland #ScottishHighlands #UKTravel #VisitScotland #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+  },
+  {
+   "id": "okayama",
+   "region": "Japan",
+   "kind": "city",
+   "theme": "sakura",
+   "flag": "🇯🇵",
+   "title": [
+    "Okayama In",
+    "3 Days"
+   ],
+   "ribbon": "Tourist Map · Castle, Garden & the Peach Boy",
+   "hero": "photos/k-raku-en.jpg",
+   "days": [
+    {
+     "t": "Castle & Garden",
+     "s": "Okayama Castle · Kōrakuen · Okayama Shrine · Museum of Art · Orient Museum"
+    },
+    {
+     "t": "Momotarō Trail",
+     "s": "Omotechō arcades · Okayama Station · Kibitsuhiko Shrine · Kibitsu Shrine"
+    },
+    {
+     "t": "Day Trip: Kurashiki",
+     "s": "Bikan Historical Quarter canal and old storehouses"
+    }
+   ],
+   "inset": {
+    "box": [
+     20,
+     470,
+     230,
+     720
+    ],
+    "name": "Kurashiki",
+    "sub": "Day 3 · about 15 min by train",
+    "photo": "photos/kurashiki.jpg"
+   },
+   "tips": [
+    "<b>Combo:</b> joint tickets cover the castle and Kōrakuen",
+    "<b>Peaches:</b> Okayama is famous for white peaches in summer",
+    "<b>Rail:</b> Okayama is a stop on the San'yō Shinkansen",
+    "<b>Islands:</b> Naoshima is reached by train and ferry"
+   ],
+   "caption": "Okayama in 3 days 🇯🇵 Tourist map of the castle town of the Peach Boy legend\n\nDay 1 – Castle & Garden: Okayama Castle, Kōrakuen garden, Okayama Shrine, the Prefectural Museum of Art and the Orient Museum\nDay 2 – Momotarō Trail: the Omotechō arcades, the Momotarō statue at Okayama Station, Kibitsuhiko Shrine and Kibitsu Shrine\nDay 3 – Day Trip: Kurashiki's Bikan Historical Quarter with its willow-lined canal\n\nDid you know? Kōrakuen is counted among Japan's Three Great Gardens, with Kenroku-en and Kairaku-en. Okayama is linked to the folk tale of Momotarō, the Peach Boy.\n\nTip: Visit Kōrakuen and the castle together; a footbridge links them across the Asahi River.\n\nSave this map for your Japan trip 💕",
+   "tags": "#Okayama #Japan #JapanTravel #Kurashiki #VisitJapan",
+   "stops": [
+    {
+     "name": "Okayama Castle",
+     "day": 1,
+     "geo": "Okayama Castle",
+     "photo": null,
+     "blurb": "Black-walled 'Crow Castle' beside the Asahi River"
+    },
+    {
+     "name": "Kōrakuen",
+     "day": 1,
+     "geo": "後楽園, 岡山市",
+     "photo": null,
+     "blurb": "One of Japan's Three Great Gardens"
+    },
+    {
+     "name": "Okayama Shrine",
+     "day": 1,
+     "geo": "岡山神社",
+     "photo": null,
+     "blurb": "Old shrine just below the castle grounds"
+    },
+    {
+     "name": "Museum of Art",
+     "day": 1,
+     "geo": "Okayama Prefectural Museum of Art",
+     "photo": null,
+     "blurb": "Art of Okayama, including works by Sesshū"
+    },
+    {
+     "name": "Orient Museum",
+     "day": 1,
+     "geo": "Okayama Orient Museum",
+     "photo": null,
+     "blurb": "Ancient art of the Near East"
+    },
+    {
+     "name": "Omotechō",
+     "day": 2,
+     "geo": "Omotecho, Okayama",
+     "photo": null,
+     "blurb": "Covered shopping arcades of central Okayama"
+    },
+    {
+     "name": "Okayama Station",
+     "day": 2,
+     "geo": "Okayama Station",
+     "photo": null,
+     "blurb": "Momotarō statue greets visitors outside"
+    },
+    {
+     "name": "Kibitsuhiko Shrine",
+     "day": 2,
+     "geo": "Kibitsuhiko Shrine",
+     "photo": null,
+     "blurb": "Shrine at the foot of Mount Kibi-no-Nakayama"
+    },
+    {
+     "name": "Kibitsu Shrine",
+     "day": 2,
+     "geo": "吉備津神社, 岡山市",
+     "photo": null,
+     "blurb": "National Treasure shrine with a long covered corridor"
+    }
+   ],
+   "nearby": {
+    "center": "Okayama Castle",
+    "items": [
+     {
+      "name": "Kurashiki",
+      "geo": "Kurashiki Bikan Historical Quarter",
+      "photo": "photos/kurashiki.jpg",
+      "blurb": "Canal-side old merchant quarter with willows"
+     },
+     {
+      "name": "Himeji Castle",
+      "geo": "Himeji Castle",
+      "photo": "photos/himeji-castle.jpg",
+      "blurb": "White castle, a UNESCO World Heritage Site"
+     },
+     {
+      "name": "Naoshima",
+      "geo": "Naoshima",
+      "photo": null,
+      "blurb": "Art island with museums by Tadao Ando"
+     },
+     {
+      "name": "Bitchū Matsuyama Castle",
+      "geo": "Bitchu Matsuyama Castle",
+      "photo": null,
+      "blurb": "Mountaintop castle with an original keep"
+     },
+     {
+      "name": "Tomonoura",
+      "geo": "Tomonoura",
+      "photo": null,
+      "blurb": "Old port town on the Seto Inland Sea"
+     },
+     {
+      "name": "Shizutani School",
+      "geo": "Shizutani School",
+      "photo": null,
+      "blurb": "17th-century school for commoners"
+     },
+     {
+      "name": "Kojima",
+      "geo": "Kojima Station",
+      "photo": null,
+      "blurb": "Denim town near the Great Seto Bridge"
+     }
+    ],
+    "tips": [
+     "<b>Shinkansen:</b> Himeji is a quick bullet-train hop east",
+     "<b>Ferry:</b> reach Naoshima via Uno Port",
+     "<b>Sea of clouds:</b> Bitchū Matsuyama is known for autumn mist",
+     "<b>Combine:</b> Kurashiki and Kojima fit in one day"
+    ]
+   },
+   "tags_all": "#Okayama #Japan #JapanTravel #Kurashiki #VisitJapan #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+  }
+ ],
+ "dresden_nearby": {
+  "center": "Frauenkirche, Dresden",
+  "items": [
+   {
+    "name": "Bastei",
+    "geo": "Bastei, Lohmen",
+    "photo": "photos/bastei.jpg",
+    "blurb": "Sandstone rock bridge in Saxon Switzerland"
+   },
+   {
+    "name": "Königstein Fortress",
+    "geo": "Festung Königstein, Königstein",
+    "photo": null,
+    "blurb": "Hilltop fortress high above the Elbe valley"
+   },
+   {
+    "name": "Meissen",
+    "geo": "Albrechtsburg, Meißen",
+    "photo": "photos/albrechtsburg.jpg",
+    "blurb": "Albrechtsburg castle and home of Meissen porcelain"
+   },
+   {
+    "name": "Moritzburg Castle",
+    "geo": "Schloss Moritzburg",
+    "photo": "photos/moritzburg-castle.jpg",
+    "blurb": "Baroque hunting lodge on a lake island"
+   },
+   {
+    "name": "Leipzig",
+    "geo": "Thomaskirche, Leipzig",
+    "photo": null,
+    "blurb": "City of Bach, cantor at St Thomas Church"
+   },
+   {
+    "name": "Görlitz",
+    "geo": "Görlitz",
+    "photo": null,
+    "blurb": "Well-preserved old town on the Polish border"
+   },
+   {
+    "name": "Bautzen",
+    "geo": "Hauptmarkt, Bautzen",
+    "photo": null,
+    "blurb": "Town of towers and centre of Sorbian culture"
+   },
+   {
+    "name": "Prague",
+    "geo": "Prague Castle",
+    "photo": "photos/wp-prague-castle.jpg",
+    "blurb": "Czech capital with its vast castle complex"
+   }
+  ],
+  "tips": [
+   "<b>Train:</b> the S-Bahn runs to Meissen and Saxon Switzerland",
+   "<b>Hike:</b> combine the Bastei with a walk down to Rathen",
+   "<b>Combine:</b> Moritzburg and Meissen fit in one day",
+   "<b>Border:</b> Prague is a longer day by train or bus"
+  ]
+ }
+}

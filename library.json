@@ -1771,56 +1771,64 @@
     "day": 1,
     "geo": "Edinburgh",
     "photo": "photos/wp-edinburgh-castle.jpg",
-    "daytxt": "Day 1"
+    "daytxt": "Day 1",
+    "blurb": "Capital with a castle on an extinct volcano"
    },
    {
     "name": "Stirling Castle",
     "day": 2,
     "geo": "Stirling Castle",
     "photo": "photos/wp-stirling-castle.jpg",
-    "daytxt": "Day 2"
+    "daytxt": "Day 2",
+    "blurb": "Royal castle on a crag, key to Scottish history"
    },
    {
     "name": "Glencoe",
     "day": 3,
     "geo": "Glencoe, Highland",
     "photo": null,
-    "daytxt": "Day 3"
+    "daytxt": "Day 3",
+    "blurb": "Dramatic Highland glen ringed by mountains"
    },
    {
     "name": "Glenfinnan Viaduct",
     "day": 4,
     "geo": "Glenfinnan Viaduct",
     "photo": "photos/wp-glenfinnan-viaduct.jpg",
-    "daytxt": "Day 4"
+    "daytxt": "Day 4",
+    "blurb": "21-arch railway viaduct on the Jacobite steam route"
    },
    {
     "name": "Isle of Skye",
     "day": 5,
     "geo": "Old Man of Storr",
     "photo": "photos/wp-old-man-of-storr.jpg",
-    "daytxt": "Day 5"
+    "daytxt": "Day 5",
+    "blurb": "Island of jagged peaks and the Old Man of Storr"
    },
    {
     "name": "Eilean Donan",
     "day": 6,
     "geo": "Eilean Donan Castle",
     "photo": "photos/wp-eilean-donan.jpg",
-    "daytxt": "Day 6"
+    "daytxt": "Day 6",
+    "blurb": "Island castle where three sea lochs meet"
    },
    {
     "name": "Loch Ness",
     "day": 6,
     "geo": "Urquhart Castle",
     "photo": "photos/wp-urquhart-castle.jpg",
-    "daytxt": "Day 6"
+    "daytxt": "Day 6",
+    "blurb": "Deep loch with Urquhart Castle on its shore"
    },
    {
     "name": "Inverness",
     "day": 7,
     "geo": "Inverness",
     "photo": null,
-    "daytxt": "Day 7"
+    "daytxt": "Day 7",
+    "blurb": "Capital of the Highlands on the River Ness"
    }
   ],
   "route": [
@@ -2752,61 +2760,71 @@
     "name": "Senso-ji",
     "day": 1,
     "geo": "Sensō-ji, Taito, Tokyo",
-    "photo": "photos/wp-sens-ji.jpg"
+    "photo": "photos/wp-sens-ji.jpg",
+    "blurb": "Tokyo's oldest temple, in Asakusa"
    },
    {
     "name": "Tokyo Skytree",
     "day": 1,
     "geo": "Tokyo Skytree",
-    "photo": "photos/wp-tokyo-skytree.jpg"
+    "photo": "photos/wp-tokyo-skytree.jpg",
+    "blurb": "634 m broadcasting tower with observation decks"
    },
    {
     "name": "Akihabara",
     "day": 1,
     "geo": "Akihabara Station",
-    "photo": null
+    "photo": null,
+    "blurb": "Electronics, anime and gaming district"
    },
    {
     "name": "Imperial Palace",
     "day": 2,
     "geo": "Tokyo Imperial Palace",
-    "photo": "photos/wp-tokyo-imperial-palace.jpg"
+    "photo": "photos/wp-tokyo-imperial-palace.jpg",
+    "blurb": "Home of the Imperial family, with the East Gardens"
    },
    {
     "name": "Ginza",
     "day": 2,
     "geo": "Ginza 4-chome, Tokyo",
-    "photo": null
+    "photo": null,
+    "blurb": "Upmarket shopping and dining district"
    },
    {
     "name": "Tokyo Tower",
     "day": 2,
     "geo": "Tokyo Tower",
-    "photo": null
+    "photo": null,
+    "blurb": "333 m red-and-white tower, opened in 1958"
    },
    {
     "name": "Meiji Shrine",
     "day": 3,
     "geo": "Meiji Jingu, Shibuya",
-    "photo": null
+    "photo": null,
+    "blurb": "Forest shrine dedicated to Emperor Meiji"
    },
    {
     "name": "Shibuya Crossing",
     "day": 3,
     "geo": "Shibuya Scramble Crossing",
-    "photo": null
+    "photo": null,
+    "blurb": "Famous scramble crossing by Shibuya Station"
    },
    {
     "name": "Shinjuku Gyoen",
     "day": 4,
     "geo": "Shinjuku Gyoen",
-    "photo": null
+    "photo": null,
+    "blurb": "Large garden loved for its cherry blossoms"
    },
    {
     "name": "Metropolitan Gov. Building",
     "day": 4,
     "geo": "Tokyo Metropolitan Government Building",
-    "photo": null
+    "photo": null,
+    "blurb": "Twin-tower city hall with observation decks"
    }
   ],
   "tags_all": "#Tokyo #Japan #JapanTravel #VisitJapan #TokyoItinerary #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap",
@@ -14999,5 +15017,127 @@
    }
   ],
   "tags_all": "#Houston #Texas #USA #USATravel #VisitTexas #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
+ },
+ {
+  "id": "dresden",
+  "region": "Europe",
+  "kind": "city",
+  "theme": "royal",
+  "flag": "🇩🇪",
+  "title": [
+   "Dresden In",
+   "3 Days"
+  ],
+  "ribbon": "Tourist Map · Baroque Old Town & the Elbe",
+  "hero": "photos/dresden-frauenkirche.jpg",
+  "days": [
+   {
+    "t": "Baroque Old Town",
+    "s": "Frauenkirche · Fürstenzug · Brühl's Terrace · Dresden Castle"
+   },
+   {
+    "t": "Zwinger & Opera",
+    "s": "Zwinger · Semperoper · Dresden Cathedral · Großer Garten"
+   },
+   {
+    "t": "Neustadt & the Elbe",
+    "s": "Golden Rider · Kunsthofpassage · Pfunds Molkerei · Blue Wonder"
+   }
+  ],
+  "tips": [
+   "<b>Book ahead:</b> the Historic Green Vault uses timed tickets",
+   "<b>Walk:</b> the Old Town sights sit close together",
+   "<b>River:</b> paddle steamers cruise along the Elbe",
+   "<b>Day trip:</b> Saxon Switzerland is a short train ride"
+  ],
+  "caption": "Dresden in 3 days 🇩🇪 Tourist map of Saxony's baroque capital on the Elbe\n\nDay 1 – Baroque Old Town: the Frauenkirche, the Fürstenzug porcelain mural, Brühl's Terrace and Dresden Castle\nDay 2 – Zwinger & Opera: the Zwinger palace, the Semperoper, Dresden Cathedral and the Großer Garten park\nDay 3 – Neustadt & the Elbe: the Golden Rider, the Kunsthofpassage courtyards, Pfunds Molkerei and the Blue Wonder bridge\n\nDid you know? The Frauenkirche was destroyed in 1945 and rebuilt using its original plans, reopening in 2005. The Blue Wonder bridge has crossed the Elbe since 1893.\n\nTip: Walk Brühl's Terrace at sunset for views over the Elbe and the Old Town skyline.\n\nSave this map for your Germany trip 💕",
+  "tags": "#Dresden #Germany #Saxony #GermanyTravel #VisitGermany",
+  "stops": [
+   {
+    "name": "Frauenkirche",
+    "day": 1,
+    "geo": "Frauenkirche, Dresden",
+    "photo": "photos/dresden-frauenkirche.jpg",
+    "blurb": "Baroque church rebuilt and reconsecrated in 2005"
+   },
+   {
+    "name": "Fürstenzug",
+    "day": 1,
+    "geo": "Fürstenzug, Dresden",
+    "photo": "photos/f-rstenzug.jpg",
+    "blurb": "Long porcelain-tile mural of Saxony's rulers"
+   },
+   {
+    "name": "Brühl's Terrace",
+    "day": 1,
+    "geo": "Brühlsche Terrasse, Dresden",
+    "photo": "photos/br-hl-s-terrace.jpg",
+    "blurb": "Riverside terrace called the 'Balcony of Europe'"
+   },
+   {
+    "name": "Dresden Castle",
+    "day": 1,
+    "geo": "Residenzschloss, Dresden",
+    "photo": "photos/dresden-castle.jpg",
+    "blurb": "Royal palace home to the Green Vault treasures"
+   },
+   {
+    "name": "Zwinger",
+    "day": 2,
+    "geo": "Zwinger, Dresden",
+    "photo": "photos/zwinger-dresden.jpg",
+    "blurb": "Baroque palace complex with the Old Masters gallery"
+   },
+   {
+    "name": "Semperoper",
+    "day": 2,
+    "geo": "Semperoper, Dresden",
+    "photo": "photos/semperoper.jpg",
+    "blurb": "Opera house by Gottfried Semper on Theaterplatz"
+   },
+   {
+    "name": "Dresden Cathedral",
+    "day": 2,
+    "geo": "Kathedrale Sanctissimae Trinitatis, Dresden",
+    "photo": "photos/dresden-cathedral.jpg",
+    "blurb": "18th-century Catholic court church beside the palace"
+   },
+   {
+    "name": "Großer Garten",
+    "day": 2,
+    "geo": "Großer Garten, Dresden",
+    "photo": null,
+    "blurb": "Large baroque park with a 17th-century summer palace"
+   },
+   {
+    "name": "Golden Rider",
+    "day": 3,
+    "geo": "Goldener Reiter, Dresden",
+    "photo": null,
+    "blurb": "Gilded statue of Augustus the Strong"
+   },
+   {
+    "name": "Kunsthofpassage",
+    "day": 3,
+    "geo": "Kunsthofpassage, Dresden",
+    "photo": null,
+    "blurb": "Colourful art courtyards in the Outer Neustadt"
+   },
+   {
+    "name": "Pfunds Molkerei",
+    "day": 3,
+    "geo": "Pfunds Molkerei, Dresden",
+    "photo": null,
+    "blurb": "Dairy shop covered in hand-painted Villeroy & Boch tiles"
+   },
+   {
+    "name": "Blue Wonder",
+    "day": 3,
+    "geo": "Blaues Wunder, Dresden",
+    "photo": "photos/loschwitz-bridge.jpg",
+    "blurb": "Blue steel bridge over the Elbe, opened in 1893"
+   }
+  ],
+  "tags_all": "#Dresden #Germany #Saxony #GermanyTravel #VisitGermany #TravelGuide #TravelItinerary #BucketList #Wanderlust #TravelMap"
  }
 ]

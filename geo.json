@@ -8287,5 +8287,292 @@
 29.3030768,
 -94.782143,
 "1892 Bishop's Palace, 1402, Broadway - Avenue J, Galveston, Galveston "
+],
+"Frauenkirche, Dresden": [
+51.051957,
+13.7416191,
+"Frauenkirche, Neumarkt, Innere Altstadt, Altstadt, Dresden, Sachsen, 0"
+],
+"Fürstenzug, Dresden": [
+51.052757,
+13.7389733,
+"Fürstenzug, Stallhof, Innere Altstadt, Altstadt, Dresden, Sachsen, 010"
+],
+"Brühlsche Terrasse, Dresden": [
+51.0534105,
+13.740608,
+"Brühlsche Terrasse, Innere Altstadt, Altstadt, Dresden, Sachsen, 01067"
+],
+"Residenzschloss, Dresden": [
+51.0520123,
+13.7373935,
+"Residenzschloss, Taschenberg, Innere Altstadt, Altstadt, Dresden, Sach"
+],
+"Semperoper, Dresden": [
+51.0545399,
+13.7352265,
+"Semperoper, 2, Theaterplatz, Innere Altstadt, Altstadt, Dresden, Sachs"
+],
+"Zwinger, Dresden": [
+51.0530296,
+13.7349775,
+"Zwinger, Taschenberg, Innere Altstadt, Altstadt, Dresden, Sachsen, 010"
+],
+"Katholische Hofkirche, Dresden": null,
+"Großer Garten, Dresden": [
+51.0370109,
+13.7673639,
+"Großer Garten, Altstadt, Dresden, Sachsen, Deutschland"
+],
+"Pfunds Molkerei, Dresden": [
+51.0637967,
+13.7598236,
+"Pfunds Molkerei, 79, Bautzner Straße, Äußere Neustadt, Neustadt, Dresd"
+],
+"Kunsthofpassage, Dresden": [
+51.0678927,
+13.7543045,
+"Kunsthofpassage, Görlitzer Straße, Äußere Neustadt, Neustadt, Dresden,"
+],
+"Goldener Reiter, Dresden": [
+51.0581119,
+13.741308,
+"Goldener Reiter, Neustädter Markt, Innere Neustadt, Neustadt, Dresden,"
+],
+"Blaues Wunder, Dresden": [
+51.0534029,
+13.8101335,
+"Loschwitzer Brücke, Loschwitzer Wiesenweg, Loschwitz/Wachwitz, Loschwi"
+],
+"Bastei, Lohmen": [
+50.9617474,
+14.0719631,
+"Bastei, Lohmen, Lohmen/Stadt Wehlen, Sächsische Schweiz-Osterzgebirge,"
+],
+"Festung Königstein": null,
+"Albrechtsburg, Meißen": [
+51.1667295,
+13.4712655,
+"Albrechtsburg, 1, Domplatz, Altstadt, Meißen, Sachsen, 01662, Deutschl"
+],
+"Schloss Moritzburg": [
+51.1675579,
+13.679487,
+"Schloss Moritzburg, Schloßallee, Moritzburg, Meißen, Sachsen, 01468, D"
+],
+"Thomaskirche, Leipzig": [
+51.3393315,
+12.3725965,
+"Thomaskirche, 18, Thomaskirchhof, Zentrum, Mitte, Leipzig, Sachsen, 04"
+],
+"Untermarkt, Görlitz": null,
+"Hauptmarkt, Bautzen": [
+51.1814078,
+14.4239083,
+"Hauptmarkt, Innenstadt - Nutřkowne město, Bautzen, Bautzen - Budyšin, "
+],
+"Kathedrale Sanctissimae Trinitatis, Dresden": [
+51.0534998,
+13.7373501,
+"Kathedrale Ss. Trinitatis, 24, Schloßstraße, Innere Altstadt, Altstadt"
+],
+"Festung Königstein, Königstein": [
+50.9191734,
+14.0580207,
+"Festung Königstein, Paradeplatz, Hütten, Nikolsdorf, Königstein, König"
+],
+"Görlitz": [
+51.1563185,
+14.991018,
+"Görlitz, Sachsen, Deutschland"
+],
+"Inverness Castle": [
+57.4764335,
+-4.2256439,
+"Inverness Castle, Castle Wynd, Haugh, Crown and City Centre, Inverness"
+],
+"Old High Church, Inverness": [
+57.4800963,
+-4.2289374,
+"Old High Church, Church Street, Haugh, Crown and City Centre, Invernes"
+],
+"Victorian Market, Inverness": [
+57.4789267,
+-4.2251912,
+"Victorian Market, Haugh, Crown and City Centre, Inverness, Highland, A"
+],
+"Inverness Town House": [
+57.4772395,
+-4.2248632,
+"Inverness Town House, Castle Wynd, Haugh, Crown and City Centre, Inver"
+],
+"Inverness Museum and Art Gallery": null,
+"St Andrew's Cathedral, Inverness": [
+57.4745541,
+-4.2291087,
+"St Andrew's Cathedral, Ardross Street, Ballifeary, Inverness, Highland"
+],
+"Ness Islands, Inverness": [
+57.464031,
+-4.2305264,
+"Ness Islands, Bught, Ballifeary, Inverness, Highland, Alba / Scotland,"
+],
+"Inverness Botanic Gardens": [
+57.4623331,
+-4.2402563,
+"Inverness Botanic Gardens, Bught, Ballifeary, Inverness, Highland, Alb"
+],
+"Muirtown Locks, Inverness": null,
+"Culloden Battlefield": [
+57.4765425,
+-4.1001226,
+"Culloden Battlefield, Leanach, Newlands of Culloden, Highland, Alba / "
+],
+"Clava Cairns": [
+57.4730629,
+-4.073688,
+"Balnuaran of Clava, C22, Clava, Newlands of Culloden, Highland, Alba /"
+],
+"Fort Augustus": [
+57.1447847,
+-4.6814203,
+"Fort Augustus, Highland, Alba / Scotland, PH32 4AU, United Kingdom"
+],
+"Cawdor Castle": [
+57.5241827,
+-3.9265525,
+"Cawdor Castle, Smiddy Brae, Cawdor, Highland, Alba / Scotland, IV12 5R"
+],
+"Fort George, Ardersier": [
+57.5842729,
+-4.0711645,
+"The Highlanders' Museum, Skinner Road, Ardersier, Highland, Alba / Sco"
+],
+"Aviemore": [
+57.1937471,
+-3.8289348,
+"Aviemore, Highland, Alba / Scotland, PH22 1RN, United Kingdom"
+],
+"Dunrobin Castle": [
+57.9857817,
+-3.9473688,
+"Dunrobin Castle, A9, Golspie, Highland, Alba / Scotland, KW10 6SH, Uni"
+],
+"Eilean Donan": [
+57.2740963,
+-5.5159162,
+"Eilean Donan, Lagg, Dornie, Highland, Alba / Scotland, United Kingdom"
+],
+"Nairn": null,
+"Inverness Museum": [
+57.4770507,
+-4.2255199,
+"Inverness Museum & Art Gallery, Castle Wynd, Haugh, Crown and City Cen"
+],
+"Muirtown Basin": null,
+"Nairn, Highland": [
+57.5850133,
+-3.8681503,
+"Nairn, Highland, Alba / Scotland, IV12 4BW, United Kingdom"
+],
+"Okayama Castle": [
+34.6651763,
+133.9360446,
+"岡山城, 県庁通り, 中山下二丁目, 天神町, 北区, 岡山市, 岡山県, 700-0821, 日本"
+],
+"Okayama Prefectural Museum of Art": [
+34.6676691,
+133.9298108,
+"岡山県立美術館, 表町商店街, 表町一丁目, 天神町, 北区, 岡山市, 岡山県, 700-0822, 日本"
+],
+"Hayashibara Museum of Art": null,
+"Okayama Orient Museum": [
+34.6663706,
+133.9301513,
+"岡山市立オリエント美術館, 表町商店街, 表町一丁目, 天神町, 北区, 岡山市, 岡山県, 700-0814, 日本"
+],
+"Yumeji Art Museum": null,
+"Okayama Station": [
+34.6667504,
+133.9182664,
+"岡山, 岡山駅前商店街, 駅前町一丁目, 岩田町, 北区, 岡山市, 岡山県, 700-0023, 日本"
+],
+"Kibitsuhiko Shrine": [
+34.6765715,
+133.8635129,
+"吉備津彦神社, 吉備の中山みち, 山神, 一宮, 北区, 岡山市, 岡山県, 701-1211, 日本"
+],
+"Okayama Symphony Hall": [
+34.6651536,
+133.9299549,
+"岡山シンフォニーホール, 表町商店街, 表町一丁目, 天神町, 北区, 岡山市, 岡山県, 700-0822, 日本"
+],
+"Kurashiki Bikan Historical Quarter": [
+34.596525,
+133.7725863,
+"倉敷美観地区, 鶴形山隧道, 本町, 倉敷市, 岡山県, 710-0055, 日本"
+],
+"Naoshima": [
+34.4598081,
+133.9956762,
+"直島町, 香川郡, 香川県, 日本"
+],
+"Bitchu Matsuyama Castle": [
+34.8087058,
+133.6221468,
+"備中松山城, 国道484号旧道, 下谷町, 下組, 高梁市, 岡山県, 716-0043, 日本"
+],
+"Imbe Station": null,
+"Tomonoura": [
+34.3808768,
+133.3803274,
+"鞆の浦, 福山市, 広島県, 720-0202, 日本"
+],
+"Shizutani School": [
+34.7969794,
+134.2182116,
+"閑谷学校資料館, 国道2号, 木谷, 備前市, 岡山県, 705-0035, 日本"
+],
+"Kojima Station": [
+34.4627408,
+133.8076652,
+"児島, 児島駅前三丁目, 児島味野, 倉敷市, 岡山県, 711-0921, 日本"
+],
+"後楽園, 岡山市": [
+34.66633,
+133.9373948,
+"後楽園, 北区, 岡山市, 岡山県, 日本"
+],
+"吉備津神社, 岡山市": [
+34.6706821,
+133.8506113,
+"吉備津神社, 吉備の中山みち, 山神, 一宮, 北区, 岡山市, 岡山県, 701-1211, 日本"
+],
+"Muirtown Swing Bridge": [
+57.489396,
+-4.2563889,
+"Clachnaharry Swing Bridge, A862, Scorguie, Muirtown, Inverness, Highla"
+],
+"夢二郷土美術館": null,
+"Okayama Korakuen": [
+34.66633,
+133.9373948,
+"後楽園, 北区, 岡山市, 岡山県, 日本"
+],
+"岡山神社": [
+34.6676822,
+133.9314213,
+"岡山神社, 表町商店街, 表町一丁目, 天神町, 北区, 岡山市, 岡山県, 700-0822, 日本"
+],
+"Yumeji Art Museum, Okayama": null,
+"Tsuyama": [
+35.0691284,
+134.0043355,
+"津山市, 岡山県, 日本"
+],
+"Omotecho, Okayama": [
+34.6578887,
+133.9282459,
+"表町三丁目, 北区, 岡山市, 岡山県, 700-0822, 日本"
 ]
 }
